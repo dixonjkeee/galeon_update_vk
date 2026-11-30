@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-11-30 06:38">
+<yml_catalog date="2026-11-30 22:01">
   <shop>
     <name>Галеон Авто</name>
     <company>Галеон Авто</company>
@@ -11,31 +11,6 @@
       <category id="2">Автомобили новые</category>
     </categories>
     <offers>
-      <offer id="LVVDD21B9PD122382" available="true">
-        <name>OMODA C5 2023 г. (зеленый)</name>
-        <description>Год выпуска: 2023
-Пробег: 7 372 км
-Двигатель: 1.6 л, 150 л.с., Бензин
-КПП: Робот
-Привод: Полный
-Кузов: Внедорожник
-Цвет: Зеленый
-VIN: LVVDD21B9PD122382
-
-Галеон Авто
-Москва, пр-кт Ленинский, д. 123В
-Тел.: +7 (499) 394-77-77</description>
-        <price>2200000</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>1</categoryId>
-        <picture>https://imgproxy-v2.tradedealer.ru/tZp12Zo_h8ikVarzK1DNcld5gFUU6TrigyEAsTO9Z_g/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTM4ODkwMC80ZmY1OThjNDNhMjhlMGVjODljZDM4OGNlZThmMjkwNy5qcGc.jpg</picture>
-        <picture>https://imgproxy-v2.tradedealer.ru/n-luD-IrUSl9QM8EXZ0yh1XnJy08iBM14lxSacNyokM/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTM4ODkwMS9kMTNlY2ZjZDgwNzNiZTYwZjk2OTUxMDllYzU5Zjk2MC5qcGc.jpg</picture>
-        <picture>https://imgproxy-v2.tradedealer.ru/K8Y1MBUJ2GX7Kiem3jdzKbUgM5DQHgx-bAL9pe06Cs4/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTM4ODkwMi83ZGY2M2JhZWU3YTEwMzkyOTg2MDIzY2Y3YjMwY2ViZi5qcGc.jpg</picture>
-        <picture>https://tradeins.space/uploads/catalog_object_image/105388903/15a3c27a4bafb0212789942ef51b8db2.jpg</picture>
-        <picture>https://tradeins.space/uploads/catalog_object_image/105388904/1c36833cb0e28b9252f9ea62ef359dfd.jpg</picture>
-        <param name="Год выпуска">2023</param>
-        <param name="Пробег, км">7372</param>
-      </offer>
       <offer id="WBA5V51010FH32184" available="true">
         <name>BMW 3 серии 2019 г. (серый)</name>
         <description>Год выпуска: 2019
@@ -2361,6 +2336,31 @@ V-12 , 6.6 (624 л.с)
         <picture>https://tradeins.space/uploads/catalog_object_image/98922846/066bbc0c4e59a278232c4582af757ba4.jpg</picture>
         <param name="Год выпуска">2022</param>
         <param name="Пробег, км">6801</param>
+      </offer>
+      <offer id="LVVDD21B9PD122382" available="false">
+        <name>OMODA C5 2023 г. (зеленый)</name>
+        <description>Год выпуска: 2023
+Пробег: 7 372 км
+Двигатель: 1.6 л, 150 л.с., Бензин
+КПП: Робот
+Привод: Полный
+Кузов: Внедорожник
+Цвет: Зеленый
+VIN: LVVDD21B9PD122382
+
+Галеон Авто
+Москва, пр-кт Ленинский, д. 123В
+Тел.: +7 (499) 394-77-77</description>
+        <price>2200000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://imgproxy-v2.tradedealer.ru/tZp12Zo_h8ikVarzK1DNcld5gFUU6TrigyEAsTO9Z_g/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTM4ODkwMC80ZmY1OThjNDNhMjhlMGVjODljZDM4OGNlZThmMjkwNy5qcGc.jpg</picture>
+        <picture>https://imgproxy-v2.tradedealer.ru/n-luD-IrUSl9QM8EXZ0yh1XnJy08iBM14lxSacNyokM/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTM4ODkwMS9kMTNlY2ZjZDgwNzNiZTYwZjk2OTUxMDllYzU5Zjk2MC5qcGc.jpg</picture>
+        <picture>https://imgproxy-v2.tradedealer.ru/K8Y1MBUJ2GX7Kiem3jdzKbUgM5DQHgx-bAL9pe06Cs4/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTM4ODkwMi83ZGY2M2JhZWU3YTEwMzkyOTg2MDIzY2Y3YjMwY2ViZi5qcGc.jpg</picture>
+        <picture>https://tradeins.space/uploads/catalog_object_image/105388903/15a3c27a4bafb0212789942ef51b8db2.jpg</picture>
+        <picture>https://tradeins.space/uploads/catalog_object_image/105388904/1c36833cb0e28b9252f9ea62ef359dfd.jpg</picture>
+        <param name="Год выпуска">2023</param>
+        <param name="Пробег, км">7372</param>
       </offer>
       <offer id="SALWA2BJ3KA816991" available="false">
         <name>Land Rover Range Rover Sport 2018 г. (черный)</name>

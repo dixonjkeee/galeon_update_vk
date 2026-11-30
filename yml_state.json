@@ -1,24 +1,6 @@
 {
- "updated": "2026-11-30T06:38:07",
+ "updated": "2026-11-30T22:01:58",
  "cars": {
-  "LVVDD21B9PD122382": {
-   "offer": {
-    "name": "OMODA C5 2023 г. (зеленый)",
-    "description": "Год выпуска: 2023\nПробег: 7 372 км\nДвигатель: 1.6 л, 150 л.с., Бензин\nКПП: Робот\nПривод: Полный\nКузов: Внедорожник\nЦвет: Зеленый\nVIN: LVVDD21B9PD122382\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
-    "price": 2200000,
-    "pics": [
-     "https://imgproxy-v2.tradedealer.ru/tZp12Zo_h8ikVarzK1DNcld5gFUU6TrigyEAsTO9Z_g/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTM4ODkwMC80ZmY1OThjNDNhMjhlMGVjODljZDM4OGNlZThmMjkwNy5qcGc.jpg",
-     "https://imgproxy-v2.tradedealer.ru/n-luD-IrUSl9QM8EXZ0yh1XnJy08iBM14lxSacNyokM/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTM4ODkwMS9kMTNlY2ZjZDgwNzNiZTYwZjk2OTUxMDllYzU5Zjk2MC5qcGc.jpg",
-     "https://imgproxy-v2.tradedealer.ru/K8Y1MBUJ2GX7Kiem3jdzKbUgM5DQHgx-bAL9pe06Cs4/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTM4ODkwMi83ZGY2M2JhZWU3YTEwMzkyOTg2MDIzY2Y3YjMwY2ViZi5qcGc.jpg",
-     "https://tradeins.space/uploads/catalog_object_image/105388903/15a3c27a4bafb0212789942ef51b8db2.jpg",
-     "https://tradeins.space/uploads/catalog_object_image/105388904/1c36833cb0e28b9252f9ea62ef359dfd.jpg"
-    ],
-    "year": 2023,
-    "run": 7372
-   },
-   "available": true,
-   "sold_at": null
-  },
   "WBA5V51010FH32184": {
    "offer": {
     "name": "BMW 3 серии 2019 г. (серый)",
@@ -630,6 +612,24 @@
    },
    "available": true,
    "sold_at": null
+  },
+  "LVVDD21B9PD122382": {
+   "offer": {
+    "name": "OMODA C5 2023 г. (зеленый)",
+    "description": "Год выпуска: 2023\nПробег: 7 372 км\nДвигатель: 1.6 л, 150 л.с., Бензин\nКПП: Робот\nПривод: Полный\nКузов: Внедорожник\nЦвет: Зеленый\nVIN: LVVDD21B9PD122382\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
+    "price": 2200000,
+    "pics": [
+     "https://imgproxy-v2.tradedealer.ru/tZp12Zo_h8ikVarzK1DNcld5gFUU6TrigyEAsTO9Z_g/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTM4ODkwMC80ZmY1OThjNDNhMjhlMGVjODljZDM4OGNlZThmMjkwNy5qcGc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/n-luD-IrUSl9QM8EXZ0yh1XnJy08iBM14lxSacNyokM/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTM4ODkwMS9kMTNlY2ZjZDgwNzNiZTYwZjk2OTUxMDllYzU5Zjk2MC5qcGc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/K8Y1MBUJ2GX7Kiem3jdzKbUgM5DQHgx-bAL9pe06Cs4/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTM4ODkwMi83ZGY2M2JhZWU3YTEwMzkyOTg2MDIzY2Y3YjMwY2ViZi5qcGc.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/105388903/15a3c27a4bafb0212789942ef51b8db2.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/105388904/1c36833cb0e28b9252f9ea62ef359dfd.jpg"
+    ],
+    "year": 2023,
+    "run": 7372
+   },
+   "available": false,
+   "sold_at": "2026-11-30T22:01:58"
   },
   "SALWA2BJ3KA816991": {
    "offer": {
