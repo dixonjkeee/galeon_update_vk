@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-01T14:42:03",
+ "updated": "2026-12-02T12:55:30",
  "cars": {
+  "X4XWX394900K73230": {
+   "offer": {
+    "name": "BMW X3 2015 г. (синий)",
+    "description": "Год выпуска: 2015\nПробег: 163 071 км\nДвигатель: 2 л, 184 л.с., Бензин\nКПП: АКПП\nПривод: Полный\nКузов: Внедорожник\nЦвет: Синий\nВладельцев по ПТС: 1\nVIN: X4XWX394900K73230\n\nОДИН ВЛАДЕЛЕЦ! ПТС ОРИГИНАЛ! РОДНОЙ ПРОБЕГ!\n\nBMW X3 xDrive20i, 2015 год, синий цвет. Отличный вариант для тех, кто ценит баланс динамики, комфорта и фирменного стиля BMW. Автомобиль в хорошем состоянии, готов к дальнейшей эксплуатации.\n\nЧто входит в комплектацию:\n\nЛегкосплавные диски R17, рейлинги на крыше, ксеноновые или биксеноновые фары, передние и задние противотуманные фары. Отделка рулевого колеса и рычага КПП кожей, электропривод регулировки передних сидений, мультифункциональный руль, двухзонный климат-контроль, подогрев передних сидений, складывающаяся спинка заднего сиденья (раздельная), электростеклоподъёмники на всех дверях, центральный подлокотник спереди и сзади.\n\nАудиосистема с CD-проигрывателем, AM/FM-радио, навигационная система с HDD-накопителем.\n\n8 подушек безопасности (водитель, пассажир, боковые, шторки), ABS, система стабилизации (ESP), система помощи при старте в гору (HSA), контроль тяги (TRC), ремни с преднатяжителями и ограничителями усилий, механизм фиксации детских сидений ISOFIX.\n\nКруиз-контроль, система динамического контроля стабильности (DSC), контроль спуска (HDC), контроль угла поворота руля (CBC).\n\nЦена указана без НДС.\n\n1. ✅Техническая и юридическая чистота сделки.\n\n2. ✅ Цена на данный автомобиль указана, как за наличный расчет, так и при покупке в автокредит.\n\n3. ✅Трейд-ин с максимальной выгодой.\n\n4. ✅Автокредитование.\n\n5. ✅Лизинг.\n\n6. ✅Автострахование\n\n7. ✅Комиссия ( реализация Вашего автомобиля по вашей цене).\n\n8. ✅Выкуп Вашего автомобиля - деньги в день сделки сразу.\n\nДобро пожаловать в Галеон Авто\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
+    "price": 2150000,
+    "pics": [
+     "https://imgproxy-v2.tradedealer.ru/8CFknz3SJd7WSum61oFpcT0gdAXKwgk91NLdJP0Q3qo/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTUxNDkxNS9kN2FjMzBhNzkwZGJkMThkYmRhNDNkNDU5YzE0MzBkNy5qcGc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/nwCnD2Mawl30sjUU2qqxbqGifQez4c4KmoKtDp-OiJA/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTUxNDkxNi9iYmUyYzJlZGY0ZDkzZTJhMDJiY2IzNGNiOWNkMzU3YS5qcGc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/q99MBqjOwQKrY9UB0112Z-qRRLGduerIOwXnxU6OblE/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTUxNDkxNy9hZjFlMTk0NDFhZWMyYmUzYTJmMGI3MzE3NzVlNzBkMy5qcGc.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/105514918/abcbb3be0f8ca3f877d4195fad43cc71.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/105514919/511036e261895427d73ad3a1615c3d05.jpg"
+    ],
+    "year": 2015,
+    "run": 163071
+   },
+   "available": true,
+   "sold_at": null
+  },
+  "LVVDD21B9PD122382": {
+   "offer": {
+    "name": "OMODA C5 2023 г. (зеленый)",
+    "description": "Год выпуска: 2023\nПробег: 7 372 км\nДвигатель: 1.6 л, 150 л.с., Бензин\nКПП: Робот\nПривод: Полный\nКузов: Внедорожник\nЦвет: Зеленый\nVIN: LVVDD21B9PD122382\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
+    "price": 2200000,
+    "pics": [
+     "https://imgproxy-v2.tradedealer.ru/xP0vl0B2BM4cm7REmJlWf8wkd-QGOFftKsb0AZIl1qg/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTUxNDg2Ny8xNmQwNmEwYTdmNjBkYjI3Njk2NGUwOTdjY2U2ZDI4Yy5qcGc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/E6pa5otPQW_jwJx-EyAVLyn-4A7gYc40_gKbJhrw1mE/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTUxNDg2OC8yMjI0MDFkMmVhOTdhMGJlNGE0YWYyNTUxMzkwNTZjZi5qcGc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/eYJh2YlmYttleFQ_HgV2sCRNDJUFDoQXoeUhqK9guNU/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTUxNDg2OS8xZjEzYTJkZWZlMjNjZTZkNWNiZGViNWE2YTA2OWNjNy5qcGc.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/105514870/b963f68c47c7a7f140dfb678e71db26d.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/105514871/591a31c426a81d408b45c2dbfda6d0c4.jpg"
+    ],
+    "year": 2023,
+    "run": 7372
+   },
+   "available": true,
+   "sold_at": null
+  },
   "WBA5V51010FH32184": {
    "offer": {
     "name": "BMW 3 серии 2019 г. (серый)",
@@ -235,24 +271,6 @@
    "available": true,
    "sold_at": null
   },
-  "W1KLF4HB0RA031514": {
-   "offer": {
-    "name": "Mercedes-Benz E-Класс 2024 г. (белый)",
-    "description": "Год выпуска: 2024\nПробег: 3 893 км\nДвигатель: 2 л, 258 л.с., Бензин\nКПП: АКПП\nПривод: Полный\nКузов: Седан\nЦвет: Белый\nВладельцев по ПТС: 1\nVIN: W1KLF4HB0RA031514\n\nШИКАРНЫЙ СЕДАН БИЗНЕС КЛАССА В НАЛИЧИИ В МОСКВЕ!\n\nСОСТОЯНИЕ НОВОГО АВТО!\n\nНЕМЕЦКАЯ СБОРКА!\n\nПОЛНЫЙ ПРИВОД!\n\nПараллельный импорт из Кореи!\n\nЭПТС ДЕЙСТВУЮЩИЙ, ВСЕ ПЛАТЕЖИ ОПЛАЧЕНЫ В ПОЛНОМ ОБЪЁМЕ!\n\nКУЗОВ ПОЛНОСТЬЮ В ЗАВОДСКОМ ОКРАСЕ!!!\n\nМЕНЮ РУСИФИЦИРОВАНО!\n\nБОГАТАЯ КОМПЛЕКТАЦИЯ Exclusive (память сидений, подогрев, вентиляция, проекция, люк, панорама, Burmester и т.д).\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
-    "price": 7550000,
-    "pics": [
-     "https://imgproxy-v2.tradedealer.ru/Fu5Tw4YchIzTgxXdWxSaw18fKXZLGsRXu6oX2ptNuFA/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMzQ1NzM1OS9kOWRmNjMzMTUzMzcyNDg2N2IwMGQ0OWY1OTEzN2YwMC5qcGc.jpg",
-     "https://imgproxy-v2.tradedealer.ru/m4OsGQCVIZstddwZISWWO-WoBcbijdxMl-tOeR5BTLg/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMzQ1NzM2MC9jYjViMmM3YThkMmE3YjlmZDIzZjc3NjNlNWM0MmMxZS5qcGc.jpg",
-     "https://imgproxy-v2.tradedealer.ru/W4Qv0rDdTw636IhWTGeURvrlX0ljBBYCrJJoCGhbzy4/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMzQ1NzM2MS85ZTk3NWQ5MjY5MzNlNjQzNjk3Y2QyZDc5MWJjODAxMy5qcGc.jpg",
-     "https://tradeins.space/uploads/catalog_object_image/103457362/255d0e7e084af4ccbad2d08e696c1989.jpg",
-     "https://tradeins.space/uploads/catalog_object_image/103457363/f9176fd9ffda874303acca4a7584dc53.jpg"
-    ],
-    "year": 2024,
-    "run": 3893
-   },
-   "available": true,
-   "sold_at": null
-  },
   "W1K2231611A048796": {
    "offer": {
     "name": "Mercedes-Benz S-Класс 2021 г. (белый)",
@@ -451,6 +469,24 @@
    "available": true,
    "sold_at": null
   },
+  "WBACY6100P9P69558": {
+   "offer": {
+    "name": "BMW X6 2022 г. (синий)",
+    "description": "Год выпуска: 2022\nПробег: 33 713 км\nДвигатель: 3 л, 340 л.с., Бензин\nКПП: АКПП\nПривод: Полный\nКузов: Внедорожник\nЦвет: Синий\nVIN: WBACY6100P9P69558\n\nBMW X6 xDrive40i | 3.0 бензин | 339 л.с. | Максимальная комплектация\n\nАвтомобиль привезён из Южной Кореи около года назад.\n\nИСТОРИЯ АВТОМОБИЛЯ — ПОЛНАЯ ПРОЗРАЧНОСТЬ!\n\nСамостоятельно выкупали данный автомобиль, поэтому вся информация о его истории у нас на руках.\n\n✅ Есть фотографии осмотра автомобиля в Корее.\n\n✅ Есть фотографии процесса выкупа.\n\n✅ Готовы подробно рассказать об истории автомобиля и ответить на любые вопросы.\n\n✅ Автомобиль практически не эксплуатировался по России.\n\nВажно: автомобиль привозили целенаправленно под продажу, а не для повседневной эксплуатации.\n\nПредлагаем вашему вниманию эффектный BMW X6 в роскошном тёмно-синем цвете.\n\nАвтомобиль сочетает в себе спортивный характер, мощность, премиальный комфорт и современные технологии BMW.\n\nМаксимальное оснащение и высокий уровень комфорта:\n\n* M Sport пакет и спортивный внешний облик\n\n* Кожаный салон\n\n* Электрорегулировки сидений с памятью\n\n* Подогрев и вентиляция сидений\n\n* Подогрев заднего ряда\n\n* Панорамная крыша\n\n* 4-зонный климат-контроль\n\n* Доводчики дверей\n\n* Атмосферная подсветка салона\n\n* Цифровая приборная панель\n\n* Большой мультимедийный дисплей\n\n* Проекция на лобовое стекло Head-Up Display\n\n* Навигационная система\n\n* Apple CarPlay\n\n* Беспроводная зарядка\n\n* Премиальная акустика Harman Kardon\n\n* Камеры кругового обзора 360°\n\n* Адаптивный круиз-контроль\n\n* Системы контроля слепых зон и удержания в полосе\n\n* Парковочные ассистенты\n\n* Адаптивная светодиодная оптика\n\n* Комфортный доступ\n\n* Электропривод багажника\n\nТехнические характеристики:\n\n* Двигатель: бензиновый, 3.0 литра\n\n* Мощность: 339 л.с.\n\n* Привод: полный xDrive\n\n* Модель: BMW X6 xDrive40i\n\nBMW X6 — это автомобиль для тех, кто ценит статус, динамику, комфорт и узнаваемый дизайн.\n\n1. ✅Техническая и юридическая чистота сделки.\n\n2. ✅ Цена на данный автомобиль указана как за наличный расчет, так и при покупке в автокредит.\n\n3. ✅Трейд-ин с максимальной выгодой.\n\n4. ✅Автокредитование.\n\n5. ✅Лизинг.\n\n6. ✅Автострахование ( Ведущие страховые компании:\n\nИнгосстрах, АльфаСтрахование, А24, МультиСервисГарант).\n\n7. ✅Комиссия ( реализация Вашего автомобиля по вашей цене).\n\n8. ✅Выкуп Вашего автомобиля - деньги в день сделки сразу.\n\nДобро пожаловать в Галеон Авто! г.Москва , Ленинский пр-т 123В, -2 этаж.\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
+    "price": 10500000,
+    "pics": [
+     "https://imgproxy-v2.tradedealer.ru/NMP9__cldTpRI1wc4jZLsRZMbgYHC2ntrnzEOqj522M/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTUxNDczOS8yNmNkNDg0NWMyN2FjZWI1YTJlOTk3NzEzZGU4OWE4MC5qcGc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/Xy1jioylxOEYptOPIEbvHVrjC8jssMhXX0K5Gkobiyk/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTUxNDc0MC9hOTJiNzZmMzk3ZmM2ZmI0M2IxZTA4NjlhZjJjMWUyYS5qcGc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/b3cV5gH1EWRuDrFSawEic4KQxw3_nLHYvSmLZ-44IAw/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTUxNDc0MS85ZDJhOWY4NGYxNTQ4OTVmYTY5Mzc0ZWEzZTkyMTczMS5qcGc.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/105514742/17045a088129b4f5c892509bc0414de1.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/105514743/2bfbbb9fde9724b8d28032d407ca8909.jpg"
+    ],
+    "year": 2022,
+    "run": 33713
+   },
+   "available": true,
+   "sold_at": null
+  },
   "WBACY810809K69973": {
    "offer": {
     "name": "BMW X6 M 2021 г. (черный)",
@@ -613,23 +649,23 @@
    "available": true,
    "sold_at": null
   },
-  "LVVDD21B9PD122382": {
+  "W1KLF4HB0RA031514": {
    "offer": {
-    "name": "OMODA C5 2023 г. (зеленый)",
-    "description": "Год выпуска: 2023\nПробег: 7 372 км\nДвигатель: 1.6 л, 150 л.с., Бензин\nКПП: Робот\nПривод: Полный\nКузов: Внедорожник\nЦвет: Зеленый\nVIN: LVVDD21B9PD122382\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
-    "price": 2200000,
+    "name": "Mercedes-Benz E-Класс 2024 г. (белый)",
+    "description": "Год выпуска: 2024\nПробег: 3 893 км\nДвигатель: 2 л, 258 л.с., Бензин\nКПП: АКПП\nПривод: Полный\nКузов: Седан\nЦвет: Белый\nВладельцев по ПТС: 1\nVIN: W1KLF4HB0RA031514\n\nШИКАРНЫЙ СЕДАН БИЗНЕС КЛАССА В НАЛИЧИИ В МОСКВЕ!\n\nСОСТОЯНИЕ НОВОГО АВТО!\n\nНЕМЕЦКАЯ СБОРКА!\n\nПОЛНЫЙ ПРИВОД!\n\nПараллельный импорт из Кореи!\n\nЭПТС ДЕЙСТВУЮЩИЙ, ВСЕ ПЛАТЕЖИ ОПЛАЧЕНЫ В ПОЛНОМ ОБЪЁМЕ!\n\nКУЗОВ ПОЛНОСТЬЮ В ЗАВОДСКОМ ОКРАСЕ!!!\n\nМЕНЮ РУСИФИЦИРОВАНО!\n\nБОГАТАЯ КОМПЛЕКТАЦИЯ Exclusive (память сидений, подогрев, вентиляция, проекция, люк, панорама, Burmester и т.д).\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
+    "price": 7550000,
     "pics": [
-     "https://imgproxy-v2.tradedealer.ru/tZp12Zo_h8ikVarzK1DNcld5gFUU6TrigyEAsTO9Z_g/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTM4ODkwMC80ZmY1OThjNDNhMjhlMGVjODljZDM4OGNlZThmMjkwNy5qcGc.jpg",
-     "https://imgproxy-v2.tradedealer.ru/n-luD-IrUSl9QM8EXZ0yh1XnJy08iBM14lxSacNyokM/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTM4ODkwMS9kMTNlY2ZjZDgwNzNiZTYwZjk2OTUxMDllYzU5Zjk2MC5qcGc.jpg",
-     "https://imgproxy-v2.tradedealer.ru/K8Y1MBUJ2GX7Kiem3jdzKbUgM5DQHgx-bAL9pe06Cs4/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTM4ODkwMi83ZGY2M2JhZWU3YTEwMzkyOTg2MDIzY2Y3YjMwY2ViZi5qcGc.jpg",
-     "https://tradeins.space/uploads/catalog_object_image/105388903/15a3c27a4bafb0212789942ef51b8db2.jpg",
-     "https://tradeins.space/uploads/catalog_object_image/105388904/1c36833cb0e28b9252f9ea62ef359dfd.jpg"
+     "https://imgproxy-v2.tradedealer.ru/Fu5Tw4YchIzTgxXdWxSaw18fKXZLGsRXu6oX2ptNuFA/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMzQ1NzM1OS9kOWRmNjMzMTUzMzcyNDg2N2IwMGQ0OWY1OTEzN2YwMC5qcGc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/m4OsGQCVIZstddwZISWWO-WoBcbijdxMl-tOeR5BTLg/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMzQ1NzM2MC9jYjViMmM3YThkMmE3YjlmZDIzZjc3NjNlNWM0MmMxZS5qcGc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/W4Qv0rDdTw636IhWTGeURvrlX0ljBBYCrJJoCGhbzy4/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMzQ1NzM2MS85ZTk3NWQ5MjY5MzNlNjQzNjk3Y2QyZDc5MWJjODAxMy5qcGc.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/103457362/255d0e7e084af4ccbad2d08e696c1989.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/103457363/f9176fd9ffda874303acca4a7584dc53.jpg"
     ],
-    "year": 2023,
-    "run": 7372
+    "year": 2024,
+    "run": 3893
    },
    "available": false,
-   "sold_at": "2026-11-30T22:01:58"
+   "sold_at": "2026-12-02T12:55:30"
   },
   "SALWA2BJ3KA816991": {
    "offer": {
