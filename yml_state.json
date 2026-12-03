@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-02T12:55:30",
+ "updated": "2026-12-03T17:03:25",
  "cars": {
+  "LVVDD21B9PD122382": {
+   "offer": {
+    "name": "OMODA C5 2023 г. (зеленый)",
+    "description": "Год выпуска: 2023\nПробег: 7 372 км\nДвигатель: 1.6 л, 150 л.с., Бензин\nКПП: Робот\nПривод: Полный\nКузов: Внедорожник\nЦвет: Зеленый\nVIN: LVVDD21B9PD122382\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
+    "price": 2150000,
+    "pics": [
+     "https://imgproxy-v2.tradedealer.ru/xP0vl0B2BM4cm7REmJlWf8wkd-QGOFftKsb0AZIl1qg/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTUxNDg2Ny8xNmQwNmEwYTdmNjBkYjI3Njk2NGUwOTdjY2U2ZDI4Yy5qcGc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/E6pa5otPQW_jwJx-EyAVLyn-4A7gYc40_gKbJhrw1mE/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTUxNDg2OC8yMjI0MDFkMmVhOTdhMGJlNGE0YWYyNTUxMzkwNTZjZi5qcGc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/eYJh2YlmYttleFQ_HgV2sCRNDJUFDoQXoeUhqK9guNU/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTUxNDg2OS8xZjEzYTJkZWZlMjNjZTZkNWNiZGViNWE2YTA2OWNjNy5qcGc.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/105514870/b963f68c47c7a7f140dfb678e71db26d.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/105514871/591a31c426a81d408b45c2dbfda6d0c4.jpg"
+    ],
+    "year": 2023,
+    "run": 7372
+   },
+   "available": true,
+   "sold_at": null
+  },
   "X4XWX394900K73230": {
    "offer": {
     "name": "BMW X3 2015 г. (синий)",
@@ -15,24 +33,6 @@
     ],
     "year": 2015,
     "run": 163071
-   },
-   "available": true,
-   "sold_at": null
-  },
-  "LVVDD21B9PD122382": {
-   "offer": {
-    "name": "OMODA C5 2023 г. (зеленый)",
-    "description": "Год выпуска: 2023\nПробег: 7 372 км\nДвигатель: 1.6 л, 150 л.с., Бензин\nКПП: Робот\nПривод: Полный\nКузов: Внедорожник\nЦвет: Зеленый\nVIN: LVVDD21B9PD122382\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
-    "price": 2200000,
-    "pics": [
-     "https://imgproxy-v2.tradedealer.ru/xP0vl0B2BM4cm7REmJlWf8wkd-QGOFftKsb0AZIl1qg/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTUxNDg2Ny8xNmQwNmEwYTdmNjBkYjI3Njk2NGUwOTdjY2U2ZDI4Yy5qcGc.jpg",
-     "https://imgproxy-v2.tradedealer.ru/E6pa5otPQW_jwJx-EyAVLyn-4A7gYc40_gKbJhrw1mE/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTUxNDg2OC8yMjI0MDFkMmVhOTdhMGJlNGE0YWYyNTUxMzkwNTZjZi5qcGc.jpg",
-     "https://imgproxy-v2.tradedealer.ru/eYJh2YlmYttleFQ_HgV2sCRNDJUFDoQXoeUhqK9guNU/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTUxNDg2OS8xZjEzYTJkZWZlMjNjZTZkNWNiZGViNWE2YTA2OWNjNy5qcGc.jpg",
-     "https://tradeins.space/uploads/catalog_object_image/105514870/b963f68c47c7a7f140dfb678e71db26d.jpg",
-     "https://tradeins.space/uploads/catalog_object_image/105514871/591a31c426a81d408b45c2dbfda6d0c4.jpg"
-    ],
-    "year": 2023,
-    "run": 7372
    },
    "available": true,
    "sold_at": null
@@ -149,7 +149,7 @@
    "offer": {
     "name": "Porsche Cayenne 2019 г. (синий)",
     "description": "Год выпуска: 2019\nПробег: 196 000 км\nДвигатель: 3 л, 340 л.с., Бензин\nКПП: АКПП\nПривод: Полный\nКузов: Внедорожник\nЦвет: Синий\nВладельцев по ПТС: 2\nVIN: WP1ZZZ9YZKDA39613\n\nДИНАМИЧНЫЙ КРОССОВЕР ПРЕМИУМ СЕГМЕНТА!\n\nБЕНЗИНОВЫЙ ДВИГАТЕЛЬ МОЩНОСТЬЮ 340 л.с!\n\nКОРОБКА ПЕРЕДАЧ - КЛАССИЧЕСКИЙ 8-ми ступенчатый АВТОМАТ!\n\nПОСТОЯННЫЙ ПОЛНЫЙ ПРИВОД С ВОЗМОЖНОСТЬЮ ВЫБОРА УСЛОВИЙ ЭКСПЛУАТАЦИИ!\n\nБЛОКИРОВКА МЕЖОСЕВОГО И ЗАДНЕГО ДИФФЕРЕНЦИАЛОВ!\n\nРЕГУЛИРУЕМАЯ ПНЕВМОПОДВЕСКА!\n\nАВТОМОБИЛЬ ПРИОБРЕТАЛСЯ НОВЫМ У ДИЛЕРА.\n\n1. ✅Техническая и юридическая чистота сделки.\n\n2. ✅ Цена на данный автомобиль указана как за наличный расчет, так и при покупке в автокредит.\n\n3. ✅Трейд-ин с максимальной выгодой.\n\n4. ✅Автокредитование.\n\n5. ✅Лизинг.\n\n6. ✅Автострахование ( Ведущие страховые компании:\n\nИнгосстрах, АльфаСтрахование, А24, МультиСервисГарант).\n\n7. ✅Комиссия ( реализация Вашего автомобиля по вашей цене).\n\n8. ✅Выкуп Вашего автомобиля - деньги в день сделки сразу.\n\nАвтомобиль находится в Москве, в автосалоне.\n\nЗвоните, будем рады ответить на ваши вопросы и организовать просмотр!\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
-    "price": 5100000,
+    "price": 5000000,
     "pics": [
      "https://imgproxy-v2.tradedealer.ru/LsSakNtxkkNjcYV6T_OIiZ2k5kjzTfpyxbULN3S2axc/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTEwMjc4Ny85MzEwNWMyOTIxMzU0N2FlZTgwNzRmYTYzZWU1YjBmOC5qcGc.jpg",
      "https://imgproxy-v2.tradedealer.ru/vBvtF4gWMwB4zg6mKA-1UJD6DDq_Qees16enWrjeSmY/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTEwMjc4OC9hZDZkMjU0NTJjYmUyN2JmMmY3YjExZDc0ZjY2NjJkZi5qcGc.jpg",
@@ -609,6 +609,24 @@
     ],
     "year": 2023,
     "run": 20368
+   },
+   "available": true,
+   "sold_at": null
+  },
+  "W1K6G8CB8RA263819": {
+   "offer": {
+    "name": "Mercedes-Benz S-Класс AMG 2023 г. (черный)",
+    "description": "Год выпуска: 2023\nПробег: 24 791 км\nДвигатель: 4 л, 612 л.с., Гибрид\nКПП: АКПП\nПривод: Полный\nКузов: Седан\nЦвет: Черный\nВладельцев по ПТС: 1\nVIN: W1K6G8CB8RA263819\n\nMERCEDES‑AMG S 63 E PERFORMANCE 2023г: ФЛАГМАНСКИЙ S‑КЛАСС С ХАРАКТЕРОМ СПОРТКАРА И ГИБРИДНОЙ МОЩЬЮ 802 Л. С.!\n\n1 ВЛАДЕЛЕЦ! РОДНОЙ ПРОБЕГ! КУЗОВ В ЗАВОДСКОМ ОКРАСЕ! НЕМЕЦКАЯ СБОРКА!\n\nЭто гибрид, где 4, 0‑литровый V8 и электромотор работают как единая система, выдавая пиковые 802 л. с. и 1430 Н·м. Разгон 0–100 км/ч — 3, 3 секунды. Двухступенчатая коробка передач на задней оси, электронноуправляемый дифференциал! 9‑ступенчатый автомат AMG Speedshift MCT.\n\nБОГАТАЯ КОМПЛЕКТАЦИЯ!\n\n-Активная пневмоподвеска AMG RIDE CONTROL+\n\n-Опциональные акценты: антихром, затемнённые элементы, карбоновые детали.\n\n-Спортивные сиденья AMG с развитой боковой поддержкой, подогревом, вентиляцией и массажем.\n\n-Отделка: натуральная кожа, алькантара.\n\n-Решётка Panamericana, агрессивные бамперы AMG, двойные выхлопные патрубки, 20‑дюймовые AMG‑диски, фирменные акценты.\n\n-Мультимедийная система MBUX с голосовым управлением, навигацией, интеграцией сервисов.\n\n-Проекционный дисплей, беспроводная зарядка, премиальная акустика (Burmester High‑End 4D).\n\n-Бесключевой доступ на 4-ых дверях.\n\n3-х зонный климат‑контроль, атмосферная подсветка с выбором более 64 цветов, доводчики дверей.\n-Пакет Driving Assistance: адаптивный круиз‑контроль, удержание в полосе, автоматическое экстренное торможение, распознавание пешеходов/велосипедов.\n\n-Возможность зарядки от бытовой сети — удобно для поддержания заряда батареи.\n\n-Запас хода на электротяге: до 33 км (в городском цикле можно ездить почти бесшумно).\n\n-Камеры кругового обзора, парктроники спереди/сзади, система помощи при парковке.\n\n-Система PRE‑SAFE (подготовка к столкновению, натяжение ремней, закрытие окон/люка).\n\n-Подушки безопасности по периметру, включая коленную для водителя.\n\nЦифровой кокпит MBUX, сенсорные панели на руле и консоли, голосовое управление — минимум кнопок, максимум функционала.\n-Комфорт для задних пассажиров: индивидуальные планшеты на спинках передних сидений, комфортные оттоманки (выдвижные подставки для ног), сиденья с вентиляцией и массажем.\n\n-Холодильник для напитков — удобен в дальних поездках.\n\nЦена указана без НДС.\n\n✅ Техническая и юридическая чистота сделки.\n\n✅ Цена за автомобиль указана, как за наличный расчёт, так и при покупке в автокредит.\n\n✅ Трейд‑ин с максимальной выгодой.\n\n✅ Автокредитование.\n\n✅ Лизинг.\n\n✅ Автострахование.\n\n✅ Комиссия (реализация вашего автомобиля по вашей цене).\n\n✅ Выкуп вашего автомобиля.\n\nДобро пожаловать в Галеон Авто!\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
+    "price": 18720000,
+    "pics": [
+     "https://imgproxy-v2.tradedealer.ru/es9A2AyDBwr8qBDv62feGhjPVphfo4dQ_fQ5Bnxa_nQ/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTU1MTE2OS9jZDQzYWE4NjU5MzdkZGE1ODU2Y2ViYTFmMDFkYTUyMi5wbmc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/Cq0h7VF-ouVdAqMD3vp2SA3kvnbCQfAN0W_B857ezqE/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTU1MTE3MC83Yzg2MmNjYjIxMTAxOTE0ZjEyOGZmMzVmNjI3ODQyMC5qcGc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/CeNxxR9hilUe7_2vKCBD-sjOwgom3d_yLFgYEVxS7mg/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTU1MTE3MS85NGNhYThlOWQ2OGM3OWE5YTBiNDI3NWZjNzk5YTQyMi5qcGc.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/105551172/f79a79451c6e66d689ecbaaa3a0c68cb.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/105551173/ff18b12f779d279f56efbc4797519698.jpg"
+    ],
+    "year": 2023,
+    "run": 24791
    },
    "available": true,
    "sold_at": null

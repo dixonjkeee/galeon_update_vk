@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-02 12:55">
+<yml_catalog date="2026-12-03 17:03">
   <shop>
     <name>Галеон Авто</name>
     <company>Галеон Авто</company>
@@ -11,6 +11,31 @@
       <category id="2">Автомобили новые</category>
     </categories>
     <offers>
+      <offer id="LVVDD21B9PD122382" available="true">
+        <name>OMODA C5 2023 г. (зеленый)</name>
+        <description>Год выпуска: 2023
+Пробег: 7 372 км
+Двигатель: 1.6 л, 150 л.с., Бензин
+КПП: Робот
+Привод: Полный
+Кузов: Внедорожник
+Цвет: Зеленый
+VIN: LVVDD21B9PD122382
+
+Галеон Авто
+Москва, пр-кт Ленинский, д. 123В
+Тел.: +7 (499) 394-77-77</description>
+        <price>2150000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://imgproxy-v2.tradedealer.ru/xP0vl0B2BM4cm7REmJlWf8wkd-QGOFftKsb0AZIl1qg/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTUxNDg2Ny8xNmQwNmEwYTdmNjBkYjI3Njk2NGUwOTdjY2U2ZDI4Yy5qcGc.jpg</picture>
+        <picture>https://imgproxy-v2.tradedealer.ru/E6pa5otPQW_jwJx-EyAVLyn-4A7gYc40_gKbJhrw1mE/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTUxNDg2OC8yMjI0MDFkMmVhOTdhMGJlNGE0YWYyNTUxMzkwNTZjZi5qcGc.jpg</picture>
+        <picture>https://imgproxy-v2.tradedealer.ru/eYJh2YlmYttleFQ_HgV2sCRNDJUFDoQXoeUhqK9guNU/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTUxNDg2OS8xZjEzYTJkZWZlMjNjZTZkNWNiZGViNWE2YTA2OWNjNy5qcGc.jpg</picture>
+        <picture>https://tradeins.space/uploads/catalog_object_image/105514870/b963f68c47c7a7f140dfb678e71db26d.jpg</picture>
+        <picture>https://tradeins.space/uploads/catalog_object_image/105514871/591a31c426a81d408b45c2dbfda6d0c4.jpg</picture>
+        <param name="Год выпуска">2023</param>
+        <param name="Пробег, км">7372</param>
+      </offer>
       <offer id="X4XWX394900K73230" available="true">
         <name>BMW X3 2015 г. (синий)</name>
         <description>Год выпуска: 2015
@@ -70,31 +95,6 @@ BMW X3 xDrive20i, 2015 год, синий цвет. Отличный вариа�
         <picture>https://tradeins.space/uploads/catalog_object_image/105514919/511036e261895427d73ad3a1615c3d05.jpg</picture>
         <param name="Год выпуска">2015</param>
         <param name="Пробег, км">163071</param>
-      </offer>
-      <offer id="LVVDD21B9PD122382" available="true">
-        <name>OMODA C5 2023 г. (зеленый)</name>
-        <description>Год выпуска: 2023
-Пробег: 7 372 км
-Двигатель: 1.6 л, 150 л.с., Бензин
-КПП: Робот
-Привод: Полный
-Кузов: Внедорожник
-Цвет: Зеленый
-VIN: LVVDD21B9PD122382
-
-Галеон Авто
-Москва, пр-кт Ленинский, д. 123В
-Тел.: +7 (499) 394-77-77</description>
-        <price>2200000</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>1</categoryId>
-        <picture>https://imgproxy-v2.tradedealer.ru/xP0vl0B2BM4cm7REmJlWf8wkd-QGOFftKsb0AZIl1qg/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTUxNDg2Ny8xNmQwNmEwYTdmNjBkYjI3Njk2NGUwOTdjY2U2ZDI4Yy5qcGc.jpg</picture>
-        <picture>https://imgproxy-v2.tradedealer.ru/E6pa5otPQW_jwJx-EyAVLyn-4A7gYc40_gKbJhrw1mE/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTUxNDg2OC8yMjI0MDFkMmVhOTdhMGJlNGE0YWYyNTUxMzkwNTZjZi5qcGc.jpg</picture>
-        <picture>https://imgproxy-v2.tradedealer.ru/eYJh2YlmYttleFQ_HgV2sCRNDJUFDoQXoeUhqK9guNU/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTUxNDg2OS8xZjEzYTJkZWZlMjNjZTZkNWNiZGViNWE2YTA2OWNjNy5qcGc.jpg</picture>
-        <picture>https://tradeins.space/uploads/catalog_object_image/105514870/b963f68c47c7a7f140dfb678e71db26d.jpg</picture>
-        <picture>https://tradeins.space/uploads/catalog_object_image/105514871/591a31c426a81d408b45c2dbfda6d0c4.jpg</picture>
-        <param name="Год выпуска">2023</param>
-        <param name="Пробег, км">7372</param>
       </offer>
       <offer id="WBA5V51010FH32184" available="true">
         <name>BMW 3 серии 2019 г. (серый)</name>
@@ -585,7 +585,7 @@ VIN: WP1ZZZ9YZKDA39613
 Галеон Авто
 Москва, пр-кт Ленинский, д. 123В
 Тел.: +7 (499) 394-77-77</description>
-        <price>5100000</price>
+        <price>5000000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://imgproxy-v2.tradedealer.ru/LsSakNtxkkNjcYV6T_OIiZ2k5kjzTfpyxbULN3S2axc/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTEwMjc4Ny85MzEwNWMyOTIxMzU0N2FlZTgwNzRmYTYzZWU1YjBmOC5qcGc.jpg</picture>
@@ -2414,6 +2414,94 @@ AppleCarPlay
         <picture>https://tradeins.space/uploads/catalog_object_image/97284908/ae2094344a7fc795cfe228445932a4e9.jpg</picture>
         <param name="Год выпуска">2023</param>
         <param name="Пробег, км">20368</param>
+      </offer>
+      <offer id="W1K6G8CB8RA263819" available="true">
+        <name>Mercedes-Benz S-Класс AMG 2023 г. (черный)</name>
+        <description>Год выпуска: 2023
+Пробег: 24 791 км
+Двигатель: 4 л, 612 л.с., Гибрид
+КПП: АКПП
+Привод: Полный
+Кузов: Седан
+Цвет: Черный
+Владельцев по ПТС: 1
+VIN: W1K6G8CB8RA263819
+
+MERCEDES‑AMG S 63 E PERFORMANCE 2023г: ФЛАГМАНСКИЙ S‑КЛАСС С ХАРАКТЕРОМ СПОРТКАРА И ГИБРИДНОЙ МОЩЬЮ 802 Л. С.!
+
+1 ВЛАДЕЛЕЦ! РОДНОЙ ПРОБЕГ! КУЗОВ В ЗАВОДСКОМ ОКРАСЕ! НЕМЕЦКАЯ СБОРКА!
+
+Это гибрид, где 4, 0‑литровый V8 и электромотор работают как единая система, выдавая пиковые 802 л. с. и 1430 Н·м. Разгон 0–100 км/ч — 3, 3 секунды. Двухступенчатая коробка передач на задней оси, электронноуправляемый дифференциал! 9‑ступенчатый автомат AMG Speedshift MCT.
+
+БОГАТАЯ КОМПЛЕКТАЦИЯ!
+
+-Активная пневмоподвеска AMG RIDE CONTROL+
+
+-Опциональные акценты: антихром, затемнённые элементы, карбоновые детали.
+
+-Спортивные сиденья AMG с развитой боковой поддержкой, подогревом, вентиляцией и массажем.
+
+-Отделка: натуральная кожа, алькантара.
+
+-Решётка Panamericana, агрессивные бамперы AMG, двойные выхлопные патрубки, 20‑дюймовые AMG‑диски, фирменные акценты.
+
+-Мультимедийная система MBUX с голосовым управлением, навигацией, интеграцией сервисов.
+
+-Проекционный дисплей, беспроводная зарядка, премиальная акустика (Burmester High‑End 4D).
+
+-Бесключевой доступ на 4-ых дверях.
+
+3-х зонный климат‑контроль, атмосферная подсветка с выбором более 64 цветов, доводчики дверей.
+-Пакет Driving Assistance: адаптивный круиз‑контроль, удержание в полосе, автоматическое экстренное торможение, распознавание пешеходов/велосипедов.
+
+-Возможность зарядки от бытовой сети — удобно для поддержания заряда батареи.
+
+-Запас хода на электротяге: до 33 км (в городском цикле можно ездить почти бесшумно).
+
+-Камеры кругового обзора, парктроники спереди/сзади, система помощи при парковке.
+
+-Система PRE‑SAFE (подготовка к столкновению, натяжение ремней, закрытие окон/люка).
+
+-Подушки безопасности по периметру, включая коленную для водителя.
+
+Цифровой кокпит MBUX, сенсорные панели на руле и консоли, голосовое управление — минимум кнопок, максимум функционала.
+-Комфорт для задних пассажиров: индивидуальные планшеты на спинках передних сидений, комфортные оттоманки (выдвижные подставки для ног), сиденья с вентиляцией и массажем.
+
+-Холодильник для напитков — удобен в дальних поездках.
+
+Цена указана без НДС.
+
+✅ Техническая и юридическая чистота сделки.
+
+✅ Цена за автомобиль указана, как за наличный расчёт, так и при покупке в автокредит.
+
+✅ Трейд‑ин с максимальной выгодой.
+
+✅ Автокредитование.
+
+✅ Лизинг.
+
+✅ Автострахование.
+
+✅ Комиссия (реализация вашего автомобиля по вашей цене).
+
+✅ Выкуп вашего автомобиля.
+
+Добро пожаловать в Галеон Авто!
+
+Галеон Авто
+Москва, пр-кт Ленинский, д. 123В
+Тел.: +7 (499) 394-77-77</description>
+        <price>18720000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://imgproxy-v2.tradedealer.ru/es9A2AyDBwr8qBDv62feGhjPVphfo4dQ_fQ5Bnxa_nQ/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTU1MTE2OS9jZDQzYWE4NjU5MzdkZGE1ODU2Y2ViYTFmMDFkYTUyMi5wbmc.jpg</picture>
+        <picture>https://imgproxy-v2.tradedealer.ru/Cq0h7VF-ouVdAqMD3vp2SA3kvnbCQfAN0W_B857ezqE/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTU1MTE3MC83Yzg2MmNjYjIxMTAxOTE0ZjEyOGZmMzVmNjI3ODQyMC5qcGc.jpg</picture>
+        <picture>https://imgproxy-v2.tradedealer.ru/CeNxxR9hilUe7_2vKCBD-sjOwgom3d_yLFgYEVxS7mg/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTU1MTE3MS85NGNhYThlOWQ2OGM3OWE5YTBiNDI3NWZjNzk5YTQyMi5qcGc.jpg</picture>
+        <picture>https://tradeins.space/uploads/catalog_object_image/105551172/f79a79451c6e66d689ecbaaa3a0c68cb.jpg</picture>
+        <picture>https://tradeins.space/uploads/catalog_object_image/105551173/ff18b12f779d279f56efbc4797519698.jpg</picture>
+        <param name="Год выпуска">2023</param>
+        <param name="Пробег, км">24791</param>
       </offer>
       <offer id="ZFF02RPL7P0287461" available="true">
         <name>Ferrari Portofino 2022 г. (желтый)</name>
