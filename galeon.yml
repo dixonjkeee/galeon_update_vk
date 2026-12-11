@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-11 05:25">
+<yml_catalog date="2026-12-11 22:57">
   <shop>
     <name>Галеон Авто</name>
     <company>Галеон Авто</company>
@@ -354,7 +354,7 @@ VIN: SALEA7BN3M2043903
 Галеон Авто
 Москва, пр-кт Ленинский, д. 123В
 Тел.: +7 (499) 394-77-77</description>
-        <price>4400000</price>
+        <price>4350000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://imgproxy-v2.tradedealer.ru/BcThcej6zlV06xF0KlzmhJzvhLieZ-lfiD8G0SHktN4/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTEwMjgyMS82MmViMGJkMDk5ZDQ1N2RmY2NjMzFlZDI0MmY3N2U3NC5qcGc.jpg</picture>
@@ -439,6 +439,68 @@ VIN: MMBJJLC10SH049615
         <picture>https://tradeins.space/uploads/catalog_object_image/97171059/05184c59067cfca79911a649592ede22.jpg</picture>
         <param name="Год выпуска">2025</param>
         <param name="Пробег, км">49</param>
+      </offer>
+      <offer id="WP1ZZZ9YZKDA39613" available="true">
+        <name>Porsche Cayenne 2019 г. (синий)</name>
+        <description>Год выпуска: 2019
+Пробег: 196 000 км
+Двигатель: 3 л, 340 л.с., Бензин
+КПП: АКПП
+Привод: Полный
+Кузов: Внедорожник
+Цвет: Синий
+Владельцев по ПТС: 2
+VIN: WP1ZZZ9YZKDA39613
+
+ДИНАМИЧНЫЙ КРОССОВЕР ПРЕМИУМ СЕГМЕНТА!
+
+БЕНЗИНОВЫЙ ДВИГАТЕЛЬ МОЩНОСТЬЮ 340 л.с!
+
+КОРОБКА ПЕРЕДАЧ - КЛАССИЧЕСКИЙ 8-ми ступенчатый АВТОМАТ!
+
+ПОСТОЯННЫЙ ПОЛНЫЙ ПРИВОД С ВОЗМОЖНОСТЬЮ ВЫБОРА УСЛОВИЙ ЭКСПЛУАТАЦИИ!
+
+БЛОКИРОВКА МЕЖОСЕВОГО И ЗАДНЕГО ДИФФЕРЕНЦИАЛОВ!
+
+РЕГУЛИРУЕМАЯ ПНЕВМОПОДВЕСКА!
+
+АВТОМОБИЛЬ ПРИОБРЕТАЛСЯ НОВЫМ У ДИЛЕРА.
+
+1. ✅Техническая и юридическая чистота сделки.
+
+2. ✅ Цена на данный автомобиль указана как за наличный расчет, так и при покупке в автокредит.
+
+3. ✅Трейд-ин с максимальной выгодой.
+
+4. ✅Автокредитование.
+
+5. ✅Лизинг.
+
+6. ✅Автострахование ( Ведущие страховые компании:
+
+Ингосстрах, АльфаСтрахование, А24, МультиСервисГарант).
+
+7. ✅Комиссия ( реализация Вашего автомобиля по вашей цене).
+
+8. ✅Выкуп Вашего автомобиля - деньги в день сделки сразу.
+
+Автомобиль находится в Москве, в автосалоне.
+
+Звоните, будем рады ответить на ваши вопросы и организовать просмотр!
+
+Галеон Авто
+Москва, пр-кт Ленинский, д. 123В
+Тел.: +7 (499) 394-77-77</description>
+        <price>4950000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://imgproxy-v2.tradedealer.ru/LsSakNtxkkNjcYV6T_OIiZ2k5kjzTfpyxbULN3S2axc/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTEwMjc4Ny85MzEwNWMyOTIxMzU0N2FlZTgwNzRmYTYzZWU1YjBmOC5qcGc.jpg</picture>
+        <picture>https://imgproxy-v2.tradedealer.ru/vBvtF4gWMwB4zg6mKA-1UJD6DDq_Qees16enWrjeSmY/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTEwMjc4OC9hZDZkMjU0NTJjYmUyN2JmMmY3YjExZDc0ZjY2NjJkZi5qcGc.jpg</picture>
+        <picture>https://imgproxy-v2.tradedealer.ru/l5JZaheSoPj-4LQ4Yh5ZGkLh4Lr2X_gczcW11dxl-Xc/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTEwMjc4OS9lN2IyM2M5YmNkY2UwMGIwZjFmMTllOGFjZTYyNGM5Mi5qcGc.jpg</picture>
+        <picture>https://tradeins.space/uploads/catalog_object_image/105102790/96084d17350dbe349cc891c319d2dbd6.jpg</picture>
+        <picture>https://tradeins.space/uploads/catalog_object_image/105102791/73bf7f5ff18c3af46917c3218cdac851.jpg</picture>
+        <param name="Год выпуска">2019</param>
+        <param name="Пробег, км">196000</param>
       </offer>
       <offer id="WDD2173851A007489" available="true">
         <name>Mercedes-Benz S-Класс 2015 г. (белый)</name>
@@ -534,35 +596,31 @@ KEYLESS - GO
         <param name="Год выпуска">2015</param>
         <param name="Пробег, км">116249</param>
       </offer>
-      <offer id="WP1ZZZ9YZKDA39613" available="true">
-        <name>Porsche Cayenne 2019 г. (синий)</name>
+      <offer id="WDC1668561B235718" available="true">
+        <name>Mercedes-Benz GLS 2019 г. (черный)</name>
         <description>Год выпуска: 2019
-Пробег: 196 000 км
-Двигатель: 3 л, 340 л.с., Бензин
+Пробег: 113 184 км
+Двигатель: 3 л, 333 л.с., Бензин
 КПП: АКПП
 Привод: Полный
 Кузов: Внедорожник
-Цвет: Синий
-Владельцев по ПТС: 2
-VIN: WP1ZZZ9YZKDA39613
+Цвет: Черный
+Владельцев по ПТС: 1
+VIN: WDC1668561B235718
 
-ДИНАМИЧНЫЙ КРОССОВЕР ПРЕМИУМ СЕГМЕНТА!
+АВТОМОБИЛЬ ПРИОБРЕТАЛСЯ У ОФИЦИАЛЬНОГО ДИЛЕРА!
 
-БЕНЗИНОВЫЙ ДВИГАТЕЛЬ МОЩНОСТЬЮ 340 л.с!
+ОДИН ВЛАДЕЛЕЦ!
 
-КОРОБКА ПЕРЕДАЧ - КЛАССИЧЕСКИЙ 8-ми ступенчатый АВТОМАТ!
+ОРИГИНАЛ ПТС!
 
-ПОСТОЯННЫЙ ПОЛНЫЙ ПРИВОД С ВОЗМОЖНОСТЬЮ ВЫБОРА УСЛОВИЙ ЭКСПЛУАТАЦИИ!
+КУЗОВ В ЗАВОДСКОМ ОКРАСЕ!
 
-БЛОКИРОВКА МЕЖОСЕВОГО И ЗАДНЕГО ДИФФЕРЕНЦИАЛОВ!
-
-РЕГУЛИРУЕМАЯ ПНЕВМОПОДВЕСКА!
-
-АВТОМОБИЛЬ ПРИОБРЕТАЛСЯ НОВЫМ У ДИЛЕРА.
+ПРЕКРАСНОЕ ТЕХНИЧЕСКОЕ И ЭСТЕТИЧЕСКОЕ СОСТОЯНИЕ!
 
 1. ✅Техническая и юридическая чистота сделки.
 
-2. ✅ Цена на данный автомобиль указана как за наличный расчет, так и при покупке в автокредит.
+2. ✅ Цена на данный автомобиль указана как за наличный расчет.
 
 3. ✅Трейд-ин с максимальной выгодой.
 
@@ -570,31 +628,27 @@ VIN: WP1ZZZ9YZKDA39613
 
 5. ✅Лизинг.
 
-6. ✅Автострахование ( Ведущие страховые компании:
+6. ✅Автострахование.
 
-Ингосстрах, АльфаСтрахование, А24, МультиСервисГарант).
-
-7. ✅Комиссия ( реализация Вашего автомобиля по вашей цене).
+7. ✅Комиссия.
 
 8. ✅Выкуп Вашего автомобиля - деньги в день сделки сразу.
 
-Автомобиль находится в Москве, в автосалоне.
-
-Звоните, будем рады ответить на ваши вопросы и организовать просмотр!
+Добро пожаловать в Галеон Авто!
 
 Галеон Авто
 Москва, пр-кт Ленинский, д. 123В
 Тел.: +7 (499) 394-77-77</description>
-        <price>5000000</price>
+        <price>5100000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
-        <picture>https://imgproxy-v2.tradedealer.ru/LsSakNtxkkNjcYV6T_OIiZ2k5kjzTfpyxbULN3S2axc/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTEwMjc4Ny85MzEwNWMyOTIxMzU0N2FlZTgwNzRmYTYzZWU1YjBmOC5qcGc.jpg</picture>
-        <picture>https://imgproxy-v2.tradedealer.ru/vBvtF4gWMwB4zg6mKA-1UJD6DDq_Qees16enWrjeSmY/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTEwMjc4OC9hZDZkMjU0NTJjYmUyN2JmMmY3YjExZDc0ZjY2NjJkZi5qcGc.jpg</picture>
-        <picture>https://imgproxy-v2.tradedealer.ru/l5JZaheSoPj-4LQ4Yh5ZGkLh4Lr2X_gczcW11dxl-Xc/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTEwMjc4OS9lN2IyM2M5YmNkY2UwMGIwZjFmMTllOGFjZTYyNGM5Mi5qcGc.jpg</picture>
-        <picture>https://tradeins.space/uploads/catalog_object_image/105102790/96084d17350dbe349cc891c319d2dbd6.jpg</picture>
-        <picture>https://tradeins.space/uploads/catalog_object_image/105102791/73bf7f5ff18c3af46917c3218cdac851.jpg</picture>
+        <picture>https://imgproxy-v2.tradedealer.ru/ef1NQGt7XTpkeDyIlZDIQVU2SmIZfblLphqdbS3K4Bo/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk4MzA3MzEzLzYyOGRhZjg0ODc4OTZhZTQxMjQxYTI1MzFkNTdlOTg3LmpwZw.jpg</picture>
+        <picture>https://imgproxy-v2.tradedealer.ru/gmHMDIgq6iqYW4CbcghyU69ibmdz_fiQ4m3mgI5dl0Y/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk4MzA3MzE0LzUwOWYxYmE1MWViMDBkOTc1Y2ZhMTJmODNlOGY4MDI0LmpwZw.jpg</picture>
+        <picture>https://imgproxy-v2.tradedealer.ru/ju9evZ96DtGl-K4FThODqyQs2adFXorWW7UR8fRDb2w/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk4MzA3MzE1LzQxZGI3ODNhMmQ5MjNlNGE2ZjlhODU0YmYwYTkyNDdjLmpwZw.jpg</picture>
+        <picture>https://tradeins.space/uploads/catalog_object_image/98307316/3b411825a911b279deeef288c03bcac5.jpg</picture>
+        <picture>https://tradeins.space/uploads/catalog_object_image/98307317/3f500e7168c9c45c2b25599e9b1ec2a5.jpg</picture>
         <param name="Год выпуска">2019</param>
-        <param name="Пробег, км">196000</param>
+        <param name="Пробег, км">113184</param>
       </offer>
       <offer id="SALGA2BK9KA535260" available="true">
         <name>Land Rover Range Rover 2018 г. (красный)</name>
@@ -690,60 +744,6 @@ VIN: SALRA2BK4L2439427
         <picture>https://tradeins.space/uploads/catalog_object_image/97169710/097b9efb93a2401f6a40c8e70cff5018.jpg</picture>
         <param name="Год выпуска">2020</param>
         <param name="Пробег, км">69364</param>
-      </offer>
-      <offer id="WDC1668561B235718" available="true">
-        <name>Mercedes-Benz GLS 2019 г. (черный)</name>
-        <description>Год выпуска: 2019
-Пробег: 113 184 км
-Двигатель: 3 л, 333 л.с., Бензин
-КПП: АКПП
-Привод: Полный
-Кузов: Внедорожник
-Цвет: Черный
-Владельцев по ПТС: 1
-VIN: WDC1668561B235718
-
-АВТОМОБИЛЬ ПРИОБРЕТАЛСЯ У ОФИЦИАЛЬНОГО ДИЛЕРА!
-
-ОДИН ВЛАДЕЛЕЦ!
-
-ОРИГИНАЛ ПТС!
-
-КУЗОВ В ЗАВОДСКОМ ОКРАСЕ!
-
-ПРЕКРАСНОЕ ТЕХНИЧЕСКОЕ И ЭСТЕТИЧЕСКОЕ СОСТОЯНИЕ!
-
-1. ✅Техническая и юридическая чистота сделки.
-
-2. ✅ Цена на данный автомобиль указана как за наличный расчет.
-
-3. ✅Трейд-ин с максимальной выгодой.
-
-4. ✅Автокредитование.
-
-5. ✅Лизинг.
-
-6. ✅Автострахование.
-
-7. ✅Комиссия.
-
-8. ✅Выкуп Вашего автомобиля - деньги в день сделки сразу.
-
-Добро пожаловать в Галеон Авто!
-
-Галеон Авто
-Москва, пр-кт Ленинский, д. 123В
-Тел.: +7 (499) 394-77-77</description>
-        <price>5200000</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>1</categoryId>
-        <picture>https://imgproxy-v2.tradedealer.ru/ef1NQGt7XTpkeDyIlZDIQVU2SmIZfblLphqdbS3K4Bo/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk4MzA3MzEzLzYyOGRhZjg0ODc4OTZhZTQxMjQxYTI1MzFkNTdlOTg3LmpwZw.jpg</picture>
-        <picture>https://imgproxy-v2.tradedealer.ru/gmHMDIgq6iqYW4CbcghyU69ibmdz_fiQ4m3mgI5dl0Y/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk4MzA3MzE0LzUwOWYxYmE1MWViMDBkOTc1Y2ZhMTJmODNlOGY4MDI0LmpwZw.jpg</picture>
-        <picture>https://imgproxy-v2.tradedealer.ru/ju9evZ96DtGl-K4FThODqyQs2adFXorWW7UR8fRDb2w/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk4MzA3MzE1LzQxZGI3ODNhMmQ5MjNlNGE2ZjlhODU0YmYwYTkyNDdjLmpwZw.jpg</picture>
-        <picture>https://tradeins.space/uploads/catalog_object_image/98307316/3b411825a911b279deeef288c03bcac5.jpg</picture>
-        <picture>https://tradeins.space/uploads/catalog_object_image/98307317/3f500e7168c9c45c2b25599e9b1ec2a5.jpg</picture>
-        <param name="Год выпуска">2019</param>
-        <param name="Пробег, км">113184</param>
       </offer>
       <offer id="WDD2173781A007628" available="true">
         <name>Mercedes-Benz S-Класс AMG 2015 г. (черный)</name>
@@ -852,7 +852,7 @@ VIN: WBACY610709C25650
 Галеон Авто
 Москва, пр-кт Ленинский, д. 123В
 Тел.: +7 (499) 394-77-77</description>
-        <price>7000000</price>
+        <price>6900000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://imgproxy-v2.tradedealer.ru/oKyTfIjNlPz_wYAc8GsotDDJK0jHmarMI_l0XgPDalI/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMTE1NTA5NS9jMGViYmU2MTRhNjllMWZlZGQzZTI0NGZjOTY5NWQ2ZC5qcGc.jpg</picture>
@@ -898,7 +898,7 @@ VIN: WP0ZZZ97ZKL101976
 Галеон Авто
 Москва, пр-кт Ленинский, д. 123В
 Тел.: +7 (499) 394-77-77</description>
-        <price>7000000</price>
+        <price>6900000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://imgproxy-v2.tradedealer.ru/7uC-HKLo4o8AqojEbWNUz0rvbVFotsgYPVFfq4JCBIk/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMTQ1ODI5Ny9mZTU3ZTRmOTBiZjIxMzg3ZWQzOWE4M2NmMTMwYjdhNC5qcGc.jpg</picture>
@@ -2393,7 +2393,7 @@ V-12 , 6.6 (563л.с)
 Галеон Авто
 Москва, пр-кт Ленинский, д. 123В
 Тел.: +7 (499) 394-77-77</description>
-        <price>12900000</price>
+        <price>12700000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://imgproxy-v2.tradedealer.ru/_UKmJb8QMqe3pJwYefwAprBfk9_uUimFlBiv40vOmRk/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk4MDM1MzUzLzEzNTVkOWQyMTRiZmRhN2NkMGJiY2FiODFkYWQyZjQxLmpwZw.jpg</picture>
