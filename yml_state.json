@@ -1,24 +1,6 @@
 {
- "updated": "2026-12-14T09:27:44",
+ "updated": "2026-12-15T09:36:35",
  "cars": {
-  "LVVDD21B9PD122382": {
-   "offer": {
-    "name": "OMODA C5 2023 г. (зеленый)",
-    "description": "Год выпуска: 2023\nПробег: 7 372 км\nДвигатель: 1.6 л, 150 л.с., Бензин\nКПП: Робот\nПривод: Полный\nКузов: Внедорожник\nЦвет: Зеленый\nVIN: LVVDD21B9PD122382\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
-    "price": 2150000,
-    "pics": [
-     "https://imgproxy-v2.tradedealer.ru/xP0vl0B2BM4cm7REmJlWf8wkd-QGOFftKsb0AZIl1qg/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTUxNDg2Ny8xNmQwNmEwYTdmNjBkYjI3Njk2NGUwOTdjY2U2ZDI4Yy5qcGc.jpg",
-     "https://imgproxy-v2.tradedealer.ru/E6pa5otPQW_jwJx-EyAVLyn-4A7gYc40_gKbJhrw1mE/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTUxNDg2OC8yMjI0MDFkMmVhOTdhMGJlNGE0YWYyNTUxMzkwNTZjZi5qcGc.jpg",
-     "https://imgproxy-v2.tradedealer.ru/eYJh2YlmYttleFQ_HgV2sCRNDJUFDoQXoeUhqK9guNU/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTUxNDg2OS8xZjEzYTJkZWZlMjNjZTZkNWNiZGViNWE2YTA2OWNjNy5qcGc.jpg",
-     "https://tradeins.space/uploads/catalog_object_image/105514870/b963f68c47c7a7f140dfb678e71db26d.jpg",
-     "https://tradeins.space/uploads/catalog_object_image/105514871/591a31c426a81d408b45c2dbfda6d0c4.jpg"
-    ],
-    "year": 2023,
-    "run": 7372
-   },
-   "available": true,
-   "sold_at": null
-  },
   "X4XWX394900K73230": {
    "offer": {
     "name": "BMW X3 2015 г. (синий)",
@@ -37,11 +19,29 @@
    "available": true,
    "sold_at": null
   },
+  "LVVDD21B9PD122382": {
+   "offer": {
+    "name": "OMODA C5 2023 г. (зеленый)",
+    "description": "Год выпуска: 2023\nПробег: 7 372 км\nДвигатель: 1.6 л, 150 л.с., Бензин\nКПП: Робот\nПривод: Полный\nКузов: Внедорожник\nЦвет: Зеленый\nVIN: LVVDD21B9PD122382\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
+    "price": 2200000,
+    "pics": [
+     "https://imgproxy-v2.tradedealer.ru/xP0vl0B2BM4cm7REmJlWf8wkd-QGOFftKsb0AZIl1qg/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTUxNDg2Ny8xNmQwNmEwYTdmNjBkYjI3Njk2NGUwOTdjY2U2ZDI4Yy5qcGc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/E6pa5otPQW_jwJx-EyAVLyn-4A7gYc40_gKbJhrw1mE/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTUxNDg2OC8yMjI0MDFkMmVhOTdhMGJlNGE0YWYyNTUxMzkwNTZjZi5qcGc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/eYJh2YlmYttleFQ_HgV2sCRNDJUFDoQXoeUhqK9guNU/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTUxNDg2OS8xZjEzYTJkZWZlMjNjZTZkNWNiZGViNWE2YTA2OWNjNy5qcGc.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/105514870/b963f68c47c7a7f140dfb678e71db26d.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/105514871/591a31c426a81d408b45c2dbfda6d0c4.jpg"
+    ],
+    "year": 2023,
+    "run": 7372
+   },
+   "available": true,
+   "sold_at": null
+  },
   "WBA5V51010FH32184": {
    "offer": {
     "name": "BMW 3 серии 2019 г. (серый)",
     "description": "Год выпуска: 2019\nПробег: 180 187 км\nДвигатель: 2 л, 190 л.с., Дизель\nКПП: АКПП\nПривод: Задний\nКузов: Седан\nЦвет: Серый\nВладельцев по ПТС: 1\nVIN: WBA5V51010FH32184\n\nПРЕМИАЛЬНЫЙ СЕДАН С УДАЧНЫМ СОЧЕТАНИЕМ ДИНАМИКИ И ФИРМЕННОЙ ЭРГОНОМИКИ BMW.\n\nНЕМЕЦКАЯ СБОРКА!\n\nНАДЁЖНЫЙ ЭКОНОМИЧНЫЙ ДИЗЕЛЬНЫЙ ДВИГАТЕЛЬ В47, С ДОНАЛОГОВОЙ МОЩНОСТЬЮ 190 л.с.!\n\nКОРОБКА ПЕРЕДАЧ - КЛАССИЧЕСКИЙ, 8-ст АВТОМАТ!\n\nКОМПЛЕКТАЦИЯ С М-ПАКЕТОМ, КОМБИНИРОВАННЫМ САЛОНОМ, ЧЁРНЫМ ПОТОЛКОМ, ПОДОГРЕВОМ РУЛЯ, 3-Х ЗОННЫМ КЛИМАТОМ, ЛИТЫМИ ДИСКАМИ R19 и т.д.\n\nАВТОМОБИЛЬ ДИЛЕРСКИЙ!\n\nОДИН ВЛАДЕЛЕЦ, ПТС ОРИГИНАЛ!\n\nРОДНОЙ ПРОБЕГ!\n\nТРЕПЕТНОЕ ОТНОШЕНИЕ К АВТОМОБИЛЮ!\n\nКУЗОВ В ОТЛИЧНОМ СОСТОЯНИИ, ПЕРЕДНЯЯ ЧАСТЬ В БРОНЕПЛЁНКЕ!\n\nСАЛОН КРАЙНЕ ОПРЯТНЫЙ, ЦЕЛЫЙ, НЕ ПРОКУРЕН, БЕЗ ЦАРАПИН!\n\nСВОЕВРЕМЕННОЕ ТЕХНИЧЕСКОЕ ОБСЛУЖИВАНИЕ!\n\nЕСТЬ СЕРВИСНАЯ ИСТОРИЯ В ВИДЕ ЗАКАЗ-НАРЯДОВ!\n\nПОЛНАЯ КОМПЛЕКТНОСТЬ: 2 КЛЮЧА, РУКОВОДСТВО ПО ЭКСПЛУАТАЦИИ, ЗНАК АВАРИЙНОЙ ОСТАНОВКИ, АПТЕЧКА.\n\nДОПОЛНИТЕЛЬНО УСТАНОВЛЕНО:\n\n+ Иммобилайзер\n\n+ Секретные гайки колёс\n\n+ Тонировка задних стёкол\n\n+ Керамика кузова\n\n+ Коврик багажника.\n\nЕсть действующая диагностическая карта до 2028г.\n\n1. ✅Техническая и юридическая чистота сделки.\n\n2. ✅ Цена на данный автомобиль указана за наличный расчет.\n\n3. ✅Трейд-ин с максимальной выгодой.\n\n4. ✅Автокредитование.\n\n5. ✅Лизинг.\n\n6. ✅Автострахование.\n\n7. ✅Комиссия.\n\n8. ✅Выкуп Вашего автомобиля - деньги в день сделки сразу.\n\nДобро пожаловать в Галеон Авто!\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
-    "price": 2800000,
+    "price": 2750000,
     "pics": [
      "https://imgproxy-v2.tradedealer.ru/9tpN7VzqINkIoysmpa_CDfLJPiEQO8tuyyasajLB5p0/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMzU1NDI2MS9iMmQzNjQ5MjJhYzM0NTRlZTkyMzY4NGExNTY2ZWQ1NS5qcGc.jpg",
      "https://imgproxy-v2.tradedealer.ru/hvnBjeH3dh9DuZ_jN34GXnb9zBvBUaUa6AJn3bvrTtQ/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMzU1NDI2Mi8zZGFlYzk4MWVlZTljYWQ0ZDE2MmViYTllYjk3MzIzZS5qcGc.jpg",
@@ -59,7 +59,7 @@
    "offer": {
     "name": "Volkswagen Tiguan 2021 г. (белый)",
     "description": "Год выпуска: 2021\nПробег: 185 361 км\nДвигатель: 2 л, 220 л.с., Бензин\nКПП: Робот\nПривод: Полный\nКузов: Внедорожник\nЦвет: Белый\nВладельцев по ПТС: 1\nVIN: XW8ZZZ5NZMG013222\n\nСОВРЕМЕННЫЙ ГОРОДСКОЙ КРОССОВЕР Volkswagen Tiguan!\n\nБЕНЗИНОВЫЙ ДВИГАТЕЛЬ МОЩНОСТЬЮ 220 л.с!\n\nПОЛНЫЙ ПРИВОД С ВЫБОРОМ РЕЖИМОВ ЭКСПЛУАТАЦИИ!\n\nМАКСИМАЛЬНАЯ КОМПЛЕКТАЦИЯ R-Line: бесключевой доступ, кнопка START-STOP, кожаный салон, электрорегулировка передних сидений с памятью, 3-х зонный климат-контроль, адаптивный круиз-контроль, подогрев всех сидений, подогрев лобового по всей поверхности, штатная мультимедиа с большим монитором, навигацией, громкой связью, камеры кругового обзора, датчики парковки перед/зад, система помощи при парковке, система отслеживания слепых зон, адаптивная LED оптика, инвертор на 220V, электропривод крышки багажника, литые диски R19 и т.д.\n\nАВТОМОБИЛЬ ДИЛЕРСКИЙ!\n\nОДИН ВЛАДЕЛЕЦ!\n\nЧЕСТНЫЙ ПРОБЕГ!\n\nСВОЕВРЕМЕННОЕ ОБСЛУЖИВАНИЕ!\n\nКУЗОВ В ЗАВОДСКОМ ОКРАСЕ!!!\n\nЗЕЛЁНАЯ ИСТОРИЯ АВТО:\n\nБЕЗ ДТП, БЕЗ СТРАХОВЫХ ВЫПЛАТ, БЕЗ ПОДСЧЁТОВ КУЗОВНЫХ РАБОТ!\n\nПОЛНАЯ КОМПЛЕКТНОСТЬ: 2 ключа зажигания, руководство по эксплуатации, полка багажника, запасное колесо, домкрат, инструменты.\n\nДОПОЛНИТЕЛЬНО УСТАНОВЛЕНО:\n\n+ Композитная защита моторного отсека\n\n+ Защитная сетка решетки радиатора\n\n+ Коврики салона резина/текстиль\n\n+ Коврик багажника\n\n+ Фирменный набор автомобилиста.\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
-    "price": 3100000,
+    "price": 2990000,
     "pics": [
      "https://imgproxy-v2.tradedealer.ru/S8BbkGD5EvWr-hVxX_gAlij2gZZJa1aSGD6GhOcm9TI/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNDE1Nzk2Ni83YzZiOWQ0NjE1NTU1NDAyMjZiNGQ1Mjc1OTIwZmJhMC5qcGc.jpg",
      "https://imgproxy-v2.tradedealer.ru/RPICjk44WzWQ1GQyM0ub9w4PYdq8PcS3MMm0Aku85NM/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNDE1Nzk2Ny9jOGQzNDUzMjM4OTdkNWNhZTJmZWNiODlmNDAyOWQ2ZC5qcGc.jpg",
@@ -77,7 +77,7 @@
    "offer": {
     "name": "Land Rover Range Rover Sport 2018 г. (коричневый)",
     "description": "Год выпуска: 2018\nПробег: 175 258 км\nДвигатель: 3 л, 249 л.с., Дизель\nКПП: АКПП\nПривод: Полный\nКузов: Внедорожник\nЦвет: Коричневый\nVIN: SALWA2BK4JA190794\n\nБРИТАНСКИЙ ПОЛНОПРИВОДНЫЙ ВНЕДОРОЖНИК ПРЕМИУМ КЛАССА!\n\nРЕСТАЙЛИНГОВЫЙ КУЗОВ!\n\nЭКОНОМИЧНЫЙ ДИЗЕЛЬНЫЙ ДВИГАТЕЛЬ С ДОНАЛОГОВОЙ МОЩНОСТЬЮ 249 л.с!\n\nКОРОБКА ПЕРЕДАЧ - КЛАССИЧЕСКИЙ 8-ми ступенчатый АВТОМАТ!\n\nРЕГУЛИРУЕМАЯ ПНЕВМОПОДВЕСКА!\n\nКОМПЛЕКТАЦИЯ SE, с панорамой и стационарными порогами.\n\nТРИ ВЛАДЕЛЬЦА.\n\nОРИГИНАЛЬНЫЙ ПРОБЕГ!\n\nКУЗОВ В ОТЛИЧНОМ СОСТОЯНИИ!\n\nСОГЛАСНО ИНСТРУМЕНТАЛЬНОГО ОСМОТРА, БЕЗ ВТОРИЧНЫХ ОКРАСОВ!\n\nПЕРЕДНЯЯ ЧАСТЬ АВТО В БРОНЕПЛЕНКЕ!\n\nТЕХНИКА БЕЗ НАРЕКАНИЙ, ВСЁ РАБОТАЕТ КАК ПОЛОЖЕНО!\n\nПОЛНЫЙ НАБОР КЛЮЧЕЙ ЗАЖИГАНИЯ, 2шт!\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
-    "price": 4300000,
+    "price": 4100000,
     "pics": [
      "https://imgproxy-v2.tradedealer.ru/MEDwPOZ4E356lrrDBzcxwnX1UDfDK0vGKsILekjNQbM/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMzQ1ODYxMC83NmZhMGE3M2FiYjVjNTY1ZmU1MDQ4NzMwODQ3MTA2OS5qcGc.jpg",
      "https://imgproxy-v2.tradedealer.ru/fbpTj1DMBUhUvYb8LhlrnmkBfbauXzXGd1QL_VShiyM/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMzQ1ODYxMS9iNTQwN2QyZTU5MzI0NzUyNmFiYmU1ZGI4YjQyMTMwMC5qcGc.jpg",
@@ -113,7 +113,7 @@
    "offer": {
     "name": "Mitsubishi L200 2025 г. (белый)",
     "description": "Год выпуска: 2025\nПробег: 49 км\nДвигатель: 2.4 л, 150 л.с., Дизель\nКПП: МКПП\nПривод: Полный\nКузов: Пикап Двойная кабина\nЦвет: Белый\nVIN: MMBJJLC10SH049615\n\nАБСОЛЮТНО НОВЫЙ MITSUBISHI L200 6-го ПОКОЛЕНИЯ В НАЛИЧИИ В МОСКВЕ!\n\nВЫ БУДЕТЕ ПЕРВЫМ ВЛАДЕЛЬЦЕМ!\n\nПараллельный импорт из ОАЭ.\n\nОПЛАЧЕН КОММЕРЧЕСКИЙ УТИЛЬСБОР!\n\nВОЗМОЖНА ПРОДАЖА НА ОРГАНИЗАЦИЮ С НДС, СТОИМОСТЬ 6 200 000р!\n\nТЯГОВИТЫЙ ДИЗЕЛЬНЫЙ ДВИГАТЕЛЬ С ДОНАЛОГОВОЙ МОЩНОСТЬЮ 150 л.с!\n\nКОРОБКА ПЕРЕДАЧ - 6-ст МКПП!\n\nПОДКЛЮЧАЕМЫЙ ПОЛНЫЙ ПРИВОД!\n\nАНГЛОЯЗЫЧНОЕ МЕНЮ.\n\nДВА КЛЮЧА ЗАЖИГАНИЯ.\n\nКОМПЛЕКТАЦИЯ:\n\nКожаный мультируль\n\nКондиционер\n\nКруиз-контроль\n\nШтатное мультимедийное устройство\n\nКамера заднего вида\n\nБлокировка заднего дифференциала\n\nЭлектрорегулировка зеркал\n\nЭлектро-стеклоподъёмники\n\nПротивотуманные фары\n\nПороги-площадки\n\nЛитые диски R16, и т.д.\n\nДОПОЛНИТЕЛЬНО УСТАНОВЛЕНО:\n\nПластиковый вкладыш в кузов\n\nСотовые коврики салона.\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
-    "price": 4949998,
+    "price": 4750000,
     "pics": [
      "https://imgproxy-v2.tradedealer.ru/a2yIztC3UMvt2OsZnYL_uFvIXY_FDwgeVjiT6s9U8Sk/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk3MTcxMDU1L2MwM2U0YjI4YzdhYmFhYTRkYWU1ZWE3ZDAyMTUwMTc4LmpwZw.jpg",
      "https://imgproxy-v2.tradedealer.ru/pfYCuyhPouOBd0Qip3CnzjeVu7U-k3dXCTjasfU8hEE/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk3MTcxMDU2LzkyNTZjMDI2NTg3NmY0ZGI0M2NkNjE1NGI2NjQ5MWUwLmpwZw.jpg",
@@ -127,11 +127,29 @@
    "available": true,
    "sold_at": null
   },
+  "WDD2173851A007489": {
+   "offer": {
+    "name": "Mercedes-Benz S-Класс 2015 г. (белый)",
+    "description": "Год выпуска: 2015\nПробег: 116 249 км\nДвигатель: 4.7 л, 455 л.с., Бензин\nКПП: АКПП\nПривод: Полный\nКузов: Купе\nЦвет: Белый\nВладельцев по ПТС: 9\nVIN: WDD2173851A007489\n\nРОСКОШНЫЙ КУПЕ ПРЕДСТАВИТЕЛЬСКОГО КЛАССА Mercedes-Benz S 500 4MATIC\n\nБЕНЗИНОВЫЙ ДВИГАТЕЛЬ мощностью 456 л.с!\n\nКоробка передач - КЛАССИЧЕСКИЙ 7-ми ступенчатый АВТОМАТ!\n\nПОЛНЫЙ ПРИВОД, ПНЕВМОПОДВЕСКА!\n\nПОДТВЕРЖДЁННЫЙ ПРОБЕГ!\n\nКУЗОВ В ОТЛИЧНОМ СОСТОЯНИИ, В ЗАВОДСКОМ ОКРАСЕ!!!\n\nПОЛНОСТЬЮ В БЕЛОЙ МАТОВОЙ ПЛЁНКЕ!\n\nШИКАРНАЯ КОМПЛЕКТАЦИЯ:\n\nКАМЕРЫ КРУГОВОГО ОБЗОРА\nДОВОДЧИКИ ДВЕРЕЙ\nКОЖА - ЧЕРНАЯ / АНТРАЦИТ\nАКТИВНЫЙ ПАРКОВОЧНЫЙ АССИСТЕНТ\nАКТИВНЫЙ АССИСТЕНТ КОНТРОЛЯ \"МЕРТВОЙ ЗОНЫ\"\nАКТИВНАЯ СИСТЕМА УДЕРЖАНИЯ ПОЛОСЫ ДВИЖЕНИЯ (FAP)\nВНУТРЕННЕЕ И НАРУЖНОЕ ЗЕРКАЛО С АВТОМАТ.ЗАТЕМН.\nСИСТЕМА ПРЕДУПРЕЖДЕНИЯ И ЗАЩИТЫ ОТ НАЕЗДА СЗАДИ\nСИСТЕМА ЭКСТР. ТОРМОЖЕНИЯ С РАСШИР. ФУНКЦ. (BAS+)\nАВТОНОМ.ТОРМОЗН.ДЕЙСТВИЕ/ПРЕДУПР.ДЛЯ ЗАЩИТЫ ПЕШЕХ.\nПАКЕТ ПАМЯТИ (ВОД.СИДЕНЬЕ, РУЛ.КОЛОНКА И ЗЕРКАЛО)\nСПОРТ. КОЖАНОЕ РУЛЕВОЕ КОЛЕСО С ДЕКОРАТ. ВСТАВКОЙ\nКОНДИЦИОНИРОВАНИЕ СИДЕНИЙ СПЕРЕДИ\nСИДЕНЬЕ С ДИНАМИЧЕСКОЙ ПОДДЕРЖКОЙ СЛЕВА И СПРАВА\nСЕНСОРНАЯ ПАНЕЛЬ С ПОВОРОТНО-НАЖИМНЫМ РЕГУЛЯТОРОМ\nФРОНТАЛЬНАЯ ИНДИКАЦИЯ (ДИСПЛЕЙ НА ВЕТРОВОМ СТЕКЛЕ)\nСИСТЕМА ПРЕДУПРЕЖДЕНИЯ О ПАДЕНИИ ДАВЛЕНИЯ В ШИНАХ\nРАСПОЗНАВАНИЕ ДОРОЖНЫХ ЗНАКОВ\nВНУТРЕННЯЯ ОБЛИЦОВКА КРЫШИ, ТКАНЬ ЧЕРНАЯ\nСИСТЕМА АВТОМАТИЧЕСКОГО КЛИМАТ-КОНТРОЛЯ\nСВЕТОДИОД.ФАРА С ДИНАМИЧ.РЕГУЛ.ДЛЯ ПРАВОСТОР.ДВИЖ.\nAMG ДИСКИ СО СПИЦАМИ 21\" С РАЗНЫМИ ШИНАМИ\nПЕР.СПОЙЛЕР И НАКЛАДКИ ПОРОГОВ AMG\nАЛМАЗНО-БЕЛЫЙ - КРАСКА METALLIC\nОТДЕЛЬНАЯ БЛОКИРОВКА КРЫШКИ БАГАЖНИКА\nKEYLESS - GO\nПОДОГРЕВ СИДЕНИЙ ПОВЫШ. КОМФОРТНОСТИ (ПЕРЕДН.)\nСПОРТ-ПАКЕТ AMG\nДОП. УСТАНОВКА ПРОГР. ОБЕСПЕЧ. ДЛЯ КОРОБКИ ПЕРЕДАЧ\nНЕПОСРЕДСТВЕНН. ПУСК / ФУНКЦИЯ ПУСКА/ОСТАНОВКИ ECO\nДЕКОРАТ. ЭЛЕМЕНТЫ ИЗ ДРЕВЕСИНЫ ЯСЕНЯ\nАДАПТИВНЫЙ СТОП-СИГНАЛ МИГАЮЩИЙ и т.д.\nАвтомобиль продается на зимних фрикционных шинах.\n\n1. ✅Техническая и юридическая чистота сделки.\n\n2. ✅ Цена на данный автомобиль указана, как за наличный расчет, так и при покупке в автокредит.\n\n3. ✅Трейд-ин с максимальной выгодой.\n\n4. ✅Автокредитование.\n\n5. ✅Лизинг.\n\n6. ✅Автострахование\n\n7. ✅Комиссия ( реализация Вашего автомобиля по вашей цене).\n\n8. ✅Выкуп Вашего автомобиля - деньги в день сделки сразу.\n\nДобро пожаловать в Галеон Авто\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
+    "price": 4800000,
+    "pics": [
+     "https://imgproxy-v2.tradedealer.ru/2-FaICc5u443tkcHlb2J9lqzgf7Ff2656PY-ba3XIQk/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTEwMjg2MC8zNTk2ZjAzZGFiYTVmMmVmZmFkNzIwMWRkZjkzNDRiYi5qcGc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/ycNdlPYqLxGdxzcZCPeJNeYAIdRcAjqQjXWLUHL3fSM/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTEwMjg2MS80Njg2YTIyMzZhNzIxMDlmY2UyMTQ2ZjgxNTliN2E3MC5qcGc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/d6_1nNbMku2D1GSDUGxcrU1TzUjZGULmF6sCqbeojho/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTEwMjg2Mi9jY2FkM2Q1MmQ0NWM5MjM5N2E1MmVlZjAzMzU3YzdkOC5qcGc.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/105102863/74b311f93e8254f269ddce7b77ea926d.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/105102864/bc183827bf370e8a0a66a1bbfc4a4f42.jpg"
+    ],
+    "year": 2015,
+    "run": 116249
+   },
+   "available": true,
+   "sold_at": null
+  },
   "WP1ZZZ9YZKDA39613": {
    "offer": {
     "name": "Porsche Cayenne 2019 г. (синий)",
     "description": "Год выпуска: 2019\nПробег: 196 000 км\nДвигатель: 3 л, 340 л.с., Бензин\nКПП: АКПП\nПривод: Полный\nКузов: Внедорожник\nЦвет: Синий\nВладельцев по ПТС: 2\nVIN: WP1ZZZ9YZKDA39613\n\nДИНАМИЧНЫЙ КРОССОВЕР ПРЕМИУМ СЕГМЕНТА!\n\nБЕНЗИНОВЫЙ ДВИГАТЕЛЬ МОЩНОСТЬЮ 340 л.с!\n\nКОРОБКА ПЕРЕДАЧ - КЛАССИЧЕСКИЙ 8-ми ступенчатый АВТОМАТ!\n\nПОСТОЯННЫЙ ПОЛНЫЙ ПРИВОД С ВОЗМОЖНОСТЬЮ ВЫБОРА УСЛОВИЙ ЭКСПЛУАТАЦИИ!\n\nБЛОКИРОВКА МЕЖОСЕВОГО И ЗАДНЕГО ДИФФЕРЕНЦИАЛОВ!\n\nРЕГУЛИРУЕМАЯ ПНЕВМОПОДВЕСКА!\n\nАВТОМОБИЛЬ ПРИОБРЕТАЛСЯ НОВЫМ У ДИЛЕРА.\n\n1. ✅Техническая и юридическая чистота сделки.\n\n2. ✅ Цена на данный автомобиль указана как за наличный расчет, так и при покупке в автокредит.\n\n3. ✅Трейд-ин с максимальной выгодой.\n\n4. ✅Автокредитование.\n\n5. ✅Лизинг.\n\n6. ✅Автострахование ( Ведущие страховые компании:\n\nИнгосстрах, АльфаСтрахование, А24, МультиСервисГарант).\n\n7. ✅Комиссия ( реализация Вашего автомобиля по вашей цене).\n\n8. ✅Выкуп Вашего автомобиля - деньги в день сделки сразу.\n\nАвтомобиль находится в Москве, в автосалоне.\n\nЗвоните, будем рады ответить на ваши вопросы и организовать просмотр!\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
-    "price": 4950000,
+    "price": 4800000,
     "pics": [
      "https://imgproxy-v2.tradedealer.ru/LsSakNtxkkNjcYV6T_OIiZ2k5kjzTfpyxbULN3S2axc/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTEwMjc4Ny85MzEwNWMyOTIxMzU0N2FlZTgwNzRmYTYzZWU1YjBmOC5qcGc.jpg",
      "https://imgproxy-v2.tradedealer.ru/vBvtF4gWMwB4zg6mKA-1UJD6DDq_Qees16enWrjeSmY/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTEwMjc4OC9hZDZkMjU0NTJjYmUyN2JmMmY3YjExZDc0ZjY2NjJkZi5qcGc.jpg",
@@ -145,20 +163,38 @@
    "available": true,
    "sold_at": null
   },
-  "WDD2173851A007489": {
+  "SALGA2BK9KA535260": {
    "offer": {
-    "name": "Mercedes-Benz S-Класс 2015 г. (белый)",
-    "description": "Год выпуска: 2015\nПробег: 116 249 км\nДвигатель: 4.7 л, 455 л.с., Бензин\nКПП: АКПП\nПривод: Полный\nКузов: Купе\nЦвет: Белый\nВладельцев по ПТС: 9\nVIN: WDD2173851A007489\n\nРОСКОШНЫЙ КУПЕ ПРЕДСТАВИТЕЛЬСКОГО КЛАССА Mercedes-Benz S 500 4MATIC\n\nБЕНЗИНОВЫЙ ДВИГАТЕЛЬ мощностью 456 л.с!\n\nКоробка передач - КЛАССИЧЕСКИЙ 7-ми ступенчатый АВТОМАТ!\n\nПОЛНЫЙ ПРИВОД, ПНЕВМОПОДВЕСКА!\n\nПОДТВЕРЖДЁННЫЙ ПРОБЕГ!\n\nКУЗОВ В ОТЛИЧНОМ СОСТОЯНИИ, В ЗАВОДСКОМ ОКРАСЕ!!!\n\nПОЛНОСТЬЮ В БЕЛОЙ МАТОВОЙ ПЛЁНКЕ!\n\nШИКАРНАЯ КОМПЛЕКТАЦИЯ:\n\nКАМЕРЫ КРУГОВОГО ОБЗОРА\nДОВОДЧИКИ ДВЕРЕЙ\nКОЖА - ЧЕРНАЯ / АНТРАЦИТ\nАКТИВНЫЙ ПАРКОВОЧНЫЙ АССИСТЕНТ\nАКТИВНЫЙ АССИСТЕНТ КОНТРОЛЯ \"МЕРТВОЙ ЗОНЫ\"\nАКТИВНАЯ СИСТЕМА УДЕРЖАНИЯ ПОЛОСЫ ДВИЖЕНИЯ (FAP)\nВНУТРЕННЕЕ И НАРУЖНОЕ ЗЕРКАЛО С АВТОМАТ.ЗАТЕМН.\nСИСТЕМА ПРЕДУПРЕЖДЕНИЯ И ЗАЩИТЫ ОТ НАЕЗДА СЗАДИ\nСИСТЕМА ЭКСТР. ТОРМОЖЕНИЯ С РАСШИР. ФУНКЦ. (BAS+)\nАВТОНОМ.ТОРМОЗН.ДЕЙСТВИЕ/ПРЕДУПР.ДЛЯ ЗАЩИТЫ ПЕШЕХ.\nПАКЕТ ПАМЯТИ (ВОД.СИДЕНЬЕ, РУЛ.КОЛОНКА И ЗЕРКАЛО)\nСПОРТ. КОЖАНОЕ РУЛЕВОЕ КОЛЕСО С ДЕКОРАТ. ВСТАВКОЙ\nКОНДИЦИОНИРОВАНИЕ СИДЕНИЙ СПЕРЕДИ\nСИДЕНЬЕ С ДИНАМИЧЕСКОЙ ПОДДЕРЖКОЙ СЛЕВА И СПРАВА\nСЕНСОРНАЯ ПАНЕЛЬ С ПОВОРОТНО-НАЖИМНЫМ РЕГУЛЯТОРОМ\nФРОНТАЛЬНАЯ ИНДИКАЦИЯ (ДИСПЛЕЙ НА ВЕТРОВОМ СТЕКЛЕ)\nСИСТЕМА ПРЕДУПРЕЖДЕНИЯ О ПАДЕНИИ ДАВЛЕНИЯ В ШИНАХ\nРАСПОЗНАВАНИЕ ДОРОЖНЫХ ЗНАКОВ\nВНУТРЕННЯЯ ОБЛИЦОВКА КРЫШИ, ТКАНЬ ЧЕРНАЯ\nСИСТЕМА АВТОМАТИЧЕСКОГО КЛИМАТ-КОНТРОЛЯ\nСВЕТОДИОД.ФАРА С ДИНАМИЧ.РЕГУЛ.ДЛЯ ПРАВОСТОР.ДВИЖ.\nAMG ДИСКИ СО СПИЦАМИ 21\" С РАЗНЫМИ ШИНАМИ\nПЕР.СПОЙЛЕР И НАКЛАДКИ ПОРОГОВ AMG\nАЛМАЗНО-БЕЛЫЙ - КРАСКА METALLIC\nОТДЕЛЬНАЯ БЛОКИРОВКА КРЫШКИ БАГАЖНИКА\nKEYLESS - GO\nПОДОГРЕВ СИДЕНИЙ ПОВЫШ. КОМФОРТНОСТИ (ПЕРЕДН.)\nСПОРТ-ПАКЕТ AMG\nДОП. УСТАНОВКА ПРОГР. ОБЕСПЕЧ. ДЛЯ КОРОБКИ ПЕРЕДАЧ\nНЕПОСРЕДСТВЕНН. ПУСК / ФУНКЦИЯ ПУСКА/ОСТАНОВКИ ECO\nДЕКОРАТ. ЭЛЕМЕНТЫ ИЗ ДРЕВЕСИНЫ ЯСЕНЯ\nАДАПТИВНЫЙ СТОП-СИГНАЛ МИГАЮЩИЙ и т.д.\nАвтомобиль продается на зимних фрикционных шинах.\n\n1. ✅Техническая и юридическая чистота сделки.\n\n2. ✅ Цена на данный автомобиль указана, как за наличный расчет, так и при покупке в автокредит.\n\n3. ✅Трейд-ин с максимальной выгодой.\n\n4. ✅Автокредитование.\n\n5. ✅Лизинг.\n\n6. ✅Автострахование\n\n7. ✅Комиссия ( реализация Вашего автомобиля по вашей цене).\n\n8. ✅Выкуп Вашего автомобиля - деньги в день сделки сразу.\n\nДобро пожаловать в Галеон Авто\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
-    "price": 4990000,
+    "name": "Land Rover Range Rover 2018 г. (красный)",
+    "description": "Год выпуска: 2018\nПробег: 134 789 км\nДвигатель: 3 л, 249 л.с., Дизель\nКПП: АКПП\nПривод: Полный\nКузов: Внедорожник\nЦвет: Красный\nВладельцев по ПТС: 2\nVIN: SALGA2BK9KA535260\n\nБРИТАНСКИЙ ПОЛНОПРИВОДНЫЙ ВНЕДОРОЖНИК ПРЕМИУМ КЛАССА!\n\nПТС ОРИГИНАЛ!\n\nПРИОБРЕТАЛСЯ У ДИЛЕРА!\n\nВЫСОКИЙ УРОВЕНЬ СОХРАННОСТИ, БЕРЕЖНАЯ ЭКСПЛУАТАЦИЯ!\n\nПОДТВЕРЖДЁННЫЙ ПРОБЕГ!\n\nКУЗОВ В ОТЛИЧНОМ СОСТОЯНИИ!\n\nОТЛИЧНОЕ ТЕХНИЧЕСКОЕ СОСТОЯНИЕ!\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
+    "price": 5000000,
     "pics": [
-     "https://imgproxy-v2.tradedealer.ru/2-FaICc5u443tkcHlb2J9lqzgf7Ff2656PY-ba3XIQk/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTEwMjg2MC8zNTk2ZjAzZGFiYTVmMmVmZmFkNzIwMWRkZjkzNDRiYi5qcGc.jpg",
-     "https://imgproxy-v2.tradedealer.ru/ycNdlPYqLxGdxzcZCPeJNeYAIdRcAjqQjXWLUHL3fSM/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTEwMjg2MS80Njg2YTIyMzZhNzIxMDlmY2UyMTQ2ZjgxNTliN2E3MC5qcGc.jpg",
-     "https://imgproxy-v2.tradedealer.ru/d6_1nNbMku2D1GSDUGxcrU1TzUjZGULmF6sCqbeojho/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTEwMjg2Mi9jY2FkM2Q1MmQ0NWM5MjM5N2E1MmVlZjAzMzU3YzdkOC5qcGc.jpg",
-     "https://tradeins.space/uploads/catalog_object_image/105102863/74b311f93e8254f269ddce7b77ea926d.jpg",
-     "https://tradeins.space/uploads/catalog_object_image/105102864/bc183827bf370e8a0a66a1bbfc4a4f42.jpg"
+     "https://imgproxy-v2.tradedealer.ru/LeIUv_I4ZC0ssje-GnADKpR4gMWII0bW2B3773KabIA/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMjY4Mjc5OS9lNGVhMjA0YjFmMDdmZTQ4YzIyN2RlMjc1NjMxMDc2Zi5qcGc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/L5veMPKXp_RIBvvlwdzh_pDEvFrUnmy2gLm8aVmYTnY/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMjY4MjgwMC8wMjZhM2E4MGU1YTQ4ZjBmNDBjMDUxN2MyZWM2Y2Q0Mi5qcGc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/Cq4Bc9mNjvMgma2VH8FmU1gutN-LnaSPdlJf7Yd7IKU/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMjY4MjgwMS84ZjJiOWJlMThkZTQ3ZGRmYTk4NTc0OGJiNmE1OTc4MS5qcGc.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/102682802/e2ca3e03cfea73c08eab5e568ac2d091.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/102682803/36fea38b2029c4f65dabefaac561ed0d.jpg"
     ],
-    "year": 2015,
-    "run": 116249
+    "year": 2018,
+    "run": 134789
+   },
+   "available": true,
+   "sold_at": null
+  },
+  "SALRA2BK4L2439427": {
+   "offer": {
+    "name": "Land Rover Discovery 2020 г. (оранжевый)",
+    "description": "Год выпуска: 2020\nПробег: 69 364 км\nДвигатель: 3 л, 249 л.с., Дизель\nКПП: АКПП\nПривод: Полный\nКузов: Внедорожник\nЦвет: Оранжевый\nVIN: SALRA2BK4L2439427\n\nБРИТАНСКИЙ ВНЕДОРОЖНИК ПРЕМИУМ КЛАССА DISCOVERY 5-го ПОКОЛЕНИЯ!\n\nДОНАЛОГОВЫЙ ТУРБОДИЗЕЛЬ 249 л.с!\n\nКоробка передач - КЛАССИЧЕСКИЙ 8-ми ступенчатый АВТОМАТ!\n\nПОЛНЫЙ ПРИВОД НА РЕГУЛИРУЕМОЙ ПНЕВМОПОДВЕСКЕ!\n\nАвтомобиль ДИЛЕРСКИЙ!\n\nЭКСПЛУАТАЦИЯ С ФЕВРАЛЯ 2021 ГОДА!\n\nПо факту ТРИ ВЛАДЕЛЬЦА!\n\nПриобретался и эксплуатировался в Красноярском крае.\n\nПОДТВЕРЖДЁННЫЙ ПРОБЕГ, всего 69 364 км.\n\nКУЗОВ В ОТЛИЧНОМ СОСТОЯНИИ, ВЕСЬ В ЗАВОДСКОМ ОКРАСЕ!\n\nВ ДТП НЕ УЧАСТВОВАЛА!\n\nСАЛОН УХОЖЕННЫЙ, чистый, не прокурен!\n\nТОЛЬКО ДИЛЕРСКОЕ ОБСЛУЖИВАНИЕ! ЕСТЬ СЕРВИСНАЯ КНИЖКА!\n\nВ КОМПЛЕКТАЦИИ есть многое: БЕСКЛЮЧЕВОЙ ДОСТУП, кнопка START-STOP, ЭЛЕКТРО-РЕГУЛИРОВКИ ПЕРЕДНИХ СИДЕНИЙ, ПОДОГРЕВ ВСЕХ сидений, кожаный мультируль с подогревом, мультимедиа Meridian с сенсорным экраном, громкой связью Bluetooth, USB, AUX, КАМЕРА ЗАДНЕГО ВИДА, двух-зонный климат-контроль, круиз-контроль, ХОЛОДИЛЬНИК В ПОДЛОКОТНИКЕ, электрообогрев лобового стекла по ВСЕЙ ПОВЕРХНОСТИ, датчики парковки перед/зад, ПРОЕКЦИЯ, датчики света и дождя, СВЕТОДИОДНЫЕ ГОЛОВНОЕ ОСВЕЩЕНИЕ, ХОДОВЫЕ ОГНИ, омыватели фар, предпусковой подогреватель Webasto с ПУЛЬТОМ ДИСТАНЦИОННОГО УПРАВЛЕНИЯ, ФАРКОП С ЭЛЕКТРОПРИВОДОМ, стационарные пороги-площадки, литые диски R20 и т.д.\n\nПОЛНАЯ КОМПЛЕКТНОСТЬ: 2 КЛЮЧА ЗАЖИГАНИЯ, шторка багажника, запасное колесо, домкрат, штатный инструмент.\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
+    "price": 5000000,
+    "pics": [
+     "https://imgproxy-v2.tradedealer.ru/R3DnskJWCvJAEcw2IySsD-5C0_pw3CExSOOQcv4v3do/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk3MTY5NzA2L2E3NTg2YmU3MjcwODA4ZWYwYjg1ZjI5ZWZhNmM3NTc4LmpwZw.jpg",
+     "https://imgproxy-v2.tradedealer.ru/kG9og-DnpqnxHBqypHtq7SsSK8IBdx85dRk4UtH4XZM/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk3MTY5NzA3LzE4ZjgzNzE5MTlkNWI4ZDgxM2EzNmQ1NGZlNmRmYmRlLmpwZw.jpg",
+     "https://imgproxy-v2.tradedealer.ru/n56WtABHacvM95LCTsiMG6DFwsCHbbY2y7cHfeiz3js/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk3MTY5NzA4LzhjOGYxZDIyN2FjNTlmMTE5MjY1YzBiNGEyZWE0MDVjLmpwZw.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/97169709/ef081e6e76b8799c4e654d5490fb3c07.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/97169710/097b9efb93a2401f6a40c8e70cff5018.jpg"
+    ],
+    "year": 2020,
+    "run": 69364
    },
    "available": true,
    "sold_at": null
@@ -177,42 +213,6 @@
     ],
     "year": 2019,
     "run": 113184
-   },
-   "available": true,
-   "sold_at": null
-  },
-  "SALGA2BK9KA535260": {
-   "offer": {
-    "name": "Land Rover Range Rover 2018 г. (красный)",
-    "description": "Год выпуска: 2018\nПробег: 134 789 км\nДвигатель: 3 л, 249 л.с., Дизель\nКПП: АКПП\nПривод: Полный\nКузов: Внедорожник\nЦвет: Красный\nВладельцев по ПТС: 2\nVIN: SALGA2BK9KA535260\n\nБРИТАНСКИЙ ПОЛНОПРИВОДНЫЙ ВНЕДОРОЖНИК ПРЕМИУМ КЛАССА!\n\nПТС ОРИГИНАЛ!\n\nПРИОБРЕТАЛСЯ У ДИЛЕРА!\n\nВЫСОКИЙ УРОВЕНЬ СОХРАННОСТИ, БЕРЕЖНАЯ ЭКСПЛУАТАЦИЯ!\n\nПОДТВЕРЖДЁННЫЙ ПРОБЕГ!\n\nКУЗОВ В ОТЛИЧНОМ СОСТОЯНИИ!\n\nОТЛИЧНОЕ ТЕХНИЧЕСКОЕ СОСТОЯНИЕ!\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
-    "price": 5200000,
-    "pics": [
-     "https://imgproxy-v2.tradedealer.ru/LeIUv_I4ZC0ssje-GnADKpR4gMWII0bW2B3773KabIA/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMjY4Mjc5OS9lNGVhMjA0YjFmMDdmZTQ4YzIyN2RlMjc1NjMxMDc2Zi5qcGc.jpg",
-     "https://imgproxy-v2.tradedealer.ru/L5veMPKXp_RIBvvlwdzh_pDEvFrUnmy2gLm8aVmYTnY/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMjY4MjgwMC8wMjZhM2E4MGU1YTQ4ZjBmNDBjMDUxN2MyZWM2Y2Q0Mi5qcGc.jpg",
-     "https://imgproxy-v2.tradedealer.ru/Cq4Bc9mNjvMgma2VH8FmU1gutN-LnaSPdlJf7Yd7IKU/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMjY4MjgwMS84ZjJiOWJlMThkZTQ3ZGRmYTk4NTc0OGJiNmE1OTc4MS5qcGc.jpg",
-     "https://tradeins.space/uploads/catalog_object_image/102682802/e2ca3e03cfea73c08eab5e568ac2d091.jpg",
-     "https://tradeins.space/uploads/catalog_object_image/102682803/36fea38b2029c4f65dabefaac561ed0d.jpg"
-    ],
-    "year": 2018,
-    "run": 134789
-   },
-   "available": true,
-   "sold_at": null
-  },
-  "SALRA2BK4L2439427": {
-   "offer": {
-    "name": "Land Rover Discovery 2020 г. (оранжевый)",
-    "description": "Год выпуска: 2020\nПробег: 69 364 км\nДвигатель: 3 л, 249 л.с., Дизель\nКПП: АКПП\nПривод: Полный\nКузов: Внедорожник\nЦвет: Оранжевый\nVIN: SALRA2BK4L2439427\n\nБРИТАНСКИЙ ВНЕДОРОЖНИК ПРЕМИУМ КЛАССА DISCOVERY 5-го ПОКОЛЕНИЯ!\n\nДОНАЛОГОВЫЙ ТУРБОДИЗЕЛЬ 249 л.с!\n\nКоробка передач - КЛАССИЧЕСКИЙ 8-ми ступенчатый АВТОМАТ!\n\nПОЛНЫЙ ПРИВОД НА РЕГУЛИРУЕМОЙ ПНЕВМОПОДВЕСКЕ!\n\nАвтомобиль ДИЛЕРСКИЙ!\n\nЭКСПЛУАТАЦИЯ С ФЕВРАЛЯ 2021 ГОДА!\n\nПо факту ТРИ ВЛАДЕЛЬЦА!\n\nПриобретался и эксплуатировался в Красноярском крае.\n\nПОДТВЕРЖДЁННЫЙ ПРОБЕГ, всего 69 364 км.\n\nКУЗОВ В ОТЛИЧНОМ СОСТОЯНИИ, ВЕСЬ В ЗАВОДСКОМ ОКРАСЕ!\n\nВ ДТП НЕ УЧАСТВОВАЛА!\n\nСАЛОН УХОЖЕННЫЙ, чистый, не прокурен!\n\nТОЛЬКО ДИЛЕРСКОЕ ОБСЛУЖИВАНИЕ! ЕСТЬ СЕРВИСНАЯ КНИЖКА!\n\nВ КОМПЛЕКТАЦИИ есть многое: БЕСКЛЮЧЕВОЙ ДОСТУП, кнопка START-STOP, ЭЛЕКТРО-РЕГУЛИРОВКИ ПЕРЕДНИХ СИДЕНИЙ, ПОДОГРЕВ ВСЕХ сидений, кожаный мультируль с подогревом, мультимедиа Meridian с сенсорным экраном, громкой связью Bluetooth, USB, AUX, КАМЕРА ЗАДНЕГО ВИДА, двух-зонный климат-контроль, круиз-контроль, ХОЛОДИЛЬНИК В ПОДЛОКОТНИКЕ, электрообогрев лобового стекла по ВСЕЙ ПОВЕРХНОСТИ, датчики парковки перед/зад, ПРОЕКЦИЯ, датчики света и дождя, СВЕТОДИОДНЫЕ ГОЛОВНОЕ ОСВЕЩЕНИЕ, ХОДОВЫЕ ОГНИ, омыватели фар, предпусковой подогреватель Webasto с ПУЛЬТОМ ДИСТАНЦИОННОГО УПРАВЛЕНИЯ, ФАРКОП С ЭЛЕКТРОПРИВОДОМ, стационарные пороги-площадки, литые диски R20 и т.д.\n\nПОЛНАЯ КОМПЛЕКТНОСТЬ: 2 КЛЮЧА ЗАЖИГАНИЯ, шторка багажника, запасное колесо, домкрат, штатный инструмент.\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
-    "price": 5200000,
-    "pics": [
-     "https://imgproxy-v2.tradedealer.ru/R3DnskJWCvJAEcw2IySsD-5C0_pw3CExSOOQcv4v3do/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk3MTY5NzA2L2E3NTg2YmU3MjcwODA4ZWYwYjg1ZjI5ZWZhNmM3NTc4LmpwZw.jpg",
-     "https://imgproxy-v2.tradedealer.ru/kG9og-DnpqnxHBqypHtq7SsSK8IBdx85dRk4UtH4XZM/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk3MTY5NzA3LzE4ZjgzNzE5MTlkNWI4ZDgxM2EzNmQ1NGZlNmRmYmRlLmpwZw.jpg",
-     "https://imgproxy-v2.tradedealer.ru/n56WtABHacvM95LCTsiMG6DFwsCHbbY2y7cHfeiz3js/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk3MTY5NzA4LzhjOGYxZDIyN2FjNTlmMTE5MjY1YzBiNGEyZWE0MDVjLmpwZw.jpg",
-     "https://tradeins.space/uploads/catalog_object_image/97169709/ef081e6e76b8799c4e654d5490fb3c07.jpg",
-     "https://tradeins.space/uploads/catalog_object_image/97169710/097b9efb93a2401f6a40c8e70cff5018.jpg"
-    ],
-    "year": 2020,
-    "run": 69364
    },
    "available": true,
    "sold_at": null
@@ -239,7 +239,7 @@
    "offer": {
     "name": "BMW X6 2020 г. (белый)",
     "description": "Год выпуска: 2020\nПробег: 69 867 км\nДвигатель: 3 л, 340 л.с., Бензин\nКПП: АКПП\nПривод: Полный\nКузов: Внедорожник\nЦвет: Белый\nВладельцев по ПТС: 2\nVIN: WBACY610709C25650\n\nВОЗМОЖНА ПРОДАЖА С НОМЕРАМИ - У999УО197 за 7 700 000 р.\n\nНОМЕРА ОТДЕЛЬНО - 600 000 р.\n\nАВТОМОБИЛЬ ДИЛЕРСКИЙ!\n\nПОДТВЕРЖДЕННЫЙ ПРОБЕГ ВСЕГО 69 868 км.!\n\nКУЗОВ В ЗАВОДСКОМ ОКРАСЕ !\n\nОРИГИНАЛ ПТС !\n\nПРЕКРАСНОЕ ТЕХНИЧЕСКОЕ И ЭСТЕТИЧЕСКОЕ СОСТОЯНИЕ!\n\nПОЛНЫЙ НАБОР КЛЮЧЕЙ ЗАЖИГАНИЯ, 2шт.\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
-    "price": 6900000,
+    "price": 6750000,
     "pics": [
      "https://imgproxy-v2.tradedealer.ru/oKyTfIjNlPz_wYAc8GsotDDJK0jHmarMI_l0XgPDalI/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMTE1NTA5NS9jMGViYmU2MTRhNjllMWZlZGQzZTI0NGZjOTY5NWQ2ZC5qcGc.jpg",
      "https://imgproxy-v2.tradedealer.ru/dwWweBcPGpu5Jxb-vk0SnBXRv-U82z3Nxn6oKRwgt2Q/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMTE1NTA5Ni8zOTBkOWYxNDQwNTM2YTY0ODg5YmEyNDQwMGQ5YjY5ZC5qcGc.jpg",
@@ -257,7 +257,7 @@
    "offer": {
     "name": "Porsche Panamera 2019 г. (серый)",
     "description": "Год выпуска: 2019\nПробег: 91 678 км\nДвигатель: 3 л, 330 л.с., Бензин\nКПП: АКПП\nПривод: Полный\nКузов: Фастбек\nЦвет: Серый\nВладельцев по ПТС: 3\nVIN: WP0ZZZ97ZKL101976\n\nАвтомобиль в идеальном внешнем и техническом состоянии\n\nВ НАЛИЧИИ В МОСКВЕ\n\nПамять сидений\n\nПроекция\n\nВентиляция/подогрев передних сидений\n\n2 люка\n\nПотолок - алькантара\n\nКруиз-контроль\n\nНавигация\n\nКамера заднего вида\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
-    "price": 6900000,
+    "price": 6800000,
     "pics": [
      "https://imgproxy-v2.tradedealer.ru/7uC-HKLo4o8AqojEbWNUz0rvbVFotsgYPVFfq4JCBIk/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMTQ1ODI5Ny9mZTU3ZTRmOTBiZjIxMzg3ZWQzOWE4M2NmMTMwYjdhNC5qcGc.jpg",
      "https://imgproxy-v2.tradedealer.ru/3Kaqv-gA7z4QVDcHqh5vOk_68kp7BsOd0zFiuC0NPZM/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMTQ1ODI5OC8xZTQwNDcxNjAwNzU0YTFiNzQwZmJlNzkzMTBjMWYxNS5qcGc.jpg",
@@ -275,7 +275,7 @@
    "offer": {
     "name": "Mercedes-Benz S-Класс 2021 г. (белый)",
     "description": "Год выпуска: 2021\nПробег: 123 177 км\nДвигатель: 3 л, 367 л.с., Бензин\nКПП: АКПП\nПривод: Полный\nКузов: Седан\nЦвет: Белый\nВладельцев по ПТС: 3\nVIN: W1K2231611A048796\n\nГИБРИДНЫЙ БЕНЗИНОВЫЙ ДВИГАТЕЛЬ, с суммарной мощностью 381л.с!\n\nКОРОБКА ПЕРЕДАЧ - КЛАССИЧЕСКИЙ АВТОМАТ!\n\nПОЛНЫЙ ПРИВОД!\n\nУДЛИНЕННЫЙ КУЗОВ!\n\nКОМПЛЕКТАЦИЯ S450 4MATIC L!\n\nДВА ВЛАДЕЛЬЦА!\n\nПРИОБРЕТАЛАСЬ У ОФИЦИАЛЬНОГО ДИЛЕРА В Красноярске!\n\nЭксплуатировалась и обслуживалась в Красноярске.\n\nКУЗОВ В ЗАВОДСКОМ ОКРАСЕ, БЕЗ ДТП!!!\n\nПОЛНЫЙ КОМПЛЕКТ КЛЮЧЕЙ ЗАЖИГАНИЯ 2шт!\n\n❗️ АВТОМОБИЛЬ ПРОШЕЛ ПРОВЕРКУ РАБОТОСПОСОБНОСТИ, ДЕТЕЙЛИНГ САЛОНА/КУЗОВА И ГОТОВ К ДАЛЬНЕЙШЕЙ ЭКСПЛУАТАЦИИ✅❗️\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
-    "price": 7600000,
+    "price": 7450000,
     "pics": [
      "https://imgproxy-v2.tradedealer.ru/DkYkmTiWyfHtXfnnYnQFYclaQXCcL1bOPBAdn3TB96o/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMjY4NDIxNC8yM2E3ZTUwZDcyODg5MDExN2E4MGVhNjAzZTg5NGFhOS5qcGc.jpg",
      "https://imgproxy-v2.tradedealer.ru/Wq-9Zm9rfA1dI8IEWq4vIY12SlzIOiEnkoHwUEbOV94/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMjY4NDIxNS9mYjlkZjM3N2RmZGQ2ODUyNTk0YTk0YTAwOTU1MzU1MC5qcGc.jpg",
@@ -293,7 +293,7 @@
    "offer": {
     "name": "Porsche Cayenne 2019 г. (белый)",
     "description": "Год выпуска: 2019\nПробег: 61 218 км\nДвигатель: 3 л, 340 л.с., Бензин\nКПП: АКПП\nПривод: Полный\nКузов: Внедорожник\nЦвет: Белый\nВладельцев по ПТС: 2\nVIN: WP1ZZZ9YZLDA56680\n\nАвто в наличии в Москве!\n\nАвтомобиль привезен из Европы, начало эксплуатации в России с сентября 2022г.\n\nМЕНЮ РУСИФИЦИРОВАНО!\n\nДВА ВЛАДЕЛЬЦА!\n\nКУЗОВ В ОТЛИЧНОМ СОСТОЯНИИ В ЗАВОДСКОМ ОКРАСЕ!\n\nБЕЗ ДТП! ВСЕ СТЕКЛА ОРИГИНАЛ!\n\nСАЛОН КАК НОВЫЙ!\n\nТЕХНИКА БЕЗ НАРЕКАНИЙ, ТО ВСЕГДА ВОВРЕМЯ!\n\nДополнительно установлена композитная защита моторного отсека.\n\nШИКАРНАЯ КОМПЛЕКТАЦИЯ Platinum Edition с индивидуальным оснащением:\n\n— Панорамная крыша\n\n— Отсутствие обозначения модели\n\n— Пневматическая подвеска с регулировкой дорожного просвета и функцией выравнивания,\n\nвключая PASM\n\n— Топливный бак объемом 90 л\n\n— 21-дюймовые диски RS Spyder Design, с расширителями колесных арок в цвет кузова\n\n— Функция памяти индивидуальных настроек сиденья с водительской стороны\n\n— Подогрев рулевого колеса\n\n— Подголовники передних сидений с тиснением герба Porsche\n\n— Система объемного звучания BOSE®\n\n— Матричные светодиодные фары, включая систему динамического освещения Porsche (PDLS Plus)\n\n— Зеркала заднего вида (снаружи и в салоне) с функцией автоматического затемнения\n\n— Тонированное остекление Privacy\n\n— Система помощи водителю при смене полосы движения (Lane Change Assist (LCA))\n\n— Комфортный доступ\n\n— Электромеханические доводчики дверей\n\n1. ✅Техническая и юридическая чистота сделки.\n\n2. ✅ Цена на данный автомобиль указана как за наличный расчет, так и при покупке в автокредит.\n\n3. ✅Трейд-ин с максимальной выгодой.\n\n4. ✅Автокредитование.\n\n5. ✅Лизинг.\n\n6. ✅Автострахование ( Ведущие страховые компании:\n\nИнгосстрах, АльфаСтрахование, А24, МультиСервисГарант).\n\n7. ✅Комиссия ( реализация Вашего автомобиля по вашей цене).\n\n8. ✅Выкуп Вашего автомобиля - деньги в день сделки сразу.\n\nДобро пожаловать в Галеон Авто!\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
-    "price": 7600000,
+    "price": 7500000,
     "pics": [
      "https://imgproxy-v2.tradedealer.ru/y3js0dkj3YeLTsqkyEkt11fc8Hs2f1IHg1s_qM9xAQw/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk3Mjg1MDUxL2RmNDYxM2ZlOGI5ZmRiNDU0ZjFmNDkxNGY1NWRiNGM0LmpwZw.jpg",
      "https://imgproxy-v2.tradedealer.ru/5J9eR9_9gPRFKr6RFU74TmE46aosv9gNpeilsohqSA0/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk3Mjg1MDUyLzNhZGEzMTI0YzQ2ZTZiM2EzNDliNjA2MjdlMDY2YTVkLmpwZw.jpg",
@@ -311,7 +311,7 @@
    "offer": {
     "name": "Ford F-150 2019 г. (черный)",
     "description": "Год выпуска: 2019\nПробег: 54 530 км\nДвигатель: 3.5 л, 450 л.с., Бензин\nКПП: АКПП\nПривод: Полный\nКузов: Пикап Двойная кабина\nЦвет: Черный\nВладельцев по ПТС: 1\nVIN: 1FTFW1RG2KFC08590\n\nСамый продаваемый пикап в Америке. В России - самый узнаваемый.\n\nКатегория В.\n\nНе останетесь без внимания на дороге. Это не просто машина, это статус, на который все оборачиваются.\n\nВ ЭКСПЛУАТАЦИИ В РФ С ФЕВРАЛЯ 2026 ГОДА! ОДИН ВЛАДЕЛЕЦ! КУЗОВ ПОЛНОСТЬЮ В ЗАВОДСКОМ ОКРАСЕ!\n\n10-ст. АКПП с лепестками переключения на руле\n\nДвойная кабина\n\n* Колеса повышений проходимости\n\n* Усиленная Подвеска Fox\n\n* Пороги Raptor\n\n* Блокировка дифференциала\n\n* 4режима : 2H - 4A - 4H - 4L\n\n* Режим езды с прицепом\n\n* черная перфорированная кожа\n\nэл/привод передних сидений с поясничным пневмоподпором, память для водителя на 3 персоны\n\n* подогрев и вентиляция передних сидений\n\n* Камеры кругового обзора 360’\n\n* Адаптивный круиз контроль\n\n* Панорама с функцией открытия люка\n\n* Электропривод рулевой колонки\n\n* Электро складывание боковых зеркал + открытие задней форточки\n\n* Электро регулировка педального узла\n\n* Бесключевой доступ + кодировка двери для доступа без ключа\n\n* двойное тепло/шумоизолирующее остекление\n\n❗️ АВТОМОБИЛЬ ПРОШЕЛ ПРОВЕРКУ РАБОТОСПОСОБНОСТИ, ДЕТЕЙЛИНГ САЛОНА/КУЗОВА И ГОТОВ К ДАЛЬНЕЙШЕЙ ЭКСПЛУАТАЦИИ✅❗️\n\n????Абсолютно каждый автомобиль проходит тщательную проверку на:\n\n✅ОРИГИНАЛЬНОСТЬ ПРОБЕГА\n\n✅ЮРИДИЧЕСКУЮ ЧИСТОТУ АВТОМОБИЛЯ И ДОКУМЕНТОВ\n\nВсе автомобили салона проходят комплексную предпродажную подготовку по полной очистке салона и полировке кузова.\n\n????Услуги автосалона \"Галеон Авто\"???? :\n\nАВТОМОБИЛИ НА ЗАКАЗ ИЗ КАЗАХСТАНА, КОРЕИ, КИТАЯ, ЯПОНИИ ПО ВАШИМ КРИТЕРИЯМ\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
-    "price": 7800000,
+    "price": 7600000,
     "pics": [
      "https://imgproxy-v2.tradedealer.ru/p4AoNnzxXxF4xlLQoJRMpgy_peIxLV01hecLfLwmrXo/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk4NDA0NTA5LzJhNGRjYjgzMGJjMzNjNzBiYmU4ZGRjNzFhYmU3YTdhLmpwZw.jpg",
      "https://imgproxy-v2.tradedealer.ru/WN1ckVPf7tDmxDxqLTvB4GB3sxexMS5UmkoJp46Mlgw/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk4NDA0NTEwLzRhNWM1YzcwMWJiYjQ1YzBhOGU3MWRhODYzMDQ4YWYwLmpwZw.jpg",
@@ -329,7 +329,7 @@
    "offer": {
     "name": "Mercedes-Benz GLS 2019 г. (белый)",
     "description": "Год выпуска: 2019\nПробег: 76 761 км\nДвигатель: 2.9 л, 330 л.с., Дизель\nКПП: АКПП\nПривод: Полный\nКузов: Внедорожник\nЦвет: Белый\nВладельцев по ПТС: 1\nVIN: W1N1679231A159639\n\nФЛАГМАНСКИЙ КРОССОВЕР ПРЕМИУМ КЛАССА компании Mercedes-Benz ВТОРОГО ПОКОЛЕНИЯ!\n\nДОЛГОВЕЧНЫЙ ДИЗЕЛЬНЫЙ ДВИГАТЕЛЬ МОЩНОСТЬЮ 330 л.с!\n\nКОРОБКА ПЕРЕДАЧ - КЛАССИЧЕСКИЙ 9-ти ступенчатый АВТОМАТ!\n\nПОЛНЫЙ ПРИВОД, РЕГУЛИРУЕМАЯ ПНЕВМОПОДВЕСКА!\n\n7 ПОСАДОЧНЫХ МЕСТ, 3 РЯДА СИДЕНИЙ (третий ряд складной с электроприводом)!\n\nШИКАРНАЯ КОМПЛЕКТАЦИЯ Luxury!\n\nОДИН ВЛАДЕЛЕЦ, ПТС ОРИГИНАЛ!\n\nПОДТВЕРЖДЁННЫЙ ПРОБЕГ!\n\nАВТОМОБИЛЬ ДИЛЕРСКИЙ!\n\nЭксплуатация Иркутская область.\n\nПЕРЕДНЯЯ ЧАСТЬ КУЗОВА В БРОНЕПЛЕНКЕ!\n\nОТЛИЧНОЕ ТЕХНИЧЕСКОЕ СОСТОЯНИЕ, ДИЛЕРСКОЕ ОБСЛУЖИВАНИЕ!\n\nКОЖАНЫЙ САЛОН ОЧЕНЬ УХОЖЕННЫЙ, НЕ ПРОКУРЕН, НЕ ЗАЦАРАПАН!\n\nПОЛНЫЙ КОМПЛЕКТ КЛЮЧЕЙ ЗАЖИГАНИЯ, 2шт!\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
-    "price": 7900000,
+    "price": 7700000,
     "pics": [
      "https://imgproxy-v2.tradedealer.ru/K7CiY-BidDUfG4p5Njt6oK31scXmpsW3Strka_cQ0CY/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMjY4Mzc4OC80ZWEzNjZhYjNhODI4ODdjOTc5NTJkZDc2NTZmZWU4Yi5qcGc.jpg",
      "https://imgproxy-v2.tradedealer.ru/wml-Cb7DT8UG0gZfBqTIl-PfAuqvJpTDUNUb7Vd0LKY/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMjY4Mzc4OS81YjRhYTk2MWI4MDkyZTRjNDc3NTc3MjZkY2RhMDk5OS5qcGc.jpg",
@@ -347,7 +347,7 @@
    "offer": {
     "name": "BMW X6 2019 г. (синий)",
     "description": "Год выпуска: 2019\nПробег: 112 282 км\nДвигатель: 4.4 л, 530 л.с., Бензин\nКПП: АКПП\nПривод: Полный\nКузов: Внедорожник\nЦвет: Синий\nВладельцев по ПТС: 1\nVIN: WBACY810409B19720\n\nКРОСС-КУПЕ ПРЕМИУМ КЛАССА 3-го ПОКОЛЕНИЯ BMW X6!\n\nБЕНЗИНОВЫЙ ДВИГАТЕЛЬ МОЩНОСТЬЮ 530 л.с.!\n\nКОРОБКА ПЕРЕДАЧ - КЛАССИЧЕСКИЙ, 8-ми ступенчатый АВТОМАТ!\n\nПОСТОЯННЫЙ ПОЛНЫЙ ПРИВОД!\n\nШИКАРНАЯ КОМПЛЕКТАЦИЯ xDrive M50i\n\nОДИН ВЛАДЕЛЕЦ!\n\nАВТОМОБИЛЬ ДИЛЕРСКИЙ!\n\nПриобретался, эксплуатировался и обслуживался в Красноярске.\n\nОДИН ВЛАДЕЛЕЦ!\n\nРЕАЛЬНЫЙ ПРОБЕГ!\n\nКУЗОВ В ЗАВОДСКОМ ОКРАСЕ, ПОЧТИ ВЕСЬ В БРОНЕПЛЕНКЕ!!!\n\nКОЖАНЫЙ САЛОН Individual УХОЖЕННЫЙ, НЕ ПРОКУРЕН!\n\nПОЛНЫЙ НАБОР КЛЮЧЕЙ ЗАЖИГАНИЯ, 2шт.\n\nДОПОЛНИТЕЛЬНО УСТАНОВЛЕНА СИГНАЛИЗАЦИЯ С АВТОЗАПУСКОМ!\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
-    "price": 8100000,
+    "price": 7900000,
     "pics": [
      "https://imgproxy-v2.tradedealer.ru/ohUq2v5rI1kfIOqZ-TfzuM71u0NZcJFs027XyH22HG0/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk4OTIyMzI3LzI2MzZjODFkZDIxOTEyOGYxZTIwZjMzMDZlMzQ4MTZmLmpwZw.jpg",
      "https://imgproxy-v2.tradedealer.ru/EfWE0bZxJVU3lnO7GnUhsn-X352J-RGLvukAPR602UA/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk4OTIyMzI4Lzc4MjEzMmM4YTcyNGUzMzQ5OTVkOTc1ZjEyY2NmMmRlLmpwZw.jpg",
@@ -365,7 +365,7 @@
    "offer": {
     "name": "Porsche Cayenne 2019 г. (серый)",
     "description": "Год выпуска: 2019\nПробег: 93 254 км\nДвигатель: 4 л, 550 л.с., Бензин\nКПП: АКПП\nПривод: Полный\nКузов: Внедорожник\nЦвет: Серый\nВладельцев по ПТС: 3\nVIN: WP1ZZZ9YZLDA89324\n\nКуплен у официального дилера!\n\nОригинальный пробег!\n\nВ идеальном внешнем и техническом состоянии!\n\nКузов полностью покрыт прозрачной матовой пленкой!\n\nБогатая комплектация!\n\nКруиз-контроль\n\nПневмоподвеска\n\nПамять сидений\n\nПанорамная крыша\n\nПотолок - коричневая алькантара\n\n4ех зонный климат-контроль\n\nПремиальная акустика BURMESTER\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
-    "price": 8700000,
+    "price": 8500000,
     "pics": [
      "https://imgproxy-v2.tradedealer.ru/ddowjFJDWb9CWXB0gym72gAksS4_fE8OmA1EgJw29v8/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk4OTIyNTA2L2U3YTBkODJmMGY0ZjhiZDg4OTZjNWU5Y2Q1ZjkyYTI3LmpwZw.jpg",
      "https://imgproxy-v2.tradedealer.ru/m2YtZe13GVvNVTp21F9VrnJi2jLao8wbh642ZQlBahs/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk4OTIyNTA3L2VmMTQ3NzQ5OTU4YWRiZjUxM2JjNDE0OTMwMDljYWU3LmpwZw.jpg",
@@ -397,6 +397,24 @@
    "available": true,
    "sold_at": null
   },
+  "WBS81CH070CF58993": {
+   "offer": {
+    "name": "BMW M5 2020 г. (серый)",
+    "description": "Год выпуска: 2020\nПробег: 36 403 км\nДвигатель: 4.4 л, 625 л.с., Бензин\nКПП: АКПП\nПривод: Полный\nКузов: Седан\nЦвет: Серый\nВладельцев по ПТС: 2\nVIN: WBS81CH070CF58993\n\nBMW M5 COMPETITION | 2020 ГОД | 625 Л.С. | КАРБОН\n\n???? ЭКСКЛЮЗИВНОЕ ИСПОЛНЕНИЕ BMW M5 COMPETITION! В ЭКСКЛЮЗИВНОМ МАТОВОМ СЕРОМ ЦВЕТЕ КУЗОВА! РОДНОЙ ПРОБЕГ! 2 ВЛАДЕЛЬЦА!\n\nАвтомобиль с выразительным спортивным дизайном, карбоновыми элементами экстерьера и богатым техническим оснащением. Сочетание легендарного V8, впечатляющей динамики и премиального комфорта.\n\nТЕХНИЧЕСКИЕ ХАРАКТЕРИСТИКИ:\n\nДвигатель 4.4 V8 TwinPower Turbo\nМощность 625 л.с.\nКрутящий момент 750 Н·м\nПолный привод M xDrive\n8-ступенчатая АКПП M Steptronic\nСистема выбора режимов движения M\nАдаптивная спортивная подвеска M\nСпортивная выпускная система M Sport\n\nЭКСТЕРЬЕР:\n\nЭксклюзивный матовый серый цвет кузова (НЕ ПЛЁНКА)\nКарбоновая крыша\nКарбоновый капот\nКарбоновые зеркала\nКарбоновые пороги\nКарбоновый задний спойлер\nКарбоновые элементы заднего бампера\n20-дюймовые легкосплавные диски M\nЧёрный пакет Shadow Line\nСпортивный аэродинамический обвес M\n\nИНТЕРЬЕР И КОМФОРТ:\n\nСпортивные многофункциональные сиденья M\nЭлектрорегулировка передних сидений с памятью\nВентиляция передних сидений\nПотолок в отделке BMW Individual Alcantara\nМ-руль с кнопками быстрого выбора режимов M1 / M2\nПроекционный дисплей Head-Up Display\nАкустическая система Harman/Kardon\nApple CarPlay\nАтмосферная подсветка салона\nПодогрев передних сидений\n\nМУЛЬТИМЕДИА И ПОМОЩЬ ВОДИТЕЛЮ:\n\nЦифровая приборная панель\nМультимедийная система BMW\nНавигационная система\nКамеры кругового обзора\nСистема помощи при парковке\nПарктроники\n\nАвтомобиль, который не нуждается в лишнем представлении. Настоящая BMW M.\n\n✅ Техническая и юридическая чистота сделки.\n\n✅ Цена за автомобиль указана, как за наличный расчёт, так и при покупке в автокредит.\n\n✅ Трейд‑ин с максимальной выгодой.\n\n✅ Автокредитование.\n\n✅ Лизинг.\n\n✅ Автострахование.\n\n✅ Комиссия (реализация вашего автомобиля по вашей цене).\n\n✅ Выкуп вашего автомобиля.\n\nДобро пожаловать в Галеон Авто!\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
+    "price": 9590000,
+    "pics": [
+     "https://imgproxy-v2.tradedealer.ru/cNgUtBBsybEwTjXZ-HY5niMVB0f4UQwQOic3EwnVHYA/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTY1ODU4MS8zMzU4ODI3ZjZlNDhkOWZkZTFiZTA4NGZmMDllMmU5YS5qcGc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/XFK00N6Nq89Vik8pPTfDyYrxoBCGJtyz0mFXMP5d5E8/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTY1ODU4Mi9mMWIzNzU5NGM1ZGRjZDgzNWJjNDY0MTc3N2RlZjY5MC5qcGc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/rQftmDYWtRhOm52lvqZa3XAZahzipi1XpqV7N67gnRY/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTY1ODU4My8zZmFkYjE0YWM1YjgxODMxYjFhYjE5MjA4ZjYwMWJiZi5qcGc.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/105658584/d0cc6396abe4fe197f17d6a34f50b166.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/105658585/1bf5fd212a0ceaaba658dad821441a97.jpg"
+    ],
+    "year": 2020,
+    "run": 36403
+   },
+   "available": true,
+   "sold_at": null
+  },
   "LDP29H922PM002170": {
    "offer": {
     "name": "M-HERO I 2023 г. (черный)",
@@ -411,24 +429,6 @@
     ],
     "year": 2023,
     "run": 76
-   },
-   "available": true,
-   "sold_at": null
-  },
-  "WBS81CH070CF58993": {
-   "offer": {
-    "name": "BMW M5 2020 г. (серый)",
-    "description": "Год выпуска: 2020\nПробег: 36 403 км\nДвигатель: 4.4 л, 625 л.с., Бензин\nКПП: АКПП\nПривод: Полный\nКузов: Седан\nЦвет: Серый\nВладельцев по ПТС: 2\nVIN: WBS81CH070CF58993\n\nBMW M5 COMPETITION | 2020 ГОД | 625 Л.С. | КАРБОН\n\n???? ЭКСКЛЮЗИВНОЕ ИСПОЛНЕНИЕ BMW M5 COMPETITION! В ЭКСКЛЮЗИВНОМ МАТОВОМ СЕРОМ ЦВЕТЕ КУЗОВА! РОДНОЙ ПРОБЕГ! 2 ВЛАДЕЛЬЦА!\n\nАвтомобиль с выразительным спортивным дизайном, карбоновыми элементами экстерьера и богатым техническим оснащением. Сочетание легендарного V8, впечатляющей динамики и премиального комфорта.\n\nТЕХНИЧЕСКИЕ ХАРАКТЕРИСТИКИ:\n\nДвигатель 4.4 V8 TwinPower Turbo\nМощность 625 л.с.\nКрутящий момент 750 Н·м\nПолный привод M xDrive\n8-ступенчатая АКПП M Steptronic\nСистема выбора режимов движения M\nАдаптивная спортивная подвеска M\nСпортивная выпускная система M Sport\n\nЭКСТЕРЬЕР:\n\nЭксклюзивный матовый серый цвет кузова (НЕ ПЛЁНКА)\nКарбоновая крыша\nКарбоновый капот\nКарбоновые зеркала\nКарбоновые пороги\nКарбоновый задний спойлер\nКарбоновые элементы заднего бампера\n20-дюймовые легкосплавные диски M\nЧёрный пакет Shadow Line\nСпортивный аэродинамический обвес M\n\nИНТЕРЬЕР И КОМФОРТ:\n\nСпортивные многофункциональные сиденья M\nЭлектрорегулировка передних сидений с памятью\nВентиляция передних сидений\nПотолок в отделке BMW Individual Alcantara\nМ-руль с кнопками быстрого выбора режимов M1 / M2\nПроекционный дисплей Head-Up Display\nАкустическая система Harman/Kardon\nApple CarPlay\nАтмосферная подсветка салона\nПодогрев передних сидений\n\nМУЛЬТИМЕДИА И ПОМОЩЬ ВОДИТЕЛЮ:\n\nЦифровая приборная панель\nМультимедийная система BMW\nНавигационная система\nКамеры кругового обзора\nСистема помощи при парковке\nПарктроники\n\nАвтомобиль, который не нуждается в лишнем представлении. Настоящая BMW M.\n\n✅ Техническая и юридическая чистота сделки.\n\n✅ Цена за автомобиль указана, как за наличный расчёт, так и при покупке в автокредит.\n\n✅ Трейд‑ин с максимальной выгодой.\n\n✅ Автокредитование.\n\n✅ Лизинг.\n\n✅ Автострахование.\n\n✅ Комиссия (реализация вашего автомобиля по вашей цене).\n\n✅ Выкуп вашего автомобиля.\n\nДобро пожаловать в Галеон Авто!\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
-    "price": 9880000,
-    "pics": [
-     "https://imgproxy-v2.tradedealer.ru/cNgUtBBsybEwTjXZ-HY5niMVB0f4UQwQOic3EwnVHYA/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTY1ODU4MS8zMzU4ODI3ZjZlNDhkOWZkZTFiZTA4NGZmMDllMmU5YS5qcGc.jpg",
-     "https://imgproxy-v2.tradedealer.ru/XFK00N6Nq89Vik8pPTfDyYrxoBCGJtyz0mFXMP5d5E8/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTY1ODU4Mi9mMWIzNzU5NGM1ZGRjZDgzNWJjNDY0MTc3N2RlZjY5MC5qcGc.jpg",
-     "https://imgproxy-v2.tradedealer.ru/rQftmDYWtRhOm52lvqZa3XAZahzipi1XpqV7N67gnRY/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTY1ODU4My8zZmFkYjE0YWM1YjgxODMxYjFhYjE5MjA4ZjYwMWJiZi5qcGc.jpg",
-     "https://tradeins.space/uploads/catalog_object_image/105658584/d0cc6396abe4fe197f17d6a34f50b166.jpg",
-     "https://tradeins.space/uploads/catalog_object_image/105658585/1bf5fd212a0ceaaba658dad821441a97.jpg"
-    ],
-    "year": 2020,
-    "run": 36403
    },
    "available": true,
    "sold_at": null
@@ -473,7 +473,7 @@
    "offer": {
     "name": "Porsche Panamera 2021 г. (серый)",
     "description": "Год выпуска: 2021\nПробег: 48 512 км\nДвигатель: 3 л, 330 л.с., Бензин\nКПП: АКПП\nПривод: Полный\nКузов: Хэтчбек\nЦвет: Серый\nVIN: WP0ZZZ97ZNL100295\n\nПРИОБРЕТАЛСЯ У ДИЛЕРА! ОБСЛУЖИВАЛСЯ У ДИЛЕРА НА ПРОТЯЖЕНИИ ВСЕГО ВРЕМЕНИ. АВТОМОБИЛЬ В ЗАВОДСКОМ ОКРАСЕ. ПОЛНОСТЬЮ ПОКРЫТ ЗАЩИТНОЙ БРОНИРОВОЧНОЙ ПЛЁНКОЙ! ПОЛНОСТЬЮ ОБСЛУЖЕН! КРОМЕ ПРОВЕДЕНИЯ ОЧЕРЕДНОГО ТО ВЛОЖЕНИЙ НЕ ТРЕБУЕТ! ТО БЫЛО ПРОИЗВЕДЕНО НА ПРОБЕГЕ 40 720 КМ.\n\nПРЕКРАСНОЕ ТЕХНИЧЕСКОЕ И ЭСТЕТИЧЕСКОЕ СОСТОЯНИЕ, БЛИЗКОЕ К НОВОМУ!\n\n1. ✅Техническая и юридическая чистота сделки.\n\n2. ✅ Цена на данный автомобиль указана как за наличный расчет.\n\n3. ✅Трейд-ин с максимальной выгодой.\n\n4. ✅Автокредитование.\n\n5. ✅Лизинг.\n\n6. ✅Автострахование.\n\n7. ✅Комиссия.\n\n8. ✅Выкуп Вашего автомобиля - деньги в день сделки сразу.\n\nДобро пожаловать в Галеон Авто!\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
-    "price": 10300000,
+    "price": 10100000,
     "pics": [
      "https://imgproxy-v2.tradedealer.ru/CkP6O2b3kXFfT4CH1LHsJ_7rmDzTpJy421mXZXrHck8/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk3NzY4MDkwLzgwMjJkNTY2MDM1ZmYyODVkOTliMDAzYWEzYzFjZDFiLmpwZw.jpg",
      "https://imgproxy-v2.tradedealer.ru/mD_dD9ecu8ECCV2eyGAwDDTIQiZBotkB1s0vWoAesvc/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk3NzY4MDkxL2VlZGUxNmFjZjI5ZTg4ZWFmNjMzNThkMzNkZmY1NjkzLmpwZw.jpg",
@@ -509,7 +509,7 @@
    "offer": {
     "name": "BMW X6 M 2021 г. (черный)",
     "description": "Год выпуска: 2021\nДвигатель: 4.4 л, 600 л.с., Бензин\nКПП: АКПП\nПривод: Полный\nКузов: Внедорожник\nЦвет: Черный\nVIN: WBACY810809K69973\n\nНЕМЕЦКАЯ СБОРКА!!! ПРИОБРЕТАЛСЯ И ОБСЛУЖИВАЛСЯ У ДИЛЕРА!\n\nБЕНЗИНОВЫЙ ДВИГАТЕЛЬ МОЩНОСТЬЮ 530 л.с.!\n\nКОРОБКА ПЕРЕДАЧ - КЛАССИЧЕСКИЙ, 8-ми ступенчатый АВТОМАТ!\n\nПОСТОЯННЫЙ ПОЛНЫЙ ПРИВОД!\n\nСОСТОЯНИЕ НОВОГО АВТОМОБИЛЯ!\n\nРОДНОЙ ПРОБЕГ!\n\nПРОИЗВЕДЕНО РЕГЛАМЕНТНОЕ ТО В ЯНВАРЕ 2026 НА ПРОБЕГЕ 24 034 КМ!\n\nАВТОМОБИЛЬ В ЗАВОДСКОМ ОКРАСЕ! В БРОНЕПЛЕНКЕ ВСЕ МЕТАЛЛИЧЕСКИЕ ЭЛЕМЕНТЫ, КРОМЕ ЗАДНИХ КРЫЛЬЕВ И КРЫШКИ БАГАЖНИКА!\n\nКОЖАНЫЙ САЛОН В ОТЛИЧНОМ СОСТОЯНИИ!\n\n1. ✅Техническая и юридическая чистота сделки.\n\n2. ✅ Цена на данный автомобиль указана как за наличный расчет.\n\n3. ✅Трейд-ин с максимальной выгодой.\n\n4. ✅Автокредитование.\n\n5. ✅Лизинг.\n\n6. ✅Автострахование.\n\n7. ✅Комиссия.\n\n8. ✅Выкуп Вашего автомобиля - деньги в день сделки сразу.\n\nДобро пожаловать в Галеон Авто!\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
-    "price": 10700000,
+    "price": 10500000,
     "pics": [
      "https://imgproxy-v2.tradedealer.ru/vczPOH1cRrLEjuxug9CVl9HyGCEK2SE4gKnqYfLpPTo/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk4MDM2MjU2L2E1ZWRjMDc3Y2I5MWNkZmEyNzYxODI1ZWQ2MTE3NjJjLmpwZw.jpg",
      "https://imgproxy-v2.tradedealer.ru/-VlxSZzcyegSddYDs9-b8l571UW-mOM7jhbr5nH280Q/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk4MDM2MjU3L2QyODM3Zjg2MzEzOTgzZWNmYmFmNzkzNjQxODNlZTFkLmpwZw.jpg",
@@ -527,7 +527,7 @@
    "offer": {
     "name": "Porsche Taycan 2021 г. (белый)",
     "description": "Год выпуска: 2021\nПробег: 30 774 км\nДвигатель: Электричество\nКПП: АКПП\nПривод: Полный\nКузов: Седан\nЦвет: Белый\nВладельцев по ПТС: 3\nVIN: WP0ZZZY1ZMSA58473\n\nДИЛЕРСКИЙ АВТО! Приобретался новым у официального дилера в Минеральных Водах!\n\nКУЗОВ ПОЛНОСТЬЮ В ЗАВОДСКОМ ОКРАСЕ! Весь в бронеплёнке!\n\nРОДНОЙ ПРОБЕГ!\n\nОТЛИЧНОЕ ТЕХНИЧЕСКОЕ СОСТОЯНИЕ!\n\nВ комплектацию входят:\n\nБелый металлик (Carrara White)\nДвухцветный кожаный салон Черный / Красный (Black / Bordeaux Red) с отделкой гладкой кожей, в\nкомбинации с другими материалами\n\nЭлементы кузова окрашены в черный цвет (глянец)\nНаружные складные зеркала с электроприводом и подсветкой\nЗеркала заднего вида окрашены в цвет кузова\nОдноступенчатая трансмиссия на передней оси, двухступенчатая трансмиссия на задней оси\n21-дюймовые диски Mission E Design\nКолесные диски окрашены в цвет кузова\nСветовая полоса с логотипом PORSCHE\nчерного цвета\n\nПанорамная крыша, неподвижная\nСтекла с тепло- и звукоизоляцией и тонированным остеклением Privacy\nПроекция на лобовое стекло\nСистема помощи водителю при смене полосы движения (Lane Change Assist (LCA))\nКомфортный доступ\n4-зонный климат-контроль c\nрасширенными возможностями\n\nКомфортные задние сиденья 2+1\nПакет освещения салона\n18-позиционные адаптивные спортивные сиденья с функцией памяти\nВентиляция передних сидений\nРемни безопасности красного цвета\n(Bordeaux Red)\n\nКрышка отсека для хранения на центральной консоли тиснением герба Porsche\nСенсорный экран со стороны пассажира\nСистема звучания Burmester® 3D High-End Surround Sound\n\nЦЕНА УКАЗАНА БЕЗ НДС!\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
-    "price": 10900000,
+    "price": 10700000,
     "pics": [
      "https://imgproxy-v2.tradedealer.ru/BwEOgs3gRBQQm89wkfnirQNpmbO8Db0uxHOQLvuM-QI/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMjY4MjUyMC9jNWNiYjhhNjBkMzBiOTA5NjIxMGMwM2I2NGU1ZjBhMy5qcGc.jpg",
      "https://imgproxy-v2.tradedealer.ru/TX4Vs5N_wO4aFd_30HbuctrhnR2DbRezLjp47tW1gH0/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMjY4MjUyMS9mZDFkMzUwM2UxOWE4YTRhNjY5MmQ3NzYwODNiZmUzNy5qcGc.jpg",
@@ -545,7 +545,7 @@
    "offer": {
     "name": "Mercedes-Benz AMG GT 2021 г. (серый)",
     "description": "Год выпуска: 2021\nПробег: 65 590 км\nДвигатель: 4 л, 639 л.с., Бензин\nКПП: АКПП\nПривод: Полный\nКузов: Хэтчбек\nЦвет: Серый\nVIN: W1K2906891A041993\n\nАвтомобиль в отличном внешнем и техническом состоянии\n\nПо факту 2 собственника!\n\nОригинальный цвет - Selenitgrau Matt\n\nБогатая комплектация:\n\nДекоративные вставки из карбона\n\nПотолок из алькантары\n\nПанорамная крыша\n\nПамять передних пассажиров\n\nВентиляция/подогрев передних пассажиров\n\nПремиальная акустика Burmeister\n\nКруиз-контроль\n\nДатчики слепых зон\n\nКарбоновый спойлер\n\nНавигация\n\nКамеры 360\n\nАктивный выхлоп\n\nРаспознавание дорожных знаков\n\nИ многое другое...\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
-    "price": 11000000,
+    "price": 10800000,
     "pics": [
      "https://imgproxy-v2.tradedealer.ru/xxZHhI7BWFIZ6ik6dGZb32KdmLJ1ZvIv5ylBjKcAMEg/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMjY4MjA5MC8yNDU3ZDE0ZTY5YjEzMjc2YjI5ZTM3NGViNTU5YjYxMS5qcGc.jpg",
      "https://imgproxy-v2.tradedealer.ru/PuyzdgnEVXqgBusKNoblQuijzMTDhoxRiPuNGZYtsgQ/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMjY4MjA5MS9iNDQzYzg2YjgwN2MxNmJhMWY5MjQxZDk1MThjZGNmMC5qcGc.jpg",
@@ -563,7 +563,7 @@
    "offer": {
     "name": "BYD Yangwang U8 2024 г. (серый)",
     "description": "Год выпуска: 2024\nПробег: 34 217 км\nДвигатель: 2 л, 1197 л.с., Гибрид\nКПП: АКПП\nПривод: Полный\nКузов: Внедорожник\nЦвет: Серый\nVIN: LGXEK1C41R0044822\n\nBYD Yangwang U8 от ABC Electric Motors Club.\n\nЦЕНА С НДС 22% - 13.600.000 руб\n\nMoщность aвтoмобиля 1197 л.c. (880 кBт).\nPазгoн дo 100 км/ч - 3.6 с.\nОбъём топливнoгo бaкa, л - 75.\nEмкоcть батaрeи, кВт⋅ч - 49.05.\nЗaпас xoдa составляет - 1000 км.\nПолный привод.\n\nОСНОВНОЕ ИЗ КОМПЛЕКТАЦИИ:\n\nСистема помощи при выезде с парковки задним ходом;\n\nСистема предотвращения столкновения;\n\nСистема контроля слепых зон;\n\nДоводчик дверей;\n\nПроекционный дисплей;\n\nСистема автоматической парковки;\n\nКамера 360°;\n\nАдаптивный круиз-контроль;\n\nПодогрев передних сидений;\n\nВентиляция передних сидений;\n\nПанорамная крыша;\n\nСиденья с массажем;\n\nОбогрев рулевого колеса;\n\nПамять передних сидений;\n\nПодогрев задних сидений;\n\nВентиляция задних сидений;\n\nБеспроводная зарядка для смартфона;\n\nПремиальная аудиосистема;\n\nСистема адаптивного освещения;\n\nАктивная подвеска;\n\nДиски 22.\n\n1. ✅Техническая и юридическая чистота сделки.\n\n2. ✅ Цена на данный автомобиль указана как за наличный расчет.\n\n3. ✅Трейд-ин с максимальной выгодой.\n\n4. ✅Автокредитование.\n\n5. ✅Лизинг.\n\n6. ✅Автострахование.\n\n7. ✅Комиссия.\n\n8. ✅Выкуп Вашего автомобиля - деньги в день сделки сразу.\n\nДобро пожаловать в Галеон Авто!\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
-    "price": 11500000,
+    "price": 11200000,
     "pics": [
      "https://imgproxy-v2.tradedealer.ru/-d2kT5zTGWCqR-g0EK_96A1dg_7O6rkQ1zjWHbdhjOM/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk4NDY2NDAzLzkzYzZmMWMzZDcwMzM3ZTY2YjliM2UzNmRkMDY4MzcwLmpwZw.jpg",
      "https://imgproxy-v2.tradedealer.ru/Uaj3bt33imDX7GnCAqU4T3w5yA0xVLZi4ct9eRGQvIU/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk4NDY2NDA0L2NmYTcyZTE4Mjg4MjJkODQ0YTMwMjg5MjBmOTRlYzcyLmpwZw.jpg",
@@ -581,7 +581,7 @@
    "offer": {
     "name": "Bentley Bentayga 2019 г. (синий)",
     "description": "Год выпуска: 2019\nПробег: 106 097 км\nДвигатель: 4 л, 435 л.с., Дизель\nКПП: АКПП\nПривод: Полный\nКузов: Внедорожник\nЦвет: Синий\nВладельцев по ПТС: 5\nVIN: SJAAE14V4KC027254\n\nКуплен новым у официального дилера Бентли г. Красноярска.\n\nПолный комплект документов и ключей.\n\nАвтомобиль в заводском окрасе, без ДТП.\n\nРодной пробег.\n\nВыполнено плановое ТО, вложений не требует.\n\n1. ✅Техническая и юридическая чистота сделки.\n\n2. ✅ Цена на данный автомобиль указана как за наличный расчет, так и при покупке в автокредит.\n\n3. ✅Трейд-ин с максимальной выгодой.\n\n4. ✅Автокредитование.\n\n5. ✅Лизинг.\n\n6. ✅Автострахование ( Ведущие страховые компании:\n\nИнгосстрах, АльфаСтрахование, А24, МультиСервисГарант).\n\n7. ✅Комиссия ( реализация Вашего автомобиля по вашей цене).\n\n8. ✅Выкуп Вашего автомобиля - деньги в день сделки сразу.\n\nДобро пожаловать в Галеон Авто!\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
-    "price": 11500000,
+    "price": 11200000,
     "pics": [
      "https://imgproxy-v2.tradedealer.ru/bw1zbLiqREDXMUoHPTh31ut4mq-FP42MQGhPnJtzUSA/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk3Mjg0NjgyLzA5MDEzY2IzYmU2ODM4ZWNlYmMxMTQ2MzQ1ZTMyNmJiLmpwZw.jpg",
      "https://imgproxy-v2.tradedealer.ru/L-AP93VLmRk57x8piH5syYDp2NlBjW0HmLozubJv3sw/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk3Mjg0NjgzL2U0Zjk1Mzg1YzE1NTg2NDM4N2MwNDNiNjA2ZTZiYjVmLmpwZw.jpg",
@@ -617,7 +617,7 @@
    "offer": {
     "name": "BMW X6 2023 г. (белый)",
     "description": "Год выпуска: 2023\nПробег: 20 368 км\nДвигатель: 4.4 л, 530 л.с., Бензин\nКПП: АКПП\nПривод: Полный\nКузов: Внедорожник\nЦвет: Белый\nVIN: WBA41EX01R9S83757\n\nКРОСС-КУПЕ ПРЕМИУМ КЛАССА BMW X6!\n\nРЕСТАЙЛИНГОВЫЙ КУЗОВ!\n\nАМЕРИКАНСКАЯ СБОРКА!\n\nБИТУРБИРОВАННЫЙ БЕНЗИНОВЫЙ ДВИГАТЕЛЬ МОЩНОСТЬЮ 530 л.с.!\n\nКОРОБКА ПЕРЕДАЧ - КЛАССИЧЕСКИЙ, 8-ми ступенчатый АВТОМАТ!\n\nПОЛНЫЙ ПРИВОД С ВЫБОРОМ РЕЖИМОВ ЭКСПЛУАТАЦИИ!\n\nШИКАРНАЯ КОМПЛЕКТАЦИЯ M60i:\n\nДоводчики дверей\n\nСалон BMW INDIVIDUAL\n\nАдаптивная LED оптика\n\nЛитые диски R22\n\nПроекция\n\nПамять сидений\n\nМассаж\n\nПремиальная акустика Bowers&Wilkins\n\n4-ех зонный климат-контроль\n\nЛюк, панорамная крыша SKY LOUNGE\n\nAppleCarPlay\n\nКамеры 360\n\nОтслеживание слепых зон\n\nИ многое другое!\n\nАВТОМОБИЛЬ ПРИВЕЗЕН В РОССИЮ НОВЫМ ИЗ КОРЕИ в Ноябре 2023г!\n\nНАЧАЛО ЭКСПЛУАТАЦИИ Июнь 2024г., Красноярский край.\n\nПО ФАКТУ ОДИН ВЛАДЕЛЕЦ (первая регистрация номинальная)!\n\nПОДТВЕРЖДЁННЫЙ МИНИАТЮРНЫЙ ПРОБЕГ, ВСЕГО 20 368 км!\n\nДИЛЕРСКОЕ ОБСЛУЖИВАНИЕ!\n\nКУЗОВ В ЗАВОДСКОМ ОКРАСЕ!!!\n\nПОЛНОСТЬЮ ОКЛЕЕН СЕРОЙ МАТОВОЙ ПЛЁНКОЙ!\n\nЗЕЛЁНАЯ ИСТОРИЯ АВТО:\n\nБЕЗ ДТП, БЕЗ СТРАХОВЫХ ВЫПЛАТ, БЕЗ ПОДСЧЁТОВ КУЗОВНЫХ РАБОТ!\n\nСАЛОН КАК НОВЫЙ!\n\nПОЛНЫЙ КОМПЛЕКТ КЛЮЧЕЙ ЗАЖИГАНИЯ, 2шт.\n\nМЕНЮ ПОЛНОСТЬЮ РУСИФИЦИРОВАНО!\n\n1. ✅Техническая и юридическая чистота сделки.\n\n2. ✅ Цена на данный автомобиль указана как за наличный расчет, так и при покупке в автокредит.\n\n3. ✅Трейд-ин с максимальной выгодой.\n\n4. ✅Автокредитование.\n\n5. ✅Лизинг.\n\n6. ✅Автострахование\n\n7. ✅Комиссия (реализация Вашего автомобиля по вашей цене).\n\n8. ✅Выкуп Вашего автомобиля - деньги в день сделки сразу.\n\nДобро пожаловать в Галеон Авто!\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
-    "price": 13500000,
+    "price": 13200000,
     "pics": [
      "https://imgproxy-v2.tradedealer.ru/5rTL4EEuSlh1hSnooVuObJxEs5iLcErP9RBQtUz2jfg/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk3Mjg0OTA0LzFjYzI2OGZjYmNhMzAyMmQ1MWNhY2ZkYjY0ODYyNTBjLmpwZw.jpg",
      "https://imgproxy-v2.tradedealer.ru/WYQMb5evPrb836BuWKoG6lEvag8nmi-6FdVoSEnrrvA/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk3Mjg0OTA1L2JiMTU3NTYwZDFhMmRmNmZlM2JmZmVmMTA4NGNlZjMyLmpwZw.jpg",
@@ -653,7 +653,7 @@
    "offer": {
     "name": "Ferrari Portofino 2022 г. (желтый)",
     "description": "Год выпуска: 2022\nПробег: 7 322 км\nДвигатель: 3.9 л, 620 л.с., Бензин\nКПП: Робот\nПривод: Задний\nКузов: Кабриолет\nЦвет: Желтый\nВладельцев по ПТС: 1\nVIN: ZFF02RPL7P0287461\n\nFERRARI PORTOFINO M\n\nЭКСКЛЮЗИВНЫЙ ИТАЛЬЯНСКИЙ КАБРИОЛЕТ В МОСКВЕ!\n\nСОСТОЯНИЕ НОВОГО АВТО!\n\nРОСКОШНЫЙ И НЕПОВТОРИМЫЙ ДИЗАЙН!\n\nДЕРЗКИЙ И СТИЛЬНЫЙ, РАЗГОН ДО ПЕРВОЙ СОТНИ - 3.45 СЕКУНД!\n\nПАРАЛЛЕЛЬНЫЙ ИМПОРТ ИЗ КОРЕИ!\n\nВ РОССИИ ВЫ БУДЕТЕ ПЕРВЫМ ВЛАДЕЛЬЦЕМ!\n\nКУЗОВ ПОЛНОСТЬЮ В ЗАВОДСКОМ ОКРАСЕ!\n\nШИКАРНЫЙ КОЖАНЫЙ САЛОН КАК НОВЫЙ!\n\nБЕЗУПРЕЧНОЕ ТЕХНИЧЕСКОЕ СОСТОЯНИЕ!\n\nПОЛНЫЙ НАБОР КЛЮЧЕЙ ЗАЖИГАНИЯ, 2шт.\n\nЦЕНА БЕЗ НДС!\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
-    "price": 24090000,
+    "price": 24500000,
     "pics": [
      "https://imgproxy-v2.tradedealer.ru/FwoMkhV0yrszsEzJE6nM7Nn_10vm4S9qzq-KfX6GbL0/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk4OTIyODc5LzA0YWQ2YTNjNjU0NTUyNTZiZTU5ZDMzMWY1MTdkMTBkLmpwZw.jpg",
      "https://imgproxy-v2.tradedealer.ru/zzL51aAvjZAhiDkKETB_ZJWFHA5AeJ1Tz_Mnj-IolLc/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk4OTIyODgwL2Q5ZTdiOWIzMDU4MmVhYjdiNWNlYmJjYjA4ZTU5NGU3LmpwZw.jpg",
