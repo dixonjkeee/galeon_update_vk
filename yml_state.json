@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T09:36:35",
+ "updated": "2026-12-16T05:37:58",
  "cars": {
   "X4XWX394900K73230": {
    "offer": {
@@ -213,6 +213,24 @@
     ],
     "year": 2019,
     "run": 113184
+   },
+   "available": true,
+   "sold_at": null
+  },
+  "SALGA2BK8JA398407": {
+   "offer": {
+    "name": "Land Rover Range Rover 2018 г. (черный)",
+    "description": "Год выпуска: 2018\nПробег: 84 307 км\nДвигатель: 3 л, 249 л.с., Дизель\nКПП: АКПП\nПривод: Полный\nКузов: Внедорожник\nЦвет: Черный\nВладельцев по ПТС: 3\nVIN: SALGA2BK8JA398407\n\nФЛАГМАНСКИЙ ВНЕДОРОЖНИК ПРЕМИУМ КЛАССА RANGE ROVER!\n\nАВТОМОБИЛЬ ДЛЯ ЦЕНИТЕЛЕЙ КОМФОРТА, БЕЗОПАСНОСТИ И МОЩНОСТИ!\n\nРЕСТАЙЛИНГОВЫЙ КУЗОВ!\n\nДИЗЕЛЬНЫЙ ДВИГАТЕЛЬ С ДОНАЛОГОВОЙ МОЩНОСТЬЮ 249 л.с!\n\nКОРОБКА ПЕРЕДАЧ - КЛАССИЧЕСКИЙ 8-ст АВТОМАТ!\n\nРЕГУЛИРУЕМАЯ ПНЕВМОПОДВЕСКА С БЛОКИРОВКОЙ МЕЖОСЕВОГО ДИФФЕРЕНЦИАЛА!\n\nМАКСИМАЛЬНАЯ КОМПЛЕКТАЦИЯ Vogue SE!\n\nАВТОМОБИЛЬ ДИЛЕРСКИЙ!\n\nПО ФАКТУ ТРИ ВЛАДЕЛЬЦА!\n\nЭксплуатация Новосибирская и Иркутская область.\n\nПОДТВЕРЖДЁННЫЙ ПРОБЕГ!\n\nКУЗОВ В ОТЛИЧНОМ СОСТОЯНИИ!\n\nСАЛОН УХОЖЕННЫЙ, НЕ ПРОКУРЕН!\n\nТЕХНИКА БЕЗ НАРЕКАНИЙ!\n\nПОЛНЫЙ НАБОР КЛЮЧЕЙ ЗАЖИГАНИЯ, 2шт.\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
+    "price": 5700000,
+    "pics": [
+     "https://imgproxy-v2.tradedealer.ru/aPXJpb6wZaM5p0lkA-FjwmAhJOTpHoXepZTqg1wlDr8/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjA5MjI1OS8xNjhlNWViN2Q3Y2VkMTA2OTg1MzBhYjk0ZWZlMDVhMy5wbmc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/QQXsruolF2S7KxKUnxX2_J4kq7rPbz34tnCRbW_M4NU/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjA5MjI2MC9jMTliYzA5YjUzMWIzZTg0OWRmMmFkOGExMTM1MTdkZS5qcGc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/Y0V8EKJx4Ulimj_X2Qi-1Hirhwbwg1Z5-0SLHMWJY8s/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjA5MjI2MS84N2IxNTA5NWZiNTlhODE5ODhlNzE1NTBhMTYwMWQxZS5qcGc.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/106092262/123def0df205cb21f9465b8f16322ed6.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/106092263/b88e4aac1f440c67d45c537c964e8cdf.jpg"
+    ],
+    "year": 2018,
+    "run": 84307
    },
    "available": true,
    "sold_at": null
