@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-20 16:56">
+<yml_catalog date="2026-12-20 21:10">
   <shop>
     <name>Галеон Авто</name>
     <company>Галеон Авто</company>
@@ -2790,114 +2790,6 @@ VIN: W1KLF4HB0RA031514
         <picture>https://tradeins.space/uploads/catalog_object_image/103457363/f9176fd9ffda874303acca4a7584dc53.jpg</picture>
         <param name="Год выпуска">2024</param>
         <param name="Пробег, км">3893</param>
-      </offer>
-      <offer id="SALWA2BJ3KA816991" available="false">
-        <name>Land Rover Range Rover Sport 2018 г. (черный)</name>
-        <description>Год выпуска: 2018
-Пробег: 147 566 км
-Двигатель: 4.4 л, 339 л.с., Дизель
-КПП: АКПП
-Привод: Полный
-Кузов: Внедорожник
-Цвет: Черный
-Владельцев по ПТС: 3
-VIN: SALWA2BJ3KA816991
-
-БРИТАНСКИЙ ВНЕДОРОЖНИК ПРЕМИУМ КЛАССА RANGE ROVER SPORT!
-
-РЕСТАЙЛИНГОВЫЙ КУЗОВ!
-
-НАДЕЖНЫЙ ДИЗЕЛЬНЫЙ ДВИГАТЕЛЬ 4.4л, мощностью 340 л.с!
-
-КОРОБКА ПЕРЕДАЧ - КЛАССИЧЕСКИЙ 8-ми ступенчатый АВТОМАТ!
-
-ПОЛНЫЙ ПРИВОД НА РЕГУЛИРУЕМОЙ ПНЕВМОПОДВЕСКЕ!
-
-БЛОКИРОВКА ЗАДНЕГО И МЕЖОСЕВОГО ДИФФЕРЕНЦИАЛОВ!
-
-Автомобиль ДИЛЕРСКИЙ, приобретался и эксплуатировался в Красноярске!
-
-ПО ФАКТУ ДВА ВЛАДЕЛЬЦА!
-
-ПОДТВЕРЖДЁННЫЙ ПРОБЕГ!
-
-КУЗОВ В ОТЛИЧНОМ СОСТОЯНИИ, ПЕРЕДНЯЯ ЧАСТЬ В БРОНЕПЛЕНКЕ!
-
-ШИКАРНЫЙ ЧЕРНЫЙ КОЖАНЫЙ САЛОН, чистый, ухоженный, не прокурен!
-
-ТЕХНИКА БЕЗ НАРЕКАНИЙ!
-
-БОГАТАЯ КОМПЛЕКТАЦИЯ HSE Dynamic, есть многое: БЕСКЛЮЧЕВОЙ ДОСТУП, кнопка START-STOP, ДОВОДЧИКИ ДВЕРЕЙ, ПОДОГРЕВ ВСЕХ сидений, электро-регулировки передних сидений с памятью положения на 3 человека, кожаный мультируль с подогревом, электро-регулировка положения рулевой колонки, мультимедиа с сенсорным экраном, навигацией, громкой связью Bluetooth, USB, камера заднего вида, датчики парковки перед/зад, раздельный климат-контроль, круиз-контроль, электрообогрев лобового стекла по ВСЕЙ ПОВЕРХНОСТИ, система УДЕРЖАНИЯ В ПОЛОСЕ ДВИЖЕНИЯ, датчики света и дождя, светодиодные ходовые огни, ксенон, омыватели фар, противотуманные фары, с ЭЛЕКТРОПРИВОД БАГАЖНОЙ ДВЕРИ, предпусковой подогреватель WEBASTO с пультом дистанционного управления, литые диски R21 и т.д.
-
-ПОЛНЫЙ НАБОР КЛЮЧЕЙ ЗАЖИГАНИЯ, 2 шт!
-
-Галеон Авто
-Москва, пр-кт Ленинский, д. 123В
-Тел.: +7 (499) 394-77-77</description>
-        <price>5500000</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>1</categoryId>
-        <picture>https://imgproxy-v2.tradedealer.ru/eKdzjhJb2pNbNsKNJliCLeky-N9P916cxZQymFFOEG0/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk3MjcxOTI4LzY1YTYwZDA0ZTVmZTY4ODNjMWNjMmZlZDE3MDMzMDJlLmpwZw.jpg</picture>
-        <picture>https://imgproxy-v2.tradedealer.ru/rNvCVNHd0021IbfjzhxED3JRy1nxLOyoTD0o3INB2do/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk3MjcxOTI5LzE2ZjhjNjBhNmVkMGZjYjMzYmM1MmUwMzAzNGM4ZjQzLkpQRw.jpg</picture>
-        <picture>https://imgproxy-v2.tradedealer.ru/jzIDutqwr61s6OcAyGqX-BMufDufhescS_V5_02-QKo/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk3MjcxOTMwLzUxZWQ4MjJiODAyZGQ2MWIyYmU3OGJlYTY5ZDk4OGRhLkpQRw.jpg</picture>
-        <param name="Год выпуска">2018</param>
-        <param name="Пробег, км">147566</param>
-      </offer>
-      <offer id="WBACV0109L9C18824" available="false">
-        <name>BMW X5 2020 г. (серый)</name>
-        <description>Год выпуска: 2020
-Пробег: 124 567 км
-Двигатель: 3 л, 400 л.с., Дизель
-КПП: АКПП
-Привод: Полный
-Кузов: Внедорожник
-Цвет: Серый
-Владельцев по ПТС: 1
-VIN: WBACV0109L9C18824
-
-ОДНА РЕГИСТРАЦИЯ!
-
-РОДНОЙ ПРОБЕГ!
-
-ВЕСЬ КУЗОВ ПОКРЫТ ЗАЩИТНОЙ БРОНЕПЛЁНКОЙ!
-
-БОГАТАЯ КОМПЛЕКТАЦИЯ M Special Individual.
-
-ОТЛИЧНОЕ ТЕХНИЧЕСКОЕ И ЭСТЕТИЧЕСКОЕ СОСТОЯНИЕ!
-
-Особенности комплектации: Декоративная отделка BMW Individual декоративные планки "Черный Рояльный Лак", Вентиляция, память, и подогрев передних сидений, подогрев задних сидений, Проекционный дисплей, Электроподогрев рулевого колеса, Регулируемый люк, Панорамная крыша, Электроподогрев зеркал, Лазерные фары, Система рекуперативного торможения, Система распределения тормозного усилия (EBD), Вспомогательная система торможения (BAS), Система курсовой устойчивости (ESP), Антипробуксовочная система (TCS), Система помощи при спуске с горы (DAC), Система помощи при старте на подъеме (HAC), Переключатель режимов движения, Кнопка переключения автомобиля в спортивный режим, Адаптивный круиз-контроль (ACCS), Система управления дальним светом и т.д.
-
-1. ✅Техническая и юридическая чистота сделки.
-
-2. ✅ Цена на данный автомобиль указана как за наличный расчет, так и при покупке в автокредит.
-
-3. ✅Трейд-ин с максимальной выгодой.
-
-4. ✅Автокредитование.
-
-5. ✅Лизинг.
-
-6. ✅Автострахование ( Ведущие страховые компании:
-
-Ингосстрах, АльфаСтрахование, А24, МультиСервисГарант).
-
-7. ✅Комиссия ( реал!изация Вашего автомобиля по вашей цене).
-
-8. ✅Выкуп Вашего автомобиля - деньги в день сделки сразу.
-
-Добро пожаловать в Галеон Авто
-
-Галеон Авто
-Москва, пр-кт Ленинский, д. 123В
-Тел.: +7 (499) 394-77-77</description>
-        <price>6800000</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>1</categoryId>
-        <picture>https://imgproxy-v2.tradedealer.ru/JdWEGTGWMcT9WXL_-1a-r-MJa8Tmd1ObnpWRVa8r-fI/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzg2MzY1MDk1Lzk4OWE1NWI4ZmNhYjE0YjZhMGU4MTQyZjE5ZDFiYjNkLmpwZw.jpg</picture>
-        <picture>https://imgproxy-v2.tradedealer.ru/5S0qaeNJGh5Nkh8xfkFkr1ny1HEYRBqZN7vXRpf6ozw/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzg2MzY1MDk2LzdjMjhhZjUxNmVhYTVmMjFmODdiMmI2YTU2OTk5YTA1LmpwZw.jpg</picture>
-        <picture>https://imgproxy-v2.tradedealer.ru/7SSMpT4S84gD0zVNAodIX-18P2FCvl7_AAfSXVjZ_DQ/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzg2MzY1MDk3L2U2Njc1ZTY5NGJiMDg2ODRmMzhiZWQzZjA1MGEwODc2LmpwZw.jpg</picture>
-        <param name="Год выпуска">2020</param>
-        <param name="Пробег, км">124567</param>
       </offer>
     </offers>
   </shop>
