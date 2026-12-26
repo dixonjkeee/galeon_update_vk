@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-26 09:29">
+<yml_catalog date="2026-12-26 17:25">
   <shop>
     <name>Галеон Авто</name>
     <company>Галеон Авто</company>
@@ -2568,6 +2568,78 @@ AppleCarPlay
         <picture>https://tradeins.space/uploads/catalog_object_image/97284908/ae2094344a7fc795cfe228445932a4e9.jpg</picture>
         <param name="Год выпуска">2023</param>
         <param name="Пробег, км">20368</param>
+      </offer>
+      <offer id="W1NFD6BB5SB339594" available="true">
+        <name>Mercedes-Benz GLE AMG 2025 г. (черный)</name>
+        <description>Год выпуска: 2025
+Пробег: 2 107 км
+Двигатель: 3 л, 435 л.с., Бензин
+КПП: АКПП
+Привод: Полный
+Кузов: Внедорожник
+Цвет: Черный
+Владельцев по ПТС: 1
+VIN: W1NFD6BB5SB339594
+
+ЛЮКСОВЫЙ КРОССОВЕР GLE AMG 53 4MATIC+
+
+СОСТОЯНИЕ НОВОГО АВТОМОБИЛЯ! 2 107 КМ ПРОБЕГ!
+
+1 ВЛАДЕЛЕЦ! РЕАЛЬНЫЙ ПРОБЕГ!
+
+Под капотом — рядная «шестёрка» 3.0 с двойным турбонаддувом (M256) и мягким гибридом EQ Boost.
+
+А ещё здесь есть то, за что любят AMG: регулируемая спортивная выхлопная система. Нажали кнопку — и машина «заговорила».
+
+КОМПЛЕКТАЦИЯ:
+
+-Комфорт + спорт. Пневмоподвеска AMG RIDE CONTROL+
+
+-Технологии. MBUX с большими экранами, проекционный дисплей, адаптивный круиз DISTRONIC, контроль слепых зон, круговой обзор 360°.
+
+-Премиальный салон. Кожа, спортивные сиденья с вентиляцией, подогревом и памятью, четырёхзонный климат, панорамная крыша, бесключевой доступ KEYLESS-GO, электропривод багажника, доводчики.
+
+-Внешний вид. Оригинальные диски AMG, динамические фары, спортивный обвес.
+
+-Карбоновые вставки.
+
+-Акустика Burmester.
+
+Цена указана без НДС.
+
+✅ Техническая и юридическая чистота сделки.
+
+✅ Цена за автомобиль указана, как за наличный расчёт, так и при покупке в автокредит.
+
+✅ Трейд‑ин с максимальной выгодой.
+
+✅ Автокредитование.
+
+✅ Лизинг.
+
+✅ Автострахование.
+
+✅ Комиссия (реализация вашего автомобиля по вашей цене).
+
+✅ Выкуп вашего автомобиля.
+
+Добро пожаловать в Галеон Авто!
+
+Обмен: на более дорогую, на равноценную, на более дешевую
+
+Галеон Авто
+Москва, пр-кт Ленинский, д. 123В
+Тел.: +7 (499) 394-77-77</description>
+        <price>15290000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://imgproxy-v2.tradedealer.ru/Qglqn3wEF1k479YoyOiZaqmNWwbOnLhICoBPgAL1weg/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjU3NDYzOS80ZDYzOWJlYTE5YjhlMTA5OTI1NThiOTU3MjU4MTU5MS5qcGc.jpg</picture>
+        <picture>https://imgproxy-v2.tradedealer.ru/aPJ0eAKXTiWitMFsuKUCmyJfqnlM771dP2NuzSxJ5nY/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjU3NDY0MC84NjU3NWRjZmQ0MjcxZGQ4YWRjMGQ3OWQ1OTEwODAwNy5qcGc.jpg</picture>
+        <picture>https://imgproxy-v2.tradedealer.ru/h5geYClGvTor3_TJIiBn5xsml3Y6eS3rIdxPZAEP7mc/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjU3NDY0MS80ZTg5ZTdkZmYxNDVmOGM5M2ZlYmRmZmI4MDllZTUzNC5qcGc.jpg</picture>
+        <picture>https://tradeins.space/uploads/catalog_object_image/106574642/f3e95e402e63d0a29546eea05bfc4b0d.jpg</picture>
+        <picture>https://tradeins.space/uploads/catalog_object_image/106574643/02abee942b1df72fea00a1fea3f01e5c.jpg</picture>
+        <param name="Год выпуска">2025</param>
+        <param name="Пробег, км">2107</param>
       </offer>
       <offer id="W1K6G8CB8RA263819" available="true">
         <name>Mercedes-Benz S-Класс AMG 2023 г. (черный)</name>

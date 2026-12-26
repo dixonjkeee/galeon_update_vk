@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:29:15",
+ "updated": "2026-12-26T17:25:26",
  "cars": {
   "X4XWX394900K73230": {
    "offer": {
@@ -645,6 +645,24 @@
     ],
     "year": 2023,
     "run": 20368
+   },
+   "available": true,
+   "sold_at": null
+  },
+  "W1NFD6BB5SB339594": {
+   "offer": {
+    "name": "Mercedes-Benz GLE AMG 2025 г. (черный)",
+    "description": "Год выпуска: 2025\nПробег: 2 107 км\nДвигатель: 3 л, 435 л.с., Бензин\nКПП: АКПП\nПривод: Полный\nКузов: Внедорожник\nЦвет: Черный\nВладельцев по ПТС: 1\nVIN: W1NFD6BB5SB339594\n\nЛЮКСОВЫЙ КРОССОВЕР GLE AMG 53 4MATIC+\n\nСОСТОЯНИЕ НОВОГО АВТОМОБИЛЯ! 2 107 КМ ПРОБЕГ!\n\n1 ВЛАДЕЛЕЦ! РЕАЛЬНЫЙ ПРОБЕГ!\n\nПод капотом — рядная «шестёрка» 3.0 с двойным турбонаддувом (M256) и мягким гибридом EQ Boost.\n\nА ещё здесь есть то, за что любят AMG: регулируемая спортивная выхлопная система. Нажали кнопку — и машина «заговорила».\n\nКОМПЛЕКТАЦИЯ:\n\n-Комфорт + спорт. Пневмоподвеска AMG RIDE CONTROL+\n\n-Технологии. MBUX с большими экранами, проекционный дисплей, адаптивный круиз DISTRONIC, контроль слепых зон, круговой обзор 360°.\n\n-Премиальный салон. Кожа, спортивные сиденья с вентиляцией, подогревом и памятью, четырёхзонный климат, панорамная крыша, бесключевой доступ KEYLESS-GO, электропривод багажника, доводчики.\n\n-Внешний вид. Оригинальные диски AMG, динамические фары, спортивный обвес.\n\n-Карбоновые вставки.\n\n-Акустика Burmester.\n\nЦена указана без НДС.\n\n✅ Техническая и юридическая чистота сделки.\n\n✅ Цена за автомобиль указана, как за наличный расчёт, так и при покупке в автокредит.\n\n✅ Трейд‑ин с максимальной выгодой.\n\n✅ Автокредитование.\n\n✅ Лизинг.\n\n✅ Автострахование.\n\n✅ Комиссия (реализация вашего автомобиля по вашей цене).\n\n✅ Выкуп вашего автомобиля.\n\nДобро пожаловать в Галеон Авто!\n\nОбмен: на более дорогую, на равноценную, на более дешевую\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
+    "price": 15290000,
+    "pics": [
+     "https://imgproxy-v2.tradedealer.ru/Qglqn3wEF1k479YoyOiZaqmNWwbOnLhICoBPgAL1weg/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjU3NDYzOS80ZDYzOWJlYTE5YjhlMTA5OTI1NThiOTU3MjU4MTU5MS5qcGc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/aPJ0eAKXTiWitMFsuKUCmyJfqnlM771dP2NuzSxJ5nY/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjU3NDY0MC84NjU3NWRjZmQ0MjcxZGQ4YWRjMGQ3OWQ1OTEwODAwNy5qcGc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/h5geYClGvTor3_TJIiBn5xsml3Y6eS3rIdxPZAEP7mc/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjU3NDY0MS80ZTg5ZTdkZmYxNDVmOGM5M2ZlYmRmZmI4MDllZTUzNC5qcGc.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/106574642/f3e95e402e63d0a29546eea05bfc4b0d.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/106574643/02abee942b1df72fea00a1fea3f01e5c.jpg"
+    ],
+    "year": 2025,
+    "run": 2107
    },
    "available": true,
    "sold_at": null
