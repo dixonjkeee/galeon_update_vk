@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-28 00:40">
+<yml_catalog date="2026-12-28 10:55">
   <shop>
     <name>Галеон Авто</name>
     <company>Галеон Авто</company>
@@ -691,60 +691,6 @@ VIN: SALRA2BK4L2439427
         <param name="Год выпуска">2020</param>
         <param name="Пробег, км">69364</param>
       </offer>
-      <offer id="WDC1668561B235718" available="true">
-        <name>Mercedes-Benz GLS 2019 г. (черный)</name>
-        <description>Год выпуска: 2019
-Пробег: 113 184 км
-Двигатель: 3 л, 333 л.с., Бензин
-КПП: АКПП
-Привод: Полный
-Кузов: Внедорожник
-Цвет: Черный
-Владельцев по ПТС: 1
-VIN: WDC1668561B235718
-
-АВТОМОБИЛЬ ПРИОБРЕТАЛСЯ У ОФИЦИАЛЬНОГО ДИЛЕРА!
-
-ОДИН ВЛАДЕЛЕЦ!
-
-ОРИГИНАЛ ПТС!
-
-КУЗОВ В ЗАВОДСКОМ ОКРАСЕ!
-
-ПРЕКРАСНОЕ ТЕХНИЧЕСКОЕ И ЭСТЕТИЧЕСКОЕ СОСТОЯНИЕ!
-
-1. ✅Техническая и юридическая чистота сделки.
-
-2. ✅ Цена на данный автомобиль указана как за наличный расчет.
-
-3. ✅Трейд-ин с максимальной выгодой.
-
-4. ✅Автокредитование.
-
-5. ✅Лизинг.
-
-6. ✅Автострахование.
-
-7. ✅Комиссия.
-
-8. ✅Выкуп Вашего автомобиля - деньги в день сделки сразу.
-
-Добро пожаловать в Галеон Авто!
-
-Галеон Авто
-Москва, пр-кт Ленинский, д. 123В
-Тел.: +7 (499) 394-77-77</description>
-        <price>5100000</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>1</categoryId>
-        <picture>https://imgproxy-v2.tradedealer.ru/ef1NQGt7XTpkeDyIlZDIQVU2SmIZfblLphqdbS3K4Bo/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk4MzA3MzEzLzYyOGRhZjg0ODc4OTZhZTQxMjQxYTI1MzFkNTdlOTg3LmpwZw.jpg</picture>
-        <picture>https://imgproxy-v2.tradedealer.ru/gmHMDIgq6iqYW4CbcghyU69ibmdz_fiQ4m3mgI5dl0Y/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk4MzA3MzE0LzUwOWYxYmE1MWViMDBkOTc1Y2ZhMTJmODNlOGY4MDI0LmpwZw.jpg</picture>
-        <picture>https://imgproxy-v2.tradedealer.ru/ju9evZ96DtGl-K4FThODqyQs2adFXorWW7UR8fRDb2w/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk4MzA3MzE1LzQxZGI3ODNhMmQ5MjNlNGE2ZjlhODU0YmYwYTkyNDdjLmpwZw.jpg</picture>
-        <picture>https://tradeins.space/uploads/catalog_object_image/98307316/3b411825a911b279deeef288c03bcac5.jpg</picture>
-        <picture>https://tradeins.space/uploads/catalog_object_image/98307317/3f500e7168c9c45c2b25599e9b1ec2a5.jpg</picture>
-        <param name="Год выпуска">2019</param>
-        <param name="Пробег, км">113184</param>
-      </offer>
       <offer id="SALGA2BK8JA398407" available="true">
         <name>Land Rover Range Rover 2018 г. (черный)</name>
         <description>Год выпуска: 2018
@@ -877,94 +823,6 @@ USB, AUX, Розетка 12V, Bluetooth
         <param name="Год выпуска">2015</param>
         <param name="Пробег, км">76084</param>
       </offer>
-      <offer id="WBACY610709C25650" available="true">
-        <name>BMW X6 2020 г. (белый)</name>
-        <description>Год выпуска: 2020
-Пробег: 69 867 км
-Двигатель: 3 л, 340 л.с., Бензин
-КПП: АКПП
-Привод: Полный
-Кузов: Внедорожник
-Цвет: Белый
-Владельцев по ПТС: 2
-VIN: WBACY610709C25650
-
-ВОЗМОЖНА ПРОДАЖА С НОМЕРАМИ - У999УО197 за 7 700 000 р.
-
-НОМЕРА ОТДЕЛЬНО - 600 000 р.
-
-АВТОМОБИЛЬ ДИЛЕРСКИЙ!
-
-ПОДТВЕРЖДЕННЫЙ ПРОБЕГ ВСЕГО 69 868 км.!
-
-КУЗОВ В ЗАВОДСКОМ ОКРАСЕ !
-
-ОРИГИНАЛ ПТС !
-
-ПРЕКРАСНОЕ ТЕХНИЧЕСКОЕ И ЭСТЕТИЧЕСКОЕ СОСТОЯНИЕ!
-
-ПОЛНЫЙ НАБОР КЛЮЧЕЙ ЗАЖИГАНИЯ, 2шт.
-
-Галеон Авто
-Москва, пр-кт Ленинский, д. 123В
-Тел.: +7 (499) 394-77-77</description>
-        <price>6750000</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>1</categoryId>
-        <picture>https://imgproxy-v2.tradedealer.ru/oKyTfIjNlPz_wYAc8GsotDDJK0jHmarMI_l0XgPDalI/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMTE1NTA5NS9jMGViYmU2MTRhNjllMWZlZGQzZTI0NGZjOTY5NWQ2ZC5qcGc.jpg</picture>
-        <picture>https://imgproxy-v2.tradedealer.ru/dwWweBcPGpu5Jxb-vk0SnBXRv-U82z3Nxn6oKRwgt2Q/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMTE1NTA5Ni8zOTBkOWYxNDQwNTM2YTY0ODg5YmEyNDQwMGQ5YjY5ZC5qcGc.jpg</picture>
-        <picture>https://imgproxy-v2.tradedealer.ru/ay04N1FURmv88yUaLJqcBkA9JWMtamgITeSeYyAnX0A/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMTE1NTA5Ny8xOTM0ODVlNDcwYjZkYmIyMTE1ODEyZjNlZmE1MGYxMC5qcGc.jpg</picture>
-        <picture>https://tradeins.space/uploads/catalog_object_image/101155098/e9592bd767a47e4b5bc240d8fe4eab83.jpg</picture>
-        <picture>https://tradeins.space/uploads/catalog_object_image/101155099/b18fdf6dab73867dfb20e5d4c80d0aed.jpg</picture>
-        <param name="Год выпуска">2020</param>
-        <param name="Пробег, км">69867</param>
-      </offer>
-      <offer id="WP0ZZZ97ZKL101976" available="true">
-        <name>Porsche Panamera 2019 г. (серый)</name>
-        <description>Год выпуска: 2019
-Пробег: 91 678 км
-Двигатель: 3 л, 330 л.с., Бензин
-КПП: АКПП
-Привод: Полный
-Кузов: Фастбек
-Цвет: Серый
-Владельцев по ПТС: 3
-VIN: WP0ZZZ97ZKL101976
-
-Автомобиль в идеальном внешнем и техническом состоянии
-
-В НАЛИЧИИ В МОСКВЕ
-
-Память сидений
-
-Проекция
-
-Вентиляция/подогрев передних сидений
-
-2 люка
-
-Потолок - алькантара
-
-Круиз-контроль
-
-Навигация
-
-Камера заднего вида
-
-Галеон Авто
-Москва, пр-кт Ленинский, д. 123В
-Тел.: +7 (499) 394-77-77</description>
-        <price>6800000</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>1</categoryId>
-        <picture>https://imgproxy-v2.tradedealer.ru/7uC-HKLo4o8AqojEbWNUz0rvbVFotsgYPVFfq4JCBIk/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMTQ1ODI5Ny9mZTU3ZTRmOTBiZjIxMzg3ZWQzOWE4M2NmMTMwYjdhNC5qcGc.jpg</picture>
-        <picture>https://imgproxy-v2.tradedealer.ru/3Kaqv-gA7z4QVDcHqh5vOk_68kp7BsOd0zFiuC0NPZM/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMTQ1ODI5OC8xZTQwNDcxNjAwNzU0YTFiNzQwZmJlNzkzMTBjMWYxNS5qcGc.jpg</picture>
-        <picture>https://imgproxy-v2.tradedealer.ru/QUOuOz4hDG8GWqYl1CuZTmdVeSgPyPhzLY4wTLy6RN8/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMTQ1ODI5OS8yZGIwZjBlMGNiMmY5YWU1Mzk1N2RjMjQzOTY2YzE0OS5qcGc.jpg</picture>
-        <picture>https://tradeins.space/uploads/catalog_object_image/101458300/58063c74782532140f261e94200bb177.jpg</picture>
-        <picture>https://tradeins.space/uploads/catalog_object_image/101458301/4ffea11a585d7220d891d182932f3899.jpg</picture>
-        <param name="Год выпуска">2019</param>
-        <param name="Пробег, км">91678</param>
-      </offer>
       <offer id="W1K2231611A048796" available="true">
         <name>Mercedes-Benz S-Класс 2021 г. (белый)</name>
         <description>Год выпуска: 2021
@@ -1012,104 +870,6 @@ VIN: W1K2231611A048796
         <picture>https://tradeins.space/uploads/catalog_object_image/102684218/3f593759cf39444d06098e078f8d6ea9.jpg</picture>
         <param name="Год выпуска">2021</param>
         <param name="Пробег, км">123177</param>
-      </offer>
-      <offer id="WP1ZZZ9YZLDA56680" available="true">
-        <name>Porsche Cayenne 2019 г. (белый)</name>
-        <description>Год выпуска: 2019
-Пробег: 61 218 км
-Двигатель: 3 л, 340 л.с., Бензин
-КПП: АКПП
-Привод: Полный
-Кузов: Внедорожник
-Цвет: Белый
-Владельцев по ПТС: 2
-VIN: WP1ZZZ9YZLDA56680
-
-Авто в наличии в Москве!
-
-Автомобиль привезен из Европы, начало эксплуатации в России с сентября 2022г.
-
-МЕНЮ РУСИФИЦИРОВАНО!
-
-ДВА ВЛАДЕЛЬЦА!
-
-КУЗОВ В ОТЛИЧНОМ СОСТОЯНИИ В ЗАВОДСКОМ ОКРАСЕ!
-
-БЕЗ ДТП! ВСЕ СТЕКЛА ОРИГИНАЛ!
-
-САЛОН КАК НОВЫЙ!
-
-ТЕХНИКА БЕЗ НАРЕКАНИЙ, ТО ВСЕГДА ВОВРЕМЯ!
-
-Дополнительно установлена композитная защита моторного отсека.
-
-ШИКАРНАЯ КОМПЛЕКТАЦИЯ Platinum Edition с индивидуальным оснащением:
-
-— Панорамная крыша
-
-— Отсутствие обозначения модели
-
-— Пневматическая подвеска с регулировкой дорожного просвета и функцией выравнивания,
-
-включая PASM
-
-— Топливный бак объемом 90 л
-
-— 21-дюймовые диски RS Spyder Design, с расширителями колесных арок в цвет кузова
-
-— Функция памяти индивидуальных настроек сиденья с водительской стороны
-
-— Подогрев рулевого колеса
-
-— Подголовники передних сидений с тиснением герба Porsche
-
-— Система объемного звучания BOSE®
-
-— Матричные светодиодные фары, включая систему динамического освещения Porsche (PDLS Plus)
-
-— Зеркала заднего вида (снаружи и в салоне) с функцией автоматического затемнения
-
-— Тонированное остекление Privacy
-
-— Система помощи водителю при смене полосы движения (Lane Change Assist (LCA))
-
-— Комфортный доступ
-
-— Электромеханические доводчики дверей
-
-1. ✅Техническая и юридическая чистота сделки.
-
-2. ✅ Цена на данный автомобиль указана как за наличный расчет, так и при покупке в автокредит.
-
-3. ✅Трейд-ин с максимальной выгодой.
-
-4. ✅Автокредитование.
-
-5. ✅Лизинг.
-
-6. ✅Автострахование ( Ведущие страховые компании:
-
-Ингосстрах, АльфаСтрахование, А24, МультиСервисГарант).
-
-7. ✅Комиссия ( реализация Вашего автомобиля по вашей цене).
-
-8. ✅Выкуп Вашего автомобиля - деньги в день сделки сразу.
-
-Добро пожаловать в Галеон Авто!
-
-Галеон Авто
-Москва, пр-кт Ленинский, д. 123В
-Тел.: +7 (499) 394-77-77</description>
-        <price>7500000</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>1</categoryId>
-        <picture>https://imgproxy-v2.tradedealer.ru/y3js0dkj3YeLTsqkyEkt11fc8Hs2f1IHg1s_qM9xAQw/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk3Mjg1MDUxL2RmNDYxM2ZlOGI5ZmRiNDU0ZjFmNDkxNGY1NWRiNGM0LmpwZw.jpg</picture>
-        <picture>https://imgproxy-v2.tradedealer.ru/5J9eR9_9gPRFKr6RFU74TmE46aosv9gNpeilsohqSA0/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk3Mjg1MDUyLzNhZGEzMTI0YzQ2ZTZiM2EzNDliNjA2MjdlMDY2YTVkLmpwZw.jpg</picture>
-        <picture>https://imgproxy-v2.tradedealer.ru/1l_0XZBOK8kTs3CDwjA6Jl0XvRxuA9AKsCkkdUvDXFM/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk3Mjg1MDUzLzdkOWE2NzM5OTBkZTNkZTQ0YTk2ODIyMzc1M2ZjMzczLmpwZw.jpg</picture>
-        <picture>https://tradeins.space/uploads/catalog_object_image/97285054/7497164d2017dd8dc9f0ee47148d5d2b.jpg</picture>
-        <picture>https://tradeins.space/uploads/catalog_object_image/97285055/1f6299e19c2e25f172222721cdd24da4.jpg</picture>
-        <param name="Год выпуска">2019</param>
-        <param name="Пробег, км">61218</param>
       </offer>
       <offer id="1FTFW1RG2KFC08590" available="true">
         <name>Ford F-150 2019 г. (черный)</name>
@@ -2818,6 +2578,246 @@ V-12 , 6.6 (624 л.с)
         <picture>https://tradeins.space/uploads/catalog_object_image/98922846/066bbc0c4e59a278232c4582af757ba4.jpg</picture>
         <param name="Год выпуска">2022</param>
         <param name="Пробег, км">6801</param>
+      </offer>
+      <offer id="WDC1668561B235718" available="false">
+        <name>Mercedes-Benz GLS 2019 г. (черный)</name>
+        <description>Год выпуска: 2019
+Пробег: 113 184 км
+Двигатель: 3 л, 333 л.с., Бензин
+КПП: АКПП
+Привод: Полный
+Кузов: Внедорожник
+Цвет: Черный
+Владельцев по ПТС: 1
+VIN: WDC1668561B235718
+
+АВТОМОБИЛЬ ПРИОБРЕТАЛСЯ У ОФИЦИАЛЬНОГО ДИЛЕРА!
+
+ОДИН ВЛАДЕЛЕЦ!
+
+ОРИГИНАЛ ПТС!
+
+КУЗОВ В ЗАВОДСКОМ ОКРАСЕ!
+
+ПРЕКРАСНОЕ ТЕХНИЧЕСКОЕ И ЭСТЕТИЧЕСКОЕ СОСТОЯНИЕ!
+
+1. ✅Техническая и юридическая чистота сделки.
+
+2. ✅ Цена на данный автомобиль указана как за наличный расчет.
+
+3. ✅Трейд-ин с максимальной выгодой.
+
+4. ✅Автокредитование.
+
+5. ✅Лизинг.
+
+6. ✅Автострахование.
+
+7. ✅Комиссия.
+
+8. ✅Выкуп Вашего автомобиля - деньги в день сделки сразу.
+
+Добро пожаловать в Галеон Авто!
+
+Галеон Авто
+Москва, пр-кт Ленинский, д. 123В
+Тел.: +7 (499) 394-77-77</description>
+        <price>5100000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://imgproxy-v2.tradedealer.ru/ef1NQGt7XTpkeDyIlZDIQVU2SmIZfblLphqdbS3K4Bo/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk4MzA3MzEzLzYyOGRhZjg0ODc4OTZhZTQxMjQxYTI1MzFkNTdlOTg3LmpwZw.jpg</picture>
+        <picture>https://imgproxy-v2.tradedealer.ru/gmHMDIgq6iqYW4CbcghyU69ibmdz_fiQ4m3mgI5dl0Y/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk4MzA3MzE0LzUwOWYxYmE1MWViMDBkOTc1Y2ZhMTJmODNlOGY4MDI0LmpwZw.jpg</picture>
+        <picture>https://imgproxy-v2.tradedealer.ru/ju9evZ96DtGl-K4FThODqyQs2adFXorWW7UR8fRDb2w/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk4MzA3MzE1LzQxZGI3ODNhMmQ5MjNlNGE2ZjlhODU0YmYwYTkyNDdjLmpwZw.jpg</picture>
+        <picture>https://tradeins.space/uploads/catalog_object_image/98307316/3b411825a911b279deeef288c03bcac5.jpg</picture>
+        <picture>https://tradeins.space/uploads/catalog_object_image/98307317/3f500e7168c9c45c2b25599e9b1ec2a5.jpg</picture>
+        <param name="Год выпуска">2019</param>
+        <param name="Пробег, км">113184</param>
+      </offer>
+      <offer id="WBACY610709C25650" available="false">
+        <name>BMW X6 2020 г. (белый)</name>
+        <description>Год выпуска: 2020
+Пробег: 69 867 км
+Двигатель: 3 л, 340 л.с., Бензин
+КПП: АКПП
+Привод: Полный
+Кузов: Внедорожник
+Цвет: Белый
+Владельцев по ПТС: 2
+VIN: WBACY610709C25650
+
+ВОЗМОЖНА ПРОДАЖА С НОМЕРАМИ - У999УО197 за 7 700 000 р.
+
+НОМЕРА ОТДЕЛЬНО - 600 000 р.
+
+АВТОМОБИЛЬ ДИЛЕРСКИЙ!
+
+ПОДТВЕРЖДЕННЫЙ ПРОБЕГ ВСЕГО 69 868 км.!
+
+КУЗОВ В ЗАВОДСКОМ ОКРАСЕ !
+
+ОРИГИНАЛ ПТС !
+
+ПРЕКРАСНОЕ ТЕХНИЧЕСКОЕ И ЭСТЕТИЧЕСКОЕ СОСТОЯНИЕ!
+
+ПОЛНЫЙ НАБОР КЛЮЧЕЙ ЗАЖИГАНИЯ, 2шт.
+
+Галеон Авто
+Москва, пр-кт Ленинский, д. 123В
+Тел.: +7 (499) 394-77-77</description>
+        <price>6750000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://imgproxy-v2.tradedealer.ru/oKyTfIjNlPz_wYAc8GsotDDJK0jHmarMI_l0XgPDalI/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMTE1NTA5NS9jMGViYmU2MTRhNjllMWZlZGQzZTI0NGZjOTY5NWQ2ZC5qcGc.jpg</picture>
+        <picture>https://imgproxy-v2.tradedealer.ru/dwWweBcPGpu5Jxb-vk0SnBXRv-U82z3Nxn6oKRwgt2Q/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMTE1NTA5Ni8zOTBkOWYxNDQwNTM2YTY0ODg5YmEyNDQwMGQ5YjY5ZC5qcGc.jpg</picture>
+        <picture>https://imgproxy-v2.tradedealer.ru/ay04N1FURmv88yUaLJqcBkA9JWMtamgITeSeYyAnX0A/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMTE1NTA5Ny8xOTM0ODVlNDcwYjZkYmIyMTE1ODEyZjNlZmE1MGYxMC5qcGc.jpg</picture>
+        <picture>https://tradeins.space/uploads/catalog_object_image/101155098/e9592bd767a47e4b5bc240d8fe4eab83.jpg</picture>
+        <picture>https://tradeins.space/uploads/catalog_object_image/101155099/b18fdf6dab73867dfb20e5d4c80d0aed.jpg</picture>
+        <param name="Год выпуска">2020</param>
+        <param name="Пробег, км">69867</param>
+      </offer>
+      <offer id="WP0ZZZ97ZKL101976" available="false">
+        <name>Porsche Panamera 2019 г. (серый)</name>
+        <description>Год выпуска: 2019
+Пробег: 91 678 км
+Двигатель: 3 л, 330 л.с., Бензин
+КПП: АКПП
+Привод: Полный
+Кузов: Фастбек
+Цвет: Серый
+Владельцев по ПТС: 3
+VIN: WP0ZZZ97ZKL101976
+
+Автомобиль в идеальном внешнем и техническом состоянии
+
+В НАЛИЧИИ В МОСКВЕ
+
+Память сидений
+
+Проекция
+
+Вентиляция/подогрев передних сидений
+
+2 люка
+
+Потолок - алькантара
+
+Круиз-контроль
+
+Навигация
+
+Камера заднего вида
+
+Галеон Авто
+Москва, пр-кт Ленинский, д. 123В
+Тел.: +7 (499) 394-77-77</description>
+        <price>6800000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://imgproxy-v2.tradedealer.ru/7uC-HKLo4o8AqojEbWNUz0rvbVFotsgYPVFfq4JCBIk/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMTQ1ODI5Ny9mZTU3ZTRmOTBiZjIxMzg3ZWQzOWE4M2NmMTMwYjdhNC5qcGc.jpg</picture>
+        <picture>https://imgproxy-v2.tradedealer.ru/3Kaqv-gA7z4QVDcHqh5vOk_68kp7BsOd0zFiuC0NPZM/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMTQ1ODI5OC8xZTQwNDcxNjAwNzU0YTFiNzQwZmJlNzkzMTBjMWYxNS5qcGc.jpg</picture>
+        <picture>https://imgproxy-v2.tradedealer.ru/QUOuOz4hDG8GWqYl1CuZTmdVeSgPyPhzLY4wTLy6RN8/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMTQ1ODI5OS8yZGIwZjBlMGNiMmY5YWU1Mzk1N2RjMjQzOTY2YzE0OS5qcGc.jpg</picture>
+        <picture>https://tradeins.space/uploads/catalog_object_image/101458300/58063c74782532140f261e94200bb177.jpg</picture>
+        <picture>https://tradeins.space/uploads/catalog_object_image/101458301/4ffea11a585d7220d891d182932f3899.jpg</picture>
+        <param name="Год выпуска">2019</param>
+        <param name="Пробег, км">91678</param>
+      </offer>
+      <offer id="WP1ZZZ9YZLDA56680" available="false">
+        <name>Porsche Cayenne 2019 г. (белый)</name>
+        <description>Год выпуска: 2019
+Пробег: 61 218 км
+Двигатель: 3 л, 340 л.с., Бензин
+КПП: АКПП
+Привод: Полный
+Кузов: Внедорожник
+Цвет: Белый
+Владельцев по ПТС: 2
+VIN: WP1ZZZ9YZLDA56680
+
+Авто в наличии в Москве!
+
+Автомобиль привезен из Европы, начало эксплуатации в России с сентября 2022г.
+
+МЕНЮ РУСИФИЦИРОВАНО!
+
+ДВА ВЛАДЕЛЬЦА!
+
+КУЗОВ В ОТЛИЧНОМ СОСТОЯНИИ В ЗАВОДСКОМ ОКРАСЕ!
+
+БЕЗ ДТП! ВСЕ СТЕКЛА ОРИГИНАЛ!
+
+САЛОН КАК НОВЫЙ!
+
+ТЕХНИКА БЕЗ НАРЕКАНИЙ, ТО ВСЕГДА ВОВРЕМЯ!
+
+Дополнительно установлена композитная защита моторного отсека.
+
+ШИКАРНАЯ КОМПЛЕКТАЦИЯ Platinum Edition с индивидуальным оснащением:
+
+— Панорамная крыша
+
+— Отсутствие обозначения модели
+
+— Пневматическая подвеска с регулировкой дорожного просвета и функцией выравнивания,
+
+включая PASM
+
+— Топливный бак объемом 90 л
+
+— 21-дюймовые диски RS Spyder Design, с расширителями колесных арок в цвет кузова
+
+— Функция памяти индивидуальных настроек сиденья с водительской стороны
+
+— Подогрев рулевого колеса
+
+— Подголовники передних сидений с тиснением герба Porsche
+
+— Система объемного звучания BOSE®
+
+— Матричные светодиодные фары, включая систему динамического освещения Porsche (PDLS Plus)
+
+— Зеркала заднего вида (снаружи и в салоне) с функцией автоматического затемнения
+
+— Тонированное остекление Privacy
+
+— Система помощи водителю при смене полосы движения (Lane Change Assist (LCA))
+
+— Комфортный доступ
+
+— Электромеханические доводчики дверей
+
+1. ✅Техническая и юридическая чистота сделки.
+
+2. ✅ Цена на данный автомобиль указана как за наличный расчет, так и при покупке в автокредит.
+
+3. ✅Трейд-ин с максимальной выгодой.
+
+4. ✅Автокредитование.
+
+5. ✅Лизинг.
+
+6. ✅Автострахование ( Ведущие страховые компании:
+
+Ингосстрах, АльфаСтрахование, А24, МультиСервисГарант).
+
+7. ✅Комиссия ( реализация Вашего автомобиля по вашей цене).
+
+8. ✅Выкуп Вашего автомобиля - деньги в день сделки сразу.
+
+Добро пожаловать в Галеон Авто!
+
+Галеон Авто
+Москва, пр-кт Ленинский, д. 123В
+Тел.: +7 (499) 394-77-77</description>
+        <price>7500000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://imgproxy-v2.tradedealer.ru/y3js0dkj3YeLTsqkyEkt11fc8Hs2f1IHg1s_qM9xAQw/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk3Mjg1MDUxL2RmNDYxM2ZlOGI5ZmRiNDU0ZjFmNDkxNGY1NWRiNGM0LmpwZw.jpg</picture>
+        <picture>https://imgproxy-v2.tradedealer.ru/5J9eR9_9gPRFKr6RFU74TmE46aosv9gNpeilsohqSA0/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk3Mjg1MDUyLzNhZGEzMTI0YzQ2ZTZiM2EzNDliNjA2MjdlMDY2YTVkLmpwZw.jpg</picture>
+        <picture>https://imgproxy-v2.tradedealer.ru/1l_0XZBOK8kTs3CDwjA6Jl0XvRxuA9AKsCkkdUvDXFM/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzk3Mjg1MDUzLzdkOWE2NzM5OTBkZTNkZTQ0YTk2ODIyMzc1M2ZjMzczLmpwZw.jpg</picture>
+        <picture>https://tradeins.space/uploads/catalog_object_image/97285054/7497164d2017dd8dc9f0ee47148d5d2b.jpg</picture>
+        <picture>https://tradeins.space/uploads/catalog_object_image/97285055/1f6299e19c2e25f172222721cdd24da4.jpg</picture>
+        <param name="Год выпуска">2019</param>
+        <param name="Пробег, км">61218</param>
       </offer>
       <offer id="W1KLF4HB0RA031514" available="false">
         <name>Mercedes-Benz E-Класс 2024 г. (белый)</name>
