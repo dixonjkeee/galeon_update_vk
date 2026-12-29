@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T06:10:06",
+ "updated": "2026-12-29T16:58:16",
  "cars": {
   "X4XWX394900K73230": {
    "offer": {
@@ -217,6 +217,24 @@
    "available": true,
    "sold_at": null
   },
+  "1C6SRFJT5KN801854": {
+   "offer": {
+    "name": "RAM 1500 2019 г. (серый)",
+    "description": "Год выпуска: 2019\nПробег: 118 747 км\nДвигатель: 5.7 л, 395 л.с., Бензин\nКПП: АКПП\nПривод: Полный\nКузов: Пикап Двойная кабина\nЦвет: Серый\nВладельцев по ПТС: 4\nVIN: 1C6SRFJT5KN801854\n\nБОЛЬШОЙ АМЕРИКАНСКИЙ ПИКАП С ДВОЙНОЙ КАБИНОЙ RAM 1500!\n\nНАДЁЖНЫЙ БЕНЗИНОВЫЙ ДВИГАТЕЛЬ мощностью 395 л.с.!\n\nКОРОБКА ПЕРЕДАЧ - КЛАССИЧЕСКИЙ 8-ст АВТОМАТ\n\nПОДКЛЮЧАЕМЫЙ ПОЛНЫЙ ПРИВОД С ПОНИЖАЮЩЕЙ ПЕРЕДАЧЕЙ И ВЫБОРОМ РЕЖИМОВ БЛОКИРОВАНИЯ!\n\nВМЕСТИТЕЛЬНЫЙ ГРУЗОВОЙ ОТСЕК!\n\nОРИГИНАЛЬНЫЙ ПРОБЕГ!\n\nЗЕЛЁНАЯ ИСТОРИЯ АВТО!\n\n4 ВЛАДЕЛЬЦА, по факту владел автомобилем 1 человек с 2022 го года!\n\n❗️ АВТОМОБИЛЬ ПРОШЕЛ ПРОВЕРКУ РАБОТОСПОСОБНОСТИ, ДЕТЕЙЛИНГ САЛОНА/КУЗОВА И ГОТОВ К ДАЛЬНЕЙШЕЙ ЭКСПЛУАТАЦИИ✅❗️\n\n????Абсолютно каждый автомобиль проходит тщательную проверку на:\n\n✅ОРИГИНАЛЬНОСТЬ ПРОБЕГА\n\n✅ЮРИДИЧЕСКУЮ ЧИСТОТУ АВТОМОБИЛЯ И ДОКУМЕНТОВ\n\nВсе автомобили салона проходят комплексную предпродажную подготовку по полной очистке салона и полировке кузова.\n\nАВТОМОБИЛИ НА ЗАКАЗ ИЗ КАЗАХСТАНА, КОРЕИ, КИТАЯ, ЯПОНИИ ПО ВАШИМ КРИТЕРИЯМ\n\n❇️КРЕДИТОВАНИЕ\n\nЭтот автомобиль Вы можете приобрести в кредит. Получить консультацию кредитного эксперта и подать заявку можно по телефону указанному в объявлении.\n\n❇️ОБМЕН\n\nПродать свой автомобиль по системе Trade- in в счет оплаты другого.\n\n❇️ОПЛАТА\n\nВозможны любые виды расчетов (наличный, безналичный)\n\n❇️СТРАХОВАНИЕ\n\nВы можете получить услуги по всем видам страхования (ОСАГО, КАСКО)\n\n❇️ОФОРМЛЕНИЕ\n\nПри покупке автомобиля Вам подготовят полный пакет документов для регистрации автомобиля в ГИБДД.\n\n❇️ВЫКУП АВТОМОБИЛЯ\n\nСрочный выкуп Вашего автомобиля в течении 30 минут.\n\n☝️✅Чтобы посмотреть все авто в наличии, нажмите «СМОТРЕТЬ КАРТОЧКУ ПРОДАВЦА»\n\nОбмен: на более дорогую, на равноценную, на более дешевую\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
+    "price": 5950000,
+    "pics": [
+     "https://imgproxy-v2.tradedealer.ru/JJ2Zg6OKqpqdwBZEA0Y543aHIIhvNrCAATm4NqIaUsE/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjcwMjc3Ni9kZTQ3ODFlMjA3OWU5Mzc1MDE0MzJkOWRlYmZhNjYwMS5qcGc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/OzTCa_1FA6kzMOhLy9bfRD6nv9_CLCMQRZ5NTGyZJIY/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjcwMjc3Ny85ZWY2NjhmNzA0NTg2ODg2NmEzYjg4NTc3NmIyNTgzYi5qcGc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/2fvy5CYN9C6vgXFXnCLn8NtxR_cf6z9oDJnYzdV2B20/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjcwMjc3OC8wNDRlNTM0ODg5MzM4YWM2MmYzZWJiMTIxMWJmYmY0MC5qcGc.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/106702779/2a4cfda979579685f29953039d1ceee0.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/106702780/03b33f577021fe5a944292f0471f7440.jpg"
+    ],
+    "year": 2019,
+    "run": 118747
+   },
+   "available": true,
+   "sold_at": null
+  },
   "WDD2173781A007628": {
    "offer": {
     "name": "Mercedes-Benz S-Класс AMG 2015 г. (черный)",
@@ -231,6 +249,42 @@
     ],
     "year": 2015,
     "run": 76084
+   },
+   "available": true,
+   "sold_at": null
+  },
+  "X4XCW29400YG02207": {
+   "offer": {
+    "name": "BMW X7 2020 г. (серый)",
+    "description": "Год выпуска: 2020\nПробег: 155 937 км\nДвигатель: 3 л, 340 л.с., Бензин\nКПП: АКПП\nПривод: Полный\nКузов: Внедорожник\nЦвет: Серый\nВладельцев по ПТС: 2\nVIN: X4XCW29400YG02207\n\nШИКАРНЫЙ КРОССОВЕР ПРЕМИУМ КЛАССА BMW X7 НА 6 МЕСТ!\n\nБЕНЗИНОВЫЙ ДВИГАТЕЛЬ МОЩНОСТЬЮ 340л.с!\n\nКОРОБКА ПЕРЕДАЧ - КЛАССИЧЕСКИЙ 8-ми ступенчатый АВТОМАТ!\n\nПОЛНЫЙ ПРИВОД, РЕГУЛИРУЕМАЯ ПНЕВМОПОДВЕСКА!\n\nРЕАЛЬНЫЙ ПРОБЕГ!\n\nТЕХНИКА В ПОРЯДКЕ, ВСЁ РАБОТАЕТ ИСПРАВНО!\n\nСАЛОН УХОЖЕННЫЙ, не затёрт и не зацарапан!\n\nБОГАТАЯ КОМПЛЕКТАЦИЯ, в которую входят: лазерные фары, доводчики дверей, спортивные сидения, память передних сидений, 5-и зонный климат-контроль, подогрев всех сидений, вентиляция передних сидений, кожаный мультируль с подогревом, беспроводная зарядка, музыка Harman/Kardon, фаркоп, литые диски R21 и т.д.\n\n❗️ АВТОМОБИЛЬ ПРОШЕЛ ПРОВЕРКУ РАБОТОСПОСОБНОСТИ, ДЕТЕЙЛИНГ САЛОНА/КУЗОВА И ГОТОВ К ДАЛЬНЕЙШЕЙ ЭКСПЛУАТАЦИИ✅❗️\n\n????Абсолютно каждый автомобиль проходит тщательную проверку на:\n\n✅ОРИГИНАЛЬНОСТЬ ПРОБЕГА\n\n✅ЮРИДИЧЕСКУЮ ЧИСТОТУ АВТОМОБИЛЯ И ДОКУМЕНТОВ\n\nВсе автомобили салона проходят комплексную предпродажную подготовку по полной очистке салона и полировке кузова.\n\nАВТОМОБИЛИ НА ЗАКАЗ ИЗ КАЗАХСТАНА, КОРЕИ, КИТАЯ, ЯПОНИИ ПО ВАШИМ КРИТЕРИЯМ\n\n❇️КРЕДИТОВАНИЕ\n\nЭтот автомобиль Вы можете приобрести в кредит. Получить консультацию кредитного эксперта и подать заявку можно по телефону указанному в объявлении.\n\n❇️ОБМЕН\n\nПродать свой автомобиль по системе Trade- in в счет оплаты другого.\n\n❇️ОПЛАТА\n\nВозможны любые виды расчетов (наличный, безналичный)\n\n❇️СТРАХОВАНИЕ\n\nВы можете получить услуги по всем видам страхования (ОСАГО, КАСКО)\n\n❇️ОФОРМЛЕНИЕ\n\nПри покупке автомобиля Вам подготовят полный пакет документов для регистрации автомобиля в ГИБДД.\n\n❇️ВЫКУП АВТОМОБИЛЯ\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
+    "price": 6500000,
+    "pics": [
+     "https://imgproxy-v2.tradedealer.ru/p3E2w5rEBrhSs-TllYH4lDiJVDQHB49Vwp_5dvEf9P8/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjcwMTg2OC8yYTRlOTY3MzQ4YThjYjVlMTJiYzI2ZmYwODlkOWY5Ny5qcGc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/mwBVwu-_v448IsoNfUYB_E1i74IOH3ebBM4OkT32Pvk/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjcwMTg2OS9jZDEzMmIzM2ZmZGE2OTQ4Y2MzODY1ZDU5NjIyNWZhNC5qcGc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/wZzEwstCRcaupOZIEfNKHSH5IvtyRJ5Zib0FPtOGkt4/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjcwMTg3MC80ODk2MTlhNDk2NWYzNjk4ZmQzYWJiNTM4YmVjOWUzNy5qcGc.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/106701871/f3e0b3ead61da50eccff9e5a95772f17.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/106701872/d41537b84840dea0cf36fa4a55451791.jpg"
+    ],
+    "year": 2020,
+    "run": 155937
+   },
+   "available": true,
+   "sold_at": null
+  },
+  "WDD7X5KB4KA009776": {
+   "offer": {
+    "name": "Mercedes-Benz AMG GT 4-Door Coupe 2019 г. (белый)",
+    "description": "Год выпуска: 2019\nПробег: 66 763 км\nДвигатель: 3 л, 367 л.с., Бензин\nКПП: АКПП\nПривод: Полный\nКузов: Фастбек\nЦвет: Белый\nВладельцев по ПТС: 2\nVIN: WDD7X5KB4KA009776\n\nВВЕЗЁН ИЗ КОРЕИ В СЕНТЯБРЕ 2022 ГОДА. ПРОБЕГ ПРИ ВЫВОЗЕ ИЗ КОРЕИ 36 000 КМ!\n\nЭКСПЛУАТАЦИЯ В ИРКУТСКОЙ ОБЛАСТИ!\n\nПРЕВОСХОДНОЕ СОСТОЯНИЕ КУЗОВА (ПОЛНОСТЬЮ В ЗАВОДСКОМ ОКРАСЕ) И САЛОНА!\n\nБЕЗ ДТП, БЕЗ СТРАХОВЫХ ВЫПЛАТ, БЕЗ ПОДСЧЁТОВ РЕМОНТНЫХ РАБОТ!\n\n❗️ АВТОМОБИЛЬ ПРОШЕЛ ПРОВЕРКУ РАБОТОСПОСОБНОСТИ, ДЕТЕЙЛИНГ САЛОНА/КУЗОВА И ГОТОВ К ДАЛЬНЕЙШЕЙ ЭКСПЛУАТАЦИИ✅❗️\n\n????Абсолютно каждый автомобиль проходит тщательную проверку на:\n\n✅ОРИГИНАЛЬНОСТЬ ПРОБЕГА\n\n✅ЮРИДИЧЕСКУЮ ЧИСТОТУ АВТОМОБИЛЯ И ДОКУМЕНТОВ\n\nВсе автомобили салона проходят комплексную предпродажную подготовку по полной очистке салона и полировке кузова.\n\nАВТОМОБИЛИ НА ЗАКАЗ ИЗ КАЗАХСТАНА, КОРЕИ, КИТАЯ, ЯПОНИИ ПО ВАШИМ КРИТЕРИЯМ\n\n❇️КРЕДИТОВАНИЕ\n\nЭтот автомобиль Вы можете приобрести в кредит. Получить консультацию кредитного эксперта и подать заявку можно по телефону указанному в объявлении.\n\n❇️ОБМЕН\n\nПродать свой автомобиль по системе Trade- in в счет оплаты другого.\n\n❇️ОПЛАТА\n\nВозможны любые виды расчетов (наличный, безналичный)\n\n❇️СТРАХОВАНИЕ\n\nВы можете получить услуги по всем видам страхования (ОСАГО, КАСКО)\n\n❇️ОФОРМЛЕНИЕ\n\nПри покупке автомобиля Вам подготовят полный пакет документов для регистрации автомобиля в ГИБДД.\n\n❇️ВЫКУП АВТОМОБИЛЯ\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
+    "price": 7100000,
+    "pics": [
+     "https://imgproxy-v2.tradedealer.ru/3pi6uVdPBM7anq0J4MAij7pofcXGnYflKk0r5l9_gRc/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjcwMjE4OS9kYWQ5NDViYWRhNTRkZTYzYmNkNzEzZWU5NDlmNTFlYy5qcGc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/Iq060KM4CN50UadrTtQ3_mL4oP7IO8xtnZYbpMpv2c0/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjcwMjE5MC80NjMxYTVkNWVjMGNhZjgyYTE3NmI1MDI0NDFkYWJiYS5qcGc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/Z6bDdzKK3Cn0omIyfaBWy71TBmNhaqXXRkHm5nCpvFs/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjcwMjE5MS81NzVmNzIxOWUwYTZjNWVmYTUzZTc0OThkMmFlZDcyNS5qcGc.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/106702192/5fb470c4756ffa3e6bff0c66cb62b4b8.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/106702193/9c81e6030998f704c3561655ca3ff6ac.jpg"
+    ],
+    "year": 2019,
+    "run": 66763
    },
    "available": true,
    "sold_at": null
@@ -591,6 +645,24 @@
     ],
     "year": 2025,
     "run": 2107
+   },
+   "available": true,
+   "sold_at": null
+  },
+  "SALKABBW0NA003963": {
+   "offer": {
+    "name": "Land Rover Range Rover 2022 г. (зеленый)",
+    "description": "Год выпуска: 2022\nПробег: 62 409 км\nДвигатель: 3 л, 350 л.с., Дизель\nКПП: АКПП\nПривод: Полный\nКузов: Внедорожник\nЦвет: Зеленый\nВладельцев по ПТС: 2\nVIN: SALKABBW0NA003963\n\nБРИТАНСКИЙ ПОЛНОПРИВОДНЫЙ ВНЕДОРОЖНИК ПРЕМИУМ КЛАССА ПЯТОГО ПОКОЛЕНИЯ!\n\nНАДЁЖНЫЙ ДИЗЕЛЬНЫЙ ДВИГАТЕЛЬ 3.0 л., мощностью 350л.с!\n\nКОРОБКА ПЕРЕДАЧ - КЛАССИЧЕСКИЙ 8-ми ступенчатый АВТОМАТ!\n\nРЕГУЛИРУЕМАЯ ПНЕВМОПОДВЕСКА С блокировками центрального и заднего дифференциалов!\n\nМАКСИМАЛЬНАЯ КОМПЛЕКТАЦИЯ Autobiography L!\n\n7 МЕСТ!\n\nОДИН ВЛАДЕЛЕЦ!\n\nПОДТВЕРЖДЁННЫЙ ПРОБЕГ, ВСЕГО 62 409 км!\n\nЭксплуатация Иркутская область\n\nКУЗОВ В ОТЛИЧНОМ СОСТОЯНИИ, ВЕСЬ В ЗАВОДСКОМ ОКРАСЕ! ПОЛНОСТЬЮ ПОКРЫТ ЗАЩИТНОЙ ПЛЁНКОЙ!\n\nБЕЗ ДТП, БЕЗ ПОДСЧЁТОВ РЕМОНТНЫХ РАБОТ, БЕЗ СТРАХОВЫХ ВЫПЛАТ!\n\nБЕЗУПРЕЧНОЕ ТЕХНИЧЕСКОЕ И ЭСТЕТИЧЕСКОЕ СОСТОЯНИЕ!\n\nЦЕНА УКАЗАНА БЕЗ НДС.\n\n❗️ АВТОМОБИЛЬ ПРОШЕЛ ПОЛНУЮ ТЕХНИЧЕСКУЮ ДИАГНОСТИКУ, ДЕТЕЙЛИНГ САЛОНА/КУЗОВА И ГОТОВ К ДАЛЬНЕЙШЕЙ ЭКСПЛУАТАЦИИ✅❗️\n\n????Абсолютно каждый автомобиль проходит тщательную проверку на:\n\n✅ОРИГИНАЛЬНОСТЬ ПРОБЕГА\n\n✅ДИАГНОСТИКУ ТЕХНИЧЕСКОГО СОСТОЯНИЯ\n\n✅ЮРИДИЧЕСКУЮ ЧИСТОТУ АВТОМОБИЛЯ И ДОКУМЕНТОВ\n\nВсе автомобили салона проходят комплексную предпродажную подготовку по полной очистке салона и полировке кузова.\n\nАВТОМОБИЛИ НА ЗАКАЗ ИЗ КАЗАХСТАНА, КОРЕИ, КИТАЯ, ЯПОНИИ ПО ВАШИМ КРИТЕРИЯМ\n\nМы Вас ждём! Адрес: г. Москва, Ленинский проспект 123В ТЦ Галеон, минус второй этаж. Ежедневно с 10.00 до 21.00.\n\n❇️ДЕТЕЙЛИНГ❇️ОБСЛУЖИВАНИЕ❇️КУЗОВНОЙ РЕМОНТ❇️ ШИНОМОНТАЖ❇️\n\nНа территории автосалона оказывается полный спектр услуг по детейлингу, техническому обслуживанию, кузовному ремонту и шиномонтажу\n\n❇️КРЕДИТОВАНИЕ\n\nЭтот автомобиль Вы можете приобрести в кредит. Получить консультацию кредитного эксперта и подать заявку можно по телефону указанному в объявлении.\n\n❇️ОБМЕН\n\nПродать свой автомобиль по системе Trade- in в счет оплаты другого.\n\n❇️ОПЛАТА\n\nВозможны любые виды расчетов (наличный, безналичный)\n\n❇️СТРАХОВАНИЕ\n\nВы можете получить услуги по всем видам страхования (ОСАГО, КАСКО)\n\n❇️ОФОРМЛЕНИЕ\n\nПри покупке автомобиля Вам подготовят полный пакет документов для регистрации автомобиля в ГИБДД.\n\n❇️ВЫКУП АВТОМОБИЛЯ\n\nСрочный выкуп Вашего автомобиля в течении 30 минут.\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
+    "price": 15600000,
+    "pics": [
+     "https://imgproxy-v2.tradedealer.ru/3XhIjtl0XnIgNpioK6YRO2jMDHy25B2pfgP0Q2cmoBc/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjcwMjQzMS8zMTMwNzIyZWQyZGVkNWQ3N2I1M2JlZGVlOTQ5ODg0Zi5qcGc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/vdzer2ihEvmlqr3QzXtfwx9pgBmSrFfxMU60jJ8N-p0/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjcwMjQzMi9lOGZkNDQ5OGJhOWM1ZTIyYjY2MmRiMWIwYmQ3ZDNjNy5qcGc.jpg",
+     "https://imgproxy-v2.tradedealer.ru/b7xHH3wKZKm8nVtJTh_w28Otg56EiVmfGwluZNC6L3s/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjcwMjQzMy83MTA0ZGFjMTE5NjEyODA5YTMwNzBjYWJhZjFmM2M1YS5qcGc.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/106702434/114f2a35c1bc9a1d877d0bdcb05ccf93.jpg",
+     "https://tradeins.space/uploads/catalog_object_image/106702435/ce25f46598edd3d81b8f406ee76f2fe4.jpg"
+    ],
+    "year": 2022,
+    "run": 62409
    },
    "available": true,
    "sold_at": null

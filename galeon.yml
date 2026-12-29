@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-29 06:10">
+<yml_catalog date="2026-12-29 16:58">
   <shop>
     <name>Галеон Авто</name>
     <company>Галеон Авто</company>
@@ -747,6 +747,88 @@ VIN: SALGA2BK8JA398407
         <param name="Год выпуска">2018</param>
         <param name="Пробег, км">84307</param>
       </offer>
+      <offer id="1C6SRFJT5KN801854" available="true">
+        <name>RAM 1500 2019 г. (серый)</name>
+        <description>Год выпуска: 2019
+Пробег: 118 747 км
+Двигатель: 5.7 л, 395 л.с., Бензин
+КПП: АКПП
+Привод: Полный
+Кузов: Пикап Двойная кабина
+Цвет: Серый
+Владельцев по ПТС: 4
+VIN: 1C6SRFJT5KN801854
+
+БОЛЬШОЙ АМЕРИКАНСКИЙ ПИКАП С ДВОЙНОЙ КАБИНОЙ RAM 1500!
+
+НАДЁЖНЫЙ БЕНЗИНОВЫЙ ДВИГАТЕЛЬ мощностью 395 л.с.!
+
+КОРОБКА ПЕРЕДАЧ - КЛАССИЧЕСКИЙ 8-ст АВТОМАТ
+
+ПОДКЛЮЧАЕМЫЙ ПОЛНЫЙ ПРИВОД С ПОНИЖАЮЩЕЙ ПЕРЕДАЧЕЙ И ВЫБОРОМ РЕЖИМОВ БЛОКИРОВАНИЯ!
+
+ВМЕСТИТЕЛЬНЫЙ ГРУЗОВОЙ ОТСЕК!
+
+ОРИГИНАЛЬНЫЙ ПРОБЕГ!
+
+ЗЕЛЁНАЯ ИСТОРИЯ АВТО!
+
+4 ВЛАДЕЛЬЦА, по факту владел автомобилем 1 человек с 2022 го года!
+
+❗️ АВТОМОБИЛЬ ПРОШЕЛ ПРОВЕРКУ РАБОТОСПОСОБНОСТИ, ДЕТЕЙЛИНГ САЛОНА/КУЗОВА И ГОТОВ К ДАЛЬНЕЙШЕЙ ЭКСПЛУАТАЦИИ✅❗️
+
+????Абсолютно каждый автомобиль проходит тщательную проверку на:
+
+✅ОРИГИНАЛЬНОСТЬ ПРОБЕГА
+
+✅ЮРИДИЧЕСКУЮ ЧИСТОТУ АВТОМОБИЛЯ И ДОКУМЕНТОВ
+
+Все автомобили салона проходят комплексную предпродажную подготовку по полной очистке салона и полировке кузова.
+
+АВТОМОБИЛИ НА ЗАКАЗ ИЗ КАЗАХСТАНА, КОРЕИ, КИТАЯ, ЯПОНИИ ПО ВАШИМ КРИТЕРИЯМ
+
+❇️КРЕДИТОВАНИЕ
+
+Этот автомобиль Вы можете приобрести в кредит. Получить консультацию кредитного эксперта и подать заявку можно по телефону указанному в объявлении.
+
+❇️ОБМЕН
+
+Продать свой автомобиль по системе Trade- in в счет оплаты другого.
+
+❇️ОПЛАТА
+
+Возможны любые виды расчетов (наличный, безналичный)
+
+❇️СТРАХОВАНИЕ
+
+Вы можете получить услуги по всем видам страхования (ОСАГО, КАСКО)
+
+❇️ОФОРМЛЕНИЕ
+
+При покупке автомобиля Вам подготовят полный пакет документов для регистрации автомобиля в ГИБДД.
+
+❇️ВЫКУП АВТОМОБИЛЯ
+
+Срочный выкуп Вашего автомобиля в течении 30 минут.
+
+☝️✅Чтобы посмотреть все авто в наличии, нажмите «СМОТРЕТЬ КАРТОЧКУ ПРОДАВЦА»
+
+Обмен: на более дорогую, на равноценную, на более дешевую
+
+Галеон Авто
+Москва, пр-кт Ленинский, д. 123В
+Тел.: +7 (499) 394-77-77</description>
+        <price>5950000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://imgproxy-v2.tradedealer.ru/JJ2Zg6OKqpqdwBZEA0Y543aHIIhvNrCAATm4NqIaUsE/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjcwMjc3Ni9kZTQ3ODFlMjA3OWU5Mzc1MDE0MzJkOWRlYmZhNjYwMS5qcGc.jpg</picture>
+        <picture>https://imgproxy-v2.tradedealer.ru/OzTCa_1FA6kzMOhLy9bfRD6nv9_CLCMQRZ5NTGyZJIY/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjcwMjc3Ny85ZWY2NjhmNzA0NTg2ODg2NmEzYjg4NTc3NmIyNTgzYi5qcGc.jpg</picture>
+        <picture>https://imgproxy-v2.tradedealer.ru/2fvy5CYN9C6vgXFXnCLn8NtxR_cf6z9oDJnYzdV2B20/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjcwMjc3OC8wNDRlNTM0ODg5MzM4YWM2MmYzZWJiMTIxMWJmYmY0MC5qcGc.jpg</picture>
+        <picture>https://tradeins.space/uploads/catalog_object_image/106702779/2a4cfda979579685f29953039d1ceee0.jpg</picture>
+        <picture>https://tradeins.space/uploads/catalog_object_image/106702780/03b33f577021fe5a944292f0471f7440.jpg</picture>
+        <param name="Год выпуска">2019</param>
+        <param name="Пробег, км">118747</param>
+      </offer>
       <offer id="WDD2173781A007628" available="true">
         <name>Mercedes-Benz S-Класс AMG 2015 г. (черный)</name>
         <description>Год выпуска: 2015
@@ -822,6 +904,150 @@ USB, AUX, Розетка 12V, Bluetooth
         <picture>https://tradeins.space/uploads/catalog_object_image/102684360/934b22fd53f0cd32951bacca2d0f0c22.jpg</picture>
         <param name="Год выпуска">2015</param>
         <param name="Пробег, км">76084</param>
+      </offer>
+      <offer id="X4XCW29400YG02207" available="true">
+        <name>BMW X7 2020 г. (серый)</name>
+        <description>Год выпуска: 2020
+Пробег: 155 937 км
+Двигатель: 3 л, 340 л.с., Бензин
+КПП: АКПП
+Привод: Полный
+Кузов: Внедорожник
+Цвет: Серый
+Владельцев по ПТС: 2
+VIN: X4XCW29400YG02207
+
+ШИКАРНЫЙ КРОССОВЕР ПРЕМИУМ КЛАССА BMW X7 НА 6 МЕСТ!
+
+БЕНЗИНОВЫЙ ДВИГАТЕЛЬ МОЩНОСТЬЮ 340л.с!
+
+КОРОБКА ПЕРЕДАЧ - КЛАССИЧЕСКИЙ 8-ми ступенчатый АВТОМАТ!
+
+ПОЛНЫЙ ПРИВОД, РЕГУЛИРУЕМАЯ ПНЕВМОПОДВЕСКА!
+
+РЕАЛЬНЫЙ ПРОБЕГ!
+
+ТЕХНИКА В ПОРЯДКЕ, ВСЁ РАБОТАЕТ ИСПРАВНО!
+
+САЛОН УХОЖЕННЫЙ, не затёрт и не зацарапан!
+
+БОГАТАЯ КОМПЛЕКТАЦИЯ, в которую входят: лазерные фары, доводчики дверей, спортивные сидения, память передних сидений, 5-и зонный климат-контроль, подогрев всех сидений, вентиляция передних сидений, кожаный мультируль с подогревом, беспроводная зарядка, музыка Harman/Kardon, фаркоп, литые диски R21 и т.д.
+
+❗️ АВТОМОБИЛЬ ПРОШЕЛ ПРОВЕРКУ РАБОТОСПОСОБНОСТИ, ДЕТЕЙЛИНГ САЛОНА/КУЗОВА И ГОТОВ К ДАЛЬНЕЙШЕЙ ЭКСПЛУАТАЦИИ✅❗️
+
+????Абсолютно каждый автомобиль проходит тщательную проверку на:
+
+✅ОРИГИНАЛЬНОСТЬ ПРОБЕГА
+
+✅ЮРИДИЧЕСКУЮ ЧИСТОТУ АВТОМОБИЛЯ И ДОКУМЕНТОВ
+
+Все автомобили салона проходят комплексную предпродажную подготовку по полной очистке салона и полировке кузова.
+
+АВТОМОБИЛИ НА ЗАКАЗ ИЗ КАЗАХСТАНА, КОРЕИ, КИТАЯ, ЯПОНИИ ПО ВАШИМ КРИТЕРИЯМ
+
+❇️КРЕДИТОВАНИЕ
+
+Этот автомобиль Вы можете приобрести в кредит. Получить консультацию кредитного эксперта и подать заявку можно по телефону указанному в объявлении.
+
+❇️ОБМЕН
+
+Продать свой автомобиль по системе Trade- in в счет оплаты другого.
+
+❇️ОПЛАТА
+
+Возможны любые виды расчетов (наличный, безналичный)
+
+❇️СТРАХОВАНИЕ
+
+Вы можете получить услуги по всем видам страхования (ОСАГО, КАСКО)
+
+❇️ОФОРМЛЕНИЕ
+
+При покупке автомобиля Вам подготовят полный пакет документов для регистрации автомобиля в ГИБДД.
+
+❇️ВЫКУП АВТОМОБИЛЯ
+
+Галеон Авто
+Москва, пр-кт Ленинский, д. 123В
+Тел.: +7 (499) 394-77-77</description>
+        <price>6500000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://imgproxy-v2.tradedealer.ru/p3E2w5rEBrhSs-TllYH4lDiJVDQHB49Vwp_5dvEf9P8/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjcwMTg2OC8yYTRlOTY3MzQ4YThjYjVlMTJiYzI2ZmYwODlkOWY5Ny5qcGc.jpg</picture>
+        <picture>https://imgproxy-v2.tradedealer.ru/mwBVwu-_v448IsoNfUYB_E1i74IOH3ebBM4OkT32Pvk/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjcwMTg2OS9jZDEzMmIzM2ZmZGE2OTQ4Y2MzODY1ZDU5NjIyNWZhNC5qcGc.jpg</picture>
+        <picture>https://imgproxy-v2.tradedealer.ru/wZzEwstCRcaupOZIEfNKHSH5IvtyRJ5Zib0FPtOGkt4/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjcwMTg3MC80ODk2MTlhNDk2NWYzNjk4ZmQzYWJiNTM4YmVjOWUzNy5qcGc.jpg</picture>
+        <picture>https://tradeins.space/uploads/catalog_object_image/106701871/f3e0b3ead61da50eccff9e5a95772f17.jpg</picture>
+        <picture>https://tradeins.space/uploads/catalog_object_image/106701872/d41537b84840dea0cf36fa4a55451791.jpg</picture>
+        <param name="Год выпуска">2020</param>
+        <param name="Пробег, км">155937</param>
+      </offer>
+      <offer id="WDD7X5KB4KA009776" available="true">
+        <name>Mercedes-Benz AMG GT 4-Door Coupe 2019 г. (белый)</name>
+        <description>Год выпуска: 2019
+Пробег: 66 763 км
+Двигатель: 3 л, 367 л.с., Бензин
+КПП: АКПП
+Привод: Полный
+Кузов: Фастбек
+Цвет: Белый
+Владельцев по ПТС: 2
+VIN: WDD7X5KB4KA009776
+
+ВВЕЗЁН ИЗ КОРЕИ В СЕНТЯБРЕ 2022 ГОДА. ПРОБЕГ ПРИ ВЫВОЗЕ ИЗ КОРЕИ 36 000 КМ!
+
+ЭКСПЛУАТАЦИЯ В ИРКУТСКОЙ ОБЛАСТИ!
+
+ПРЕВОСХОДНОЕ СОСТОЯНИЕ КУЗОВА (ПОЛНОСТЬЮ В ЗАВОДСКОМ ОКРАСЕ) И САЛОНА!
+
+БЕЗ ДТП, БЕЗ СТРАХОВЫХ ВЫПЛАТ, БЕЗ ПОДСЧЁТОВ РЕМОНТНЫХ РАБОТ!
+
+❗️ АВТОМОБИЛЬ ПРОШЕЛ ПРОВЕРКУ РАБОТОСПОСОБНОСТИ, ДЕТЕЙЛИНГ САЛОНА/КУЗОВА И ГОТОВ К ДАЛЬНЕЙШЕЙ ЭКСПЛУАТАЦИИ✅❗️
+
+????Абсолютно каждый автомобиль проходит тщательную проверку на:
+
+✅ОРИГИНАЛЬНОСТЬ ПРОБЕГА
+
+✅ЮРИДИЧЕСКУЮ ЧИСТОТУ АВТОМОБИЛЯ И ДОКУМЕНТОВ
+
+Все автомобили салона проходят комплексную предпродажную подготовку по полной очистке салона и полировке кузова.
+
+АВТОМОБИЛИ НА ЗАКАЗ ИЗ КАЗАХСТАНА, КОРЕИ, КИТАЯ, ЯПОНИИ ПО ВАШИМ КРИТЕРИЯМ
+
+❇️КРЕДИТОВАНИЕ
+
+Этот автомобиль Вы можете приобрести в кредит. Получить консультацию кредитного эксперта и подать заявку можно по телефону указанному в объявлении.
+
+❇️ОБМЕН
+
+Продать свой автомобиль по системе Trade- in в счет оплаты другого.
+
+❇️ОПЛАТА
+
+Возможны любые виды расчетов (наличный, безналичный)
+
+❇️СТРАХОВАНИЕ
+
+Вы можете получить услуги по всем видам страхования (ОСАГО, КАСКО)
+
+❇️ОФОРМЛЕНИЕ
+
+При покупке автомобиля Вам подготовят полный пакет документов для регистрации автомобиля в ГИБДД.
+
+❇️ВЫКУП АВТОМОБИЛЯ
+
+Галеон Авто
+Москва, пр-кт Ленинский, д. 123В
+Тел.: +7 (499) 394-77-77</description>
+        <price>7100000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://imgproxy-v2.tradedealer.ru/3pi6uVdPBM7anq0J4MAij7pofcXGnYflKk0r5l9_gRc/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjcwMjE4OS9kYWQ5NDViYWRhNTRkZTYzYmNkNzEzZWU5NDlmNTFlYy5qcGc.jpg</picture>
+        <picture>https://imgproxy-v2.tradedealer.ru/Iq060KM4CN50UadrTtQ3_mL4oP7IO8xtnZYbpMpv2c0/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjcwMjE5MC80NjMxYTVkNWVjMGNhZjgyYTE3NmI1MDI0NDFkYWJiYS5qcGc.jpg</picture>
+        <picture>https://imgproxy-v2.tradedealer.ru/Z6bDdzKK3Cn0omIyfaBWy71TBmNhaqXXRkHm5nCpvFs/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjcwMjE5MS81NzVmNzIxOWUwYTZjNWVmYTUzZTc0OThkMmFlZDcyNS5qcGc.jpg</picture>
+        <picture>https://tradeins.space/uploads/catalog_object_image/106702192/5fb470c4756ffa3e6bff0c66cb62b4b8.jpg</picture>
+        <picture>https://tradeins.space/uploads/catalog_object_image/106702193/9c81e6030998f704c3561655ca3ff6ac.jpg</picture>
+        <param name="Год выпуска">2019</param>
+        <param name="Пробег, км">66763</param>
       </offer>
       <offer id="W1K2231611A048796" available="true">
         <name>Mercedes-Benz S-Класс 2021 г. (белый)</name>
@@ -2400,6 +2626,102 @@ VIN: W1NFD6BB5SB339594
         <picture>https://tradeins.space/uploads/catalog_object_image/106574643/02abee942b1df72fea00a1fea3f01e5c.jpg</picture>
         <param name="Год выпуска">2025</param>
         <param name="Пробег, км">2107</param>
+      </offer>
+      <offer id="SALKABBW0NA003963" available="true">
+        <name>Land Rover Range Rover 2022 г. (зеленый)</name>
+        <description>Год выпуска: 2022
+Пробег: 62 409 км
+Двигатель: 3 л, 350 л.с., Дизель
+КПП: АКПП
+Привод: Полный
+Кузов: Внедорожник
+Цвет: Зеленый
+Владельцев по ПТС: 2
+VIN: SALKABBW0NA003963
+
+БРИТАНСКИЙ ПОЛНОПРИВОДНЫЙ ВНЕДОРОЖНИК ПРЕМИУМ КЛАССА ПЯТОГО ПОКОЛЕНИЯ!
+
+НАДЁЖНЫЙ ДИЗЕЛЬНЫЙ ДВИГАТЕЛЬ 3.0 л., мощностью 350л.с!
+
+КОРОБКА ПЕРЕДАЧ - КЛАССИЧЕСКИЙ 8-ми ступенчатый АВТОМАТ!
+
+РЕГУЛИРУЕМАЯ ПНЕВМОПОДВЕСКА С блокировками центрального и заднего дифференциалов!
+
+МАКСИМАЛЬНАЯ КОМПЛЕКТАЦИЯ Autobiography L!
+
+7 МЕСТ!
+
+ОДИН ВЛАДЕЛЕЦ!
+
+ПОДТВЕРЖДЁННЫЙ ПРОБЕГ, ВСЕГО 62 409 км!
+
+Эксплуатация Иркутская область
+
+КУЗОВ В ОТЛИЧНОМ СОСТОЯНИИ, ВЕСЬ В ЗАВОДСКОМ ОКРАСЕ! ПОЛНОСТЬЮ ПОКРЫТ ЗАЩИТНОЙ ПЛЁНКОЙ!
+
+БЕЗ ДТП, БЕЗ ПОДСЧЁТОВ РЕМОНТНЫХ РАБОТ, БЕЗ СТРАХОВЫХ ВЫПЛАТ!
+
+БЕЗУПРЕЧНОЕ ТЕХНИЧЕСКОЕ И ЭСТЕТИЧЕСКОЕ СОСТОЯНИЕ!
+
+ЦЕНА УКАЗАНА БЕЗ НДС.
+
+❗️ АВТОМОБИЛЬ ПРОШЕЛ ПОЛНУЮ ТЕХНИЧЕСКУЮ ДИАГНОСТИКУ, ДЕТЕЙЛИНГ САЛОНА/КУЗОВА И ГОТОВ К ДАЛЬНЕЙШЕЙ ЭКСПЛУАТАЦИИ✅❗️
+
+????Абсолютно каждый автомобиль проходит тщательную проверку на:
+
+✅ОРИГИНАЛЬНОСТЬ ПРОБЕГА
+
+✅ДИАГНОСТИКУ ТЕХНИЧЕСКОГО СОСТОЯНИЯ
+
+✅ЮРИДИЧЕСКУЮ ЧИСТОТУ АВТОМОБИЛЯ И ДОКУМЕНТОВ
+
+Все автомобили салона проходят комплексную предпродажную подготовку по полной очистке салона и полировке кузова.
+
+АВТОМОБИЛИ НА ЗАКАЗ ИЗ КАЗАХСТАНА, КОРЕИ, КИТАЯ, ЯПОНИИ ПО ВАШИМ КРИТЕРИЯМ
+
+Мы Вас ждём! Адрес: г. Москва, Ленинский проспект 123В ТЦ Галеон, минус второй этаж. Ежедневно с 10.00 до 21.00.
+
+❇️ДЕТЕЙЛИНГ❇️ОБСЛУЖИВАНИЕ❇️КУЗОВНОЙ РЕМОНТ❇️ ШИНОМОНТАЖ❇️
+
+На территории автосалона оказывается полный спектр услуг по детейлингу, техническому обслуживанию, кузовному ремонту и шиномонтажу
+
+❇️КРЕДИТОВАНИЕ
+
+Этот автомобиль Вы можете приобрести в кредит. Получить консультацию кредитного эксперта и подать заявку можно по телефону указанному в объявлении.
+
+❇️ОБМЕН
+
+Продать свой автомобиль по системе Trade- in в счет оплаты другого.
+
+❇️ОПЛАТА
+
+Возможны любые виды расчетов (наличный, безналичный)
+
+❇️СТРАХОВАНИЕ
+
+Вы можете получить услуги по всем видам страхования (ОСАГО, КАСКО)
+
+❇️ОФОРМЛЕНИЕ
+
+При покупке автомобиля Вам подготовят полный пакет документов для регистрации автомобиля в ГИБДД.
+
+❇️ВЫКУП АВТОМОБИЛЯ
+
+Срочный выкуп Вашего автомобиля в течении 30 минут.
+
+Галеон Авто
+Москва, пр-кт Ленинский, д. 123В
+Тел.: +7 (499) 394-77-77</description>
+        <price>15600000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://imgproxy-v2.tradedealer.ru/3XhIjtl0XnIgNpioK6YRO2jMDHy25B2pfgP0Q2cmoBc/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjcwMjQzMS8zMTMwNzIyZWQyZGVkNWQ3N2I1M2JlZGVlOTQ5ODg0Zi5qcGc.jpg</picture>
+        <picture>https://imgproxy-v2.tradedealer.ru/vdzer2ihEvmlqr3QzXtfwx9pgBmSrFfxMU60jJ8N-p0/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjcwMjQzMi9lOGZkNDQ5OGJhOWM1ZTIyYjY2MmRiMWIwYmQ3ZDNjNy5qcGc.jpg</picture>
+        <picture>https://imgproxy-v2.tradedealer.ru/b7xHH3wKZKm8nVtJTh_w28Otg56EiVmfGwluZNC6L3s/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNjcwMjQzMy83MTA0ZGFjMTE5NjEyODA5YTMwNzBjYWJhZjFmM2M1YS5qcGc.jpg</picture>
+        <picture>https://tradeins.space/uploads/catalog_object_image/106702434/114f2a35c1bc9a1d877d0bdcb05ccf93.jpg</picture>
+        <picture>https://tradeins.space/uploads/catalog_object_image/106702435/ce25f46598edd3d81b8f406ee76f2fe4.jpg</picture>
+        <param name="Год выпуска">2022</param>
+        <param name="Пробег, км">62409</param>
       </offer>
       <offer id="W1K6G8CB8RA263819" available="true">
         <name>Mercedes-Benz S-Класс AMG 2023 г. (черный)</name>
