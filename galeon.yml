@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-30 05:15">
+<yml_catalog date="2026-12-30 13:45">
   <shop>
     <name>Галеон Авто</name>
     <company>Галеон Авто</company>
@@ -1559,6 +1559,88 @@ BMW X5 G05 40i | 2022 год | 340 л.с. | xDrive | МАКСИМАЛЬНАЯ К
         <param name="Год выпуска">2022</param>
         <param name="Пробег, км">58862</param>
       </offer>
+      <offer id="W1NFB5KB5NA656575" available="true">
+        <name>Mercedes-Benz GLE 2022 г. (синий)</name>
+        <description>Год выпуска: 2022
+Пробег: 27 197 км
+Двигатель: 3 л, 367 л.с., Бензин
+КПП: АКПП
+Привод: Полный
+Кузов: Внедорожник
+Цвет: Синий
+Владельцев по ПТС: 1
+VIN: W1NFB5KB5NA656575
+
+ШИКАРНЫЙ КРОССОВЕР ПРЕМИУМ КЛАССА.
+
+1 ВЛАДЕЛЕЦ ЗА ВСЁ ВРЕМЯ!
+
+КУЗОВ ПОЛНОСТЬЮ В ЗАВОДСКОМ ОКРАСЕ!
+
+ОРИГИНАЛЬНЫЙ ПРОБЕГ! НЕМЕЦКАЯ СБОРКА!
+
+ЗЕЛЁНАЯ ИСТОРИЯ АВТО!
+
+Год назад привезён из Кореи. ПРОБЕГ В РОССИИ 600 КМ.
+
+Кузов полностью покрыт бронеплёнкой.
+
+Комплектация:
+
+-Пакет помощи водителю (адаптивный круиз‑контроль, удержание в полосе, распознавание знаков).
+
+-Акустика Burmester.
+
+-Проекционный дисплей.
+
+-Вентиляция и массаж передних сидений, подогрев руля.
+
+-Пневмоподвеска Airmatic
+
+-Панорамный люк с электроприводом.
+
+-ABS, ESP, 6+ подушек безопасности, камеры 360, парктроники, система экстренного торможения, контроль слепых зон.
+
+-Электрорегулировки передних сидений с памятью.
+
+-Бесключевой доступ 4-х дверей.
+
+Гибридная надстройка 48 В незаметна в повседневной езде, но именно она даёт тот самый уверенный, ровный разгон без рывков — будто автомобиль знает, когда нужно добавить тяги, а когда — беречь каждый литр топлива.
+
+1. ✅Техническая и юридическая чистота сделки.
+
+2. ✅ Цена на данный автомобиль указана как за наличный расчет, так и при покупке в автокредит.
+
+3. ✅Трейд-ин с максимальной выгодой.
+
+4. ✅Автокредитование.
+
+5. ✅Лизинг.
+
+6. ✅Автострахование ( Ведущие страховые компании:
+
+Ингосстрах, АльфаСтрахование, А24, МультиСервисГарант).
+
+7. ✅Комиссия ( реализация Вашего автомобиля по вашей цене).
+
+8. ✅Выкуп Вашего автомобиля - деньги в день сделки сразу.
+
+Добро пожаловать в Галеон Авто! г.Москва , Ленинский пр-т 123В, -2 этаж
+
+Галеон Авто
+Москва, пр-кт Ленинский, д. 123В
+Тел.: +7 (499) 394-77-77</description>
+        <price>9690000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://imgproxy-v2.tradedealer.ru/SoheUcFCLW__iWrqU_aVEoUEQimnrigdjWOQBOs9RbA/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNDk4NTQwMC9jMjQ0MDZjMDkwNjBjMmEzZTA4NTQ1OGNjMmQ1ZDhjOS5qcGc.jpg</picture>
+        <picture>https://imgproxy-v2.tradedealer.ru/XnUpQouCEOTkwJiquJErWNIBHVUl-ePxs8MCuu39DO8/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNDk4NTQwMS8wODk1ODlkOWRhZDMwOWQ1MDBmZTZmOGFhMmMyMjcwMi5qcGc.jpg</picture>
+        <picture>https://imgproxy-v2.tradedealer.ru/Nk9iwX_URNvmAYazNrjYjDnpSn8kAmRPjCt9HCksTUY/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNDk4NTQwMi83NTUxMWRjOTg3ZWVmOWIzMWY0MDRmZGE3MjVkNzJlYS5qcGc.jpg</picture>
+        <picture>https://tradeins.space/uploads/catalog_object_image/104985403/4f587535b1084aa61281e28db97a71ba.jpg</picture>
+        <picture>https://tradeins.space/uploads/catalog_object_image/104985404/526b551588f98a8018179b0d0a9411d0.jpg</picture>
+        <param name="Год выпуска">2022</param>
+        <param name="Пробег, км">27197</param>
+      </offer>
       <offer id="LDP29H922PM002170" available="true">
         <name>M-HERO I 2023 г. (черный)</name>
         <description>Год выпуска: 2023
@@ -1659,88 +1741,6 @@ Bluetooth
         <picture>https://tradeins.space/uploads/catalog_object_image/86628586/d0db6b5c97a61e20ed5d2f856e10e5cc.jpg</picture>
         <param name="Год выпуска">2023</param>
         <param name="Пробег, км">76</param>
-      </offer>
-      <offer id="W1NFB5KB5NA656575" available="true">
-        <name>Mercedes-Benz GLE 2022 г. (синий)</name>
-        <description>Год выпуска: 2022
-Пробег: 27 197 км
-Двигатель: 3 л, 367 л.с., Бензин
-КПП: АКПП
-Привод: Полный
-Кузов: Внедорожник
-Цвет: Синий
-Владельцев по ПТС: 1
-VIN: W1NFB5KB5NA656575
-
-ШИКАРНЫЙ КРОССОВЕР ПРЕМИУМ КЛАССА.
-
-1 ВЛАДЕЛЕЦ ЗА ВСЁ ВРЕМЯ!
-
-КУЗОВ ПОЛНОСТЬЮ В ЗАВОДСКОМ ОКРАСЕ!
-
-ОРИГИНАЛЬНЫЙ ПРОБЕГ! НЕМЕЦКАЯ СБОРКА!
-
-ЗЕЛЁНАЯ ИСТОРИЯ АВТО!
-
-Год назад привезён из Кореи. ПРОБЕГ В РОССИИ 600 КМ.
-
-Кузов полностью покрыт бронеплёнкой.
-
-Комплектация:
-
--Пакет помощи водителю (адаптивный круиз‑контроль, удержание в полосе, распознавание знаков).
-
--Акустика Burmester.
-
--Проекционный дисплей.
-
--Вентиляция и массаж передних сидений, подогрев руля.
-
--Пневмоподвеска Airmatic
-
--Панорамный люк с электроприводом.
-
--ABS, ESP, 6+ подушек безопасности, камеры 360, парктроники, система экстренного торможения, контроль слепых зон.
-
--Электрорегулировки передних сидений с памятью.
-
--Бесключевой доступ 4-х дверей.
-
-Гибридная надстройка 48 В незаметна в повседневной езде, но именно она даёт тот самый уверенный, ровный разгон без рывков — будто автомобиль знает, когда нужно добавить тяги, а когда — беречь каждый литр топлива.
-
-1. ✅Техническая и юридическая чистота сделки.
-
-2. ✅ Цена на данный автомобиль указана как за наличный расчет, так и при покупке в автокредит.
-
-3. ✅Трейд-ин с максимальной выгодой.
-
-4. ✅Автокредитование.
-
-5. ✅Лизинг.
-
-6. ✅Автострахование ( Ведущие страховые компании:
-
-Ингосстрах, АльфаСтрахование, А24, МультиСервисГарант).
-
-7. ✅Комиссия ( реализация Вашего автомобиля по вашей цене).
-
-8. ✅Выкуп Вашего автомобиля - деньги в день сделки сразу.
-
-Добро пожаловать в Галеон Авто! г.Москва , Ленинский пр-т 123В, -2 этаж
-
-Галеон Авто
-Москва, пр-кт Ленинский, д. 123В
-Тел.: +7 (499) 394-77-77</description>
-        <price>9990000</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>1</categoryId>
-        <picture>https://imgproxy-v2.tradedealer.ru/SoheUcFCLW__iWrqU_aVEoUEQimnrigdjWOQBOs9RbA/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNDk4NTQwMC9jMjQ0MDZjMDkwNjBjMmEzZTA4NTQ1OGNjMmQ1ZDhjOS5qcGc.jpg</picture>
-        <picture>https://imgproxy-v2.tradedealer.ru/XnUpQouCEOTkwJiquJErWNIBHVUl-ePxs8MCuu39DO8/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNDk4NTQwMS8wODk1ODlkOWRhZDMwOWQ1MDBmZTZmOGFhMmMyMjcwMi5qcGc.jpg</picture>
-        <picture>https://imgproxy-v2.tradedealer.ru/Nk9iwX_URNvmAYazNrjYjDnpSn8kAmRPjCt9HCksTUY/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNDk4NTQwMi83NTUxMWRjOTg3ZWVmOWIzMWY0MDRmZGE3MjVkNzJlYS5qcGc.jpg</picture>
-        <picture>https://tradeins.space/uploads/catalog_object_image/104985403/4f587535b1084aa61281e28db97a71ba.jpg</picture>
-        <picture>https://tradeins.space/uploads/catalog_object_image/104985404/526b551588f98a8018179b0d0a9411d0.jpg</picture>
-        <param name="Год выпуска">2022</param>
-        <param name="Пробег, км">27197</param>
       </offer>
       <offer id="WBACR610XP9P81312" available="true">
         <name>BMW X5 2022 г. (серый)</name>
@@ -1853,7 +1853,7 @@ BMW X5 G05 40i | 2022 год | 340 л.с. | 7 МЕСТ | МАКСИМАЛЬНА�
 Галеон Авто
 Москва, пр-кт Ленинский, д. 123В
 Тел.: +7 (499) 394-77-77</description>
-        <price>9990000</price>
+        <price>9790000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://imgproxy-v2.tradedealer.ru/G3R-1PmAaQblclleaYvJWe4tsF7cpBfw1kGNnWDecwc/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTE3NjUxNi8wOGUxN2JiZDJkMzZhYThlMjAxMzlhNmEwYzUwMjg3OC5qcGc.jpg</picture>
@@ -2027,7 +2027,7 @@ BMW X6 — это автомобиль для тех, кто ценит стат
 Галеон Авто
 Москва, пр-кт Ленинский, д. 123В
 Тел.: +7 (499) 394-77-77</description>
-        <price>10500000</price>
+        <price>10200000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://imgproxy-v2.tradedealer.ru/NMP9__cldTpRI1wc4jZLsRZMbgYHC2ntrnzEOqj522M/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwNTUxNDczOS8yNmNkNDg0NWMyN2FjZWI1YTJlOTk3NzEzZGU4OWE4MC5qcGc.jpg</picture>
