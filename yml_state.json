@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:41:07",
+ "updated": "2027-01-01T14:37:21",
  "cars": {
   "X4XWX394900K73230": {
    "offer": {
@@ -792,24 +792,6 @@
    },
    "available": false,
    "sold_at": "2026-12-28T10:55:28"
-  },
-  "W1KLF4HB0RA031514": {
-   "offer": {
-    "name": "Mercedes-Benz E-Класс 2024 г. (белый)",
-    "description": "Год выпуска: 2024\nПробег: 3 893 км\nДвигатель: 2 л, 258 л.с., Бензин\nКПП: АКПП\nПривод: Полный\nКузов: Седан\nЦвет: Белый\nВладельцев по ПТС: 1\nVIN: W1KLF4HB0RA031514\n\nШИКАРНЫЙ СЕДАН БИЗНЕС КЛАССА В НАЛИЧИИ В МОСКВЕ!\n\nСОСТОЯНИЕ НОВОГО АВТО!\n\nНЕМЕЦКАЯ СБОРКА!\n\nПОЛНЫЙ ПРИВОД!\n\nПараллельный импорт из Кореи!\n\nЭПТС ДЕЙСТВУЮЩИЙ, ВСЕ ПЛАТЕЖИ ОПЛАЧЕНЫ В ПОЛНОМ ОБЪЁМЕ!\n\nКУЗОВ ПОЛНОСТЬЮ В ЗАВОДСКОМ ОКРАСЕ!!!\n\nМЕНЮ РУСИФИЦИРОВАНО!\n\nБОГАТАЯ КОМПЛЕКТАЦИЯ Exclusive (память сидений, подогрев, вентиляция, проекция, люк, панорама, Burmester и т.д).\n\nГалеон Авто\nМосква, пр-кт Ленинский, д. 123В\nТел.: +7 (499) 394-77-77",
-    "price": 7550000,
-    "pics": [
-     "https://imgproxy-v2.tradedealer.ru/Fu5Tw4YchIzTgxXdWxSaw18fKXZLGsRXu6oX2ptNuFA/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMzQ1NzM1OS9kOWRmNjMzMTUzMzcyNDg2N2IwMGQ0OWY1OTEzN2YwMC5qcGc.jpg",
-     "https://imgproxy-v2.tradedealer.ru/m4OsGQCVIZstddwZISWWO-WoBcbijdxMl-tOeR5BTLg/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMzQ1NzM2MC9jYjViMmM3YThkMmE3YjlmZDIzZjc3NjNlNWM0MmMxZS5qcGc.jpg",
-     "https://imgproxy-v2.tradedealer.ru/W4Qv0rDdTw636IhWTGeURvrlX0ljBBYCrJJoCGhbzy4/rs:fill:953:714:1/g:ce/ar:1/sm:1/q:90/aHR0cHM6Ly90cmFkZWlucy5zcGFjZS91cGxvYWRzL2NhdGFsb2dfb2JqZWN0X2ltYWdlLzEwMzQ1NzM2MS85ZTk3NWQ5MjY5MzNlNjQzNjk3Y2QyZDc5MWJjODAxMy5qcGc.jpg",
-     "https://tradeins.space/uploads/catalog_object_image/103457362/255d0e7e084af4ccbad2d08e696c1989.jpg",
-     "https://tradeins.space/uploads/catalog_object_image/103457363/f9176fd9ffda874303acca4a7584dc53.jpg"
-    ],
-    "year": 2024,
-    "run": 3893
-   },
-   "available": false,
-   "sold_at": "2026-12-02T12:55:30"
   }
  }
 }
